@@ -61,7 +61,6 @@ DEFAULT_CATEGORIES = [
     }
 ]
 BASE_URL = "https://www.techliquidators.com"
-GRID_SELECTOR = 'div.row.ng-scope[ng-if="browse.displayStyle == \'grid\'"]'
 DEFAULT_WORKERS = 8
 DEFAULT_RETRIES = 3
 DEFAULT_HTTP_TIMEOUT_S = 60
@@ -71,6 +70,22 @@ DEFAULT_MAX_INFLIGHT_REQUESTS = 8
 _thread_local = threading.local()
 _UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36"
 _http_semaphore = threading.BoundedSemaphore(DEFAULT_MAX_INFLIGHT_REQUESTS)
+
+_MANIFEST_ANCHOR_RE = re.compile(
+    r"""<a\b[^>]*\bclass\s*=\s*["'][^"']*\blisting-details__download-manifest-link\b[^"']*["'][^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>""",
+    re.IGNORECASE,
+)
+_XLSX_CELL_REF_RE = re.compile(r"^([A-Za-z]+)(\d+)$")
+_INT_RE = re.compile(r"-?\d+")
+_FLOAT_RE = re.compile(r"-?\d+\.\d+")
+_INVALID_PATH_CHARS_RE = re.compile(r'[<>:"/\\|?*]+')
+_MULTISPACE_RE = re.compile(r"\s+")
+
+try:
+    import orjson  # type: ignore
+except Exception:  # pragma: no cover
+    orjson = None  # type: ignore
+
 
 
 def _get_session() -> requests.Session:
@@ -134,41 +149,6 @@ def fetch_bytes(url: str, timeout_s: int = DEFAULT_HTTP_TIMEOUT_S, retries: int 
         resp.close()
 
 
-def extract_grid_inner_html(page_html: str) -> Optional[str]:
-    try:
-        from bs4 import BeautifulSoup  # type: ignore
-    except Exception:
-        BeautifulSoup = None  # type: ignore
-
-    if BeautifulSoup is not None:
-        soup = BeautifulSoup(page_html, "html.parser")
-        target = soup.select_one(GRID_SELECTOR)
-        if target is not None:
-            return target.decode_contents()
-
-    open_tag_re = re.compile(
-        r"""<div\s+[^>]*\bclass\s*=\s*["'][^"']*\brow\b[^"']*\bng-scope\b[^"']*["'][^>]*\bng-if\s*=\s*(["'])browse\.displayStyle\s*==\s*(['"])grid\2\1[^>]*>""",
-        re.IGNORECASE,
-    )
-    match = open_tag_re.search(page_html)
-    if not match:
-        return None
-
-    start = match.end()
-    depth = 1
-    tag_re = re.compile(r"</?div\b[^>]*>", re.IGNORECASE)
-    for m in tag_re.finditer(page_html, start):
-        tag = m.group(0)
-        if tag.startswith("</"):
-            depth -= 1
-            if depth == 0:
-                return page_html[start : m.start()]
-        else:
-            if not tag.endswith("/>"):
-                depth += 1
-    return None
-
-
 def _join_base_url(base_url: str, href_or_url: str) -> str:
     base_url = base_url.rstrip("/")
     href_or_url = href_or_url.strip()
@@ -180,13 +160,7 @@ def _join_base_url(base_url: str, href_or_url: str) -> str:
 
 
 def extract_manifest_href(listing_page_html: str) -> Optional[str]:
-    # Fallback: regex match anchor with the target class and capture href="..."
-    # This intentionally tolerates attribute ordering and extra classes/attrs.
-    anchor_re = re.compile(
-        r"""<a\b[^>]*\bclass\s*=\s*["'][^"']*\blisting-details__download-manifest-link\b[^"']*["'][^>]*\bhref\s*=\s*["']([^"']+)["'][^>]*>""",
-        re.IGNORECASE,
-    )
-    m = anchor_re.search(listing_page_html)
+    m = _MANIFEST_ANCHOR_RE.search(listing_page_html)
     if not m:
         return None
     return m.group(1).strip()
@@ -213,8 +187,13 @@ def analyze_json(
     out_links_json_path: Path,
     base_url: str = BASE_URL,
 ) -> int:
-    data = json.loads(input_path.read_text(encoding="utf-8"))
-    out_json_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    raw_text = input_path.read_text(encoding="utf-8")
+    data = orjson.loads(raw_text) if orjson is not None else json.loads(raw_text)
+
+    if orjson is not None:
+        out_json_path.write_bytes(orjson.dumps(data, option=orjson.OPT_INDENT_2) + b"\n")
+    else:
+        out_json_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     seen: set[tuple[str, str]] = set()
     pairs: list[tuple[str, str]] = []
@@ -227,19 +206,22 @@ def analyze_json(
         seen.add(key)
         pairs.append(key)
 
-    pairs.sort(key=lambda x: (x[0].lower(), x[1]))
+    pairs.sort(key=lambda x: (x[0].casefold(), x[1]))
     out_links_path.write_text("".join(f"{n}\t{p}\n" for n, p in pairs), encoding="utf-8")
 
     base_url = base_url.rstrip("/")
     links_json = [{"id": n, "link": f"{base_url}{p if p.startswith('/') else '/' + p}"} for n, p in pairs]
-    out_links_json_path.write_text(json.dumps(links_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if orjson is not None:
+        out_links_json_path.write_bytes(orjson.dumps(links_json, option=orjson.OPT_INDENT_2) + b"\n")
+    else:
+        out_links_json_path.write_text(json.dumps(links_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return len(pairs)
 
 
 def _sanitize_folder_name(name: str) -> str:
     name = name.strip()
-    name = re.sub(r'[<>:"/\\\\|?*]+', "_", name)
-    name = re.sub(r"\s+", " ", name).strip()
+    name = _INVALID_PATH_CHARS_RE.sub("_", name)
+    name = _MULTISPACE_RE.sub(" ", name).strip()
     return name or "Category"
 
 
@@ -251,8 +233,21 @@ def download_manifests_from_links_json(
     embed_base64_on_failure: bool = True,
     workers: int = DEFAULT_WORKERS,
     retries: int = DEFAULT_RETRIES,
-) -> int:
-    links = json.loads(links_json_path.read_text(encoding="utf-8"))
+    force: bool = False,
+    compact_json: bool = False,
+) -> tuple[int, int, int]:
+
+    def _dump_json(obj: Any) -> str:
+        if orjson is not None:
+            opt = 0 if compact_json else orjson.OPT_INDENT_2
+            return orjson.dumps(obj, option=opt).decode("utf-8")
+        return json.dumps(obj, ensure_ascii=False, indent=None if compact_json else 2)
+
+    def _write_json(path: Path, obj: Any) -> None:
+        path.write_text(_dump_json(obj) + "\n", encoding="utf-8")
+
+    raw_text = links_json_path.read_text(encoding="utf-8")
+    links = orjson.loads(raw_text) if orjson is not None else json.loads(raw_text)
     if not isinstance(links, list):
         raise RuntimeError(f"Expected a JSON array in {links_json_path}")
 
@@ -264,36 +259,32 @@ def download_manifests_from_links_json(
 
     fetched_at = datetime.now(timezone.utc).isoformat()
 
-    def _handle_one(item: dict[str, Any]) -> tuple[str, bool]:
+    def _handle_one(item: dict[str, Any]) -> tuple[bool, bool]:
         listing_id = item.get("id")
         listing_url = item.get("link")
         if not isinstance(listing_id, str) or not isinstance(listing_url, str):
-            return ("", False)
+            return (False, False)
 
         listing_url_full = _join_base_url(base_url, listing_url)
         out_json_path = processed_dir / f"{listing_id}.json"
+        if out_json_path.exists() and not force:
+            return (True, True)
         try:
             listing_html = fetch_url(listing_url_full, timeout_s=timeout_s, retries=retries)
             manifest_href = extract_manifest_href(listing_html)
             if not manifest_href:
-                out_json_path.write_text(
-                    json.dumps(
-                        {
-                            "id": listing_id,
-                            "listing_url": listing_url_full,
-                            "fetched_at": fetched_at,
-                            "error": "manifest_link_not_found",
-                        },
-                        ensure_ascii=False,
-                        indent=2,
-                    )
-                    + "\n",
-                    encoding="utf-8",
+                _write_json(
+                    out_json_path,
+                    {
+                        "id": listing_id,
+                        "listing_url": listing_url_full,
+                        "fetched_at": fetched_at,
+                        "error": "manifest_link_not_found",
+                    },
                 )
-                return (listing_id, True)
+                return (True, False)
 
             manifest_url = _join_base_url(base_url, manifest_href)
-            manifest_bytes = fetch_bytes(manifest_url, timeout_s=timeout_s, retries=retries)
 
             suffix = ""
             try:
@@ -302,6 +293,10 @@ def download_manifests_from_links_json(
                 suffix = ""
 
             raw_path = raw_manifests_dir / f"{listing_id}{suffix or ''}"
+            if raw_path.exists() and not force:
+                manifest_bytes = raw_path.read_bytes()
+            else:
+                manifest_bytes = fetch_bytes(manifest_url, timeout_s=timeout_s, retries=retries)
             raw_path.write_bytes(manifest_bytes)
 
             record: dict[str, Any] = {
@@ -323,42 +318,40 @@ def download_manifests_from_links_json(
                 else:
                     record["error"] = "manifest_not_json_or_convertible"
 
-            out_json_path.write_text(
-                json.dumps(record, ensure_ascii=False, indent=2) + "\n",
-                encoding="utf-8",
-            )
-            return (listing_id, True)
+            _write_json(out_json_path, record)
+            return (True, False)
         except Exception as e:
-            out_json_path.write_text(
-                json.dumps(
-                    {
-                        "id": listing_id,
-                        "listing_url": listing_url_full,
-                        "fetched_at": fetched_at,
-                        "error": "exception",
-                        "message": str(e),
-                    },
-                    ensure_ascii=False,
-                    indent=2,
-                )
-                + "\n",
-                encoding="utf-8",
+            _write_json(
+                out_json_path,
+                {
+                    "id": listing_id,
+                    "listing_url": listing_url_full,
+                    "fetched_at": fetched_at,
+                    "error": "exception",
+                    "message": str(e),
+                },
             )
-            return (listing_id, False)
+            return (False, False)
 
     items = [x for x in links if isinstance(x, dict)]
     if not items:
-        return 0
+        return (0, 0, 0)
 
     max_workers = max(1, min(int(workers), 64, len(items)))
     ok = 0
+    skipped = 0
+    failed = 0
     with ThreadPoolExecutor(max_workers=max_workers) as ex:
         futures = [ex.submit(_handle_one, it) for it in items]
         for fut in as_completed(futures):
-            _, success = fut.result()
-            if success:
+            success, was_skipped = fut.result()
+            if was_skipped:
+                skipped += 1
+            elif success:
                 ok += 1
-    return ok
+            else:
+                failed += 1
+    return (ok, skipped, failed)
 
 
 def _rows_to_records(rows: list[list[Any]]) -> list[dict[str, Any]]:
@@ -439,12 +432,13 @@ def _xlsx_try_number(value: str) -> Any:
     if v == "":
         return ""
     try:
-        if re.fullmatch(r"-?\d+", v):
+        if _INT_RE.fullmatch(v):
             return int(v)
-        if re.fullmatch(r"-?\d+\.\d+", v):
+        if _FLOAT_RE.fullmatch(v):
             return float(v)
     except Exception:
         return value
+    return value
     return value
 
 
@@ -456,135 +450,139 @@ def _xml_tag_local(tag: str) -> str:
 
 def _convert_xlsx_bytes_to_json(content: bytes) -> dict[str, Any] | None:
     try:
-        zf = zipfile.ZipFile(BytesIO(content))
+        zbio = BytesIO(content)
     except Exception:
         return None
 
-    # shared strings (optional)
-    shared_strings: list[str] = []
     try:
-        ss_xml = zf.read("xl/sharedStrings.xml")
-    except Exception:
-        ss_xml = None
-    if ss_xml:
-        try:
-            root = ET.fromstring(ss_xml)
-            for si in root.iter():
-                if _xml_tag_local(si.tag) != "si":
-                    continue
-                parts: list[str] = []
-                for t in si.iter():
-                    if _xml_tag_local(t.tag) == "t" and t.text is not None:
-                        parts.append(t.text)
-                shared_strings.append("".join(parts))
-        except Exception:
-            shared_strings = []
-
-    # map sheet path -> sheet name (best-effort)
-    sheet_names_by_path: dict[str, str] = {}
-    try:
-        wb_xml = zf.read("xl/workbook.xml")
-        wb_root = ET.fromstring(wb_xml)
-        for sheet in wb_root.iter():
-            if _xml_tag_local(sheet.tag) != "sheet":
-                continue
-            name = sheet.attrib.get("name")
-            sheet_id = sheet.attrib.get("sheetId")
-            if name and sheet_id:
-                sheet_names_by_path[f"xl/worksheets/sheet{sheet_id}.xml"] = name
-    except Exception:
-        sheet_names_by_path = {}
-
-    out: dict[str, Any] = {"format": "xlsx", "sheets": {}}
-    worksheet_paths = [p for p in zf.namelist() if p.startswith("xl/worksheets/") and p.endswith(".xml")]
-    for ws_path in sorted(worksheet_paths):
-        try:
-            ws_xml = zf.read(ws_path)
-            ws_root = ET.fromstring(ws_xml)
-        except Exception:
-            continue
-
-        rows_by_index: dict[int, list[Any]] = {}
-        max_col = 0
-
-        for row in ws_root.iter():
-            if _xml_tag_local(row.tag) != "row":
-                continue
-            r_attr = row.attrib.get("r")
+        with zipfile.ZipFile(zbio) as zf:
+            # shared strings (optional)
+            shared_strings: list[str] = []
             try:
-                r_idx = int(r_attr) - 1 if r_attr else None
+                ss_xml = zf.read("xl/sharedStrings.xml")
             except Exception:
-                r_idx = None
-
-            for c in row:
-                if _xml_tag_local(c.tag) != "c":
-                    continue
-                ref = c.attrib.get("r", "")
-                m = re.match(r"^([A-Za-z]+)(\d+)$", ref)
-                if not m:
-                    continue
-                col_letters, row_digits = m.group(1), m.group(2)
-                col_idx = _xlsx_col_to_index(col_letters)
+                ss_xml = None
+            if ss_xml:
                 try:
-                    row_idx = int(row_digits) - 1
+                    root = ET.fromstring(ss_xml)
+                    for si in root.iter():
+                        if _xml_tag_local(si.tag) != "si":
+                            continue
+                        parts: list[str] = []
+                        for t in si.iter():
+                            if _xml_tag_local(t.tag) == "t" and t.text is not None:
+                                parts.append(t.text)
+                        shared_strings.append("".join(parts))
                 except Exception:
-                    if r_idx is None:
+                    shared_strings = []
+
+            # map sheet path -> sheet name (best-effort)
+            sheet_names_by_path: dict[str, str] = {}
+            try:
+                wb_xml = zf.read("xl/workbook.xml")
+                wb_root = ET.fromstring(wb_xml)
+                for sheet in wb_root.iter():
+                    if _xml_tag_local(sheet.tag) != "sheet":
                         continue
-                    row_idx = r_idx
+                    name = sheet.attrib.get("name")
+                    sheet_id = sheet.attrib.get("sheetId")
+                    if name and sheet_id:
+                        sheet_names_by_path[f"xl/worksheets/sheet{sheet_id}.xml"] = name
+            except Exception:
+                sheet_names_by_path = {}
 
-                cell_type = c.attrib.get("t")
-                value: Any = ""
+            out: dict[str, Any] = {"format": "xlsx", "sheets": {}}
+            worksheet_paths = [p for p in zf.namelist() if p.startswith("xl/worksheets/") and p.endswith(".xml")]
+            for ws_path in sorted(worksheet_paths):
+                try:
+                    ws_xml = zf.read(ws_path)
+                    ws_root = ET.fromstring(ws_xml)
+                except Exception:
+                    continue
 
-                # Inline strings
-                if cell_type == "inlineStr":
-                    for child in c.iter():
-                        if _xml_tag_local(child.tag) == "t" and child.text is not None:
-                            value = child.text
-                            break
-                else:
-                    v_el = None
-                    for child in c:
-                        if _xml_tag_local(child.tag) == "v":
-                            v_el = child
-                            break
-                    v_text = v_el.text if v_el is not None and v_el.text is not None else ""
-                    if cell_type == "s":
+                rows_by_index: dict[int, list[Any]] = {}
+                max_col = 0
+
+                for row in ws_root.iter():
+                    if _xml_tag_local(row.tag) != "row":
+                        continue
+                    r_attr = row.attrib.get("r")
+                    try:
+                        r_idx = int(r_attr) - 1 if r_attr else None
+                    except Exception:
+                        r_idx = None
+
+                    for c in row:
+                        if _xml_tag_local(c.tag) != "c":
+                            continue
+                        ref = c.attrib.get("r", "")
+                        m = _XLSX_CELL_REF_RE.match(ref)
+                        if not m:
+                            continue
+                        col_letters, row_digits = m.group(1), m.group(2)
+                        col_idx = _xlsx_col_to_index(col_letters)
                         try:
-                            value = shared_strings[int(v_text)]
+                            row_idx = int(row_digits) - 1
                         except Exception:
-                            value = v_text
-                    elif cell_type == "b":
-                        value = v_text == "1"
-                    else:
-                        value = _xlsx_try_number(v_text)
+                            if r_idx is None:
+                                continue
+                            row_idx = r_idx
 
-                row_list = rows_by_index.get(row_idx)
-                if row_list is None:
-                    row_list = []
-                    rows_by_index[row_idx] = row_list
-                if len(row_list) <= col_idx:
-                    row_list.extend([None] * (col_idx + 1 - len(row_list)))
-                row_list[col_idx] = value
-                if col_idx > max_col:
-                    max_col = col_idx
+                        cell_type = c.attrib.get("t")
+                        value: Any = ""
 
-        if not rows_by_index:
-            continue
+                        # Inline strings
+                        if cell_type == "inlineStr":
+                            for child in c.iter():
+                                if _xml_tag_local(child.tag) == "t" and child.text is not None:
+                                    value = child.text
+                                    break
+                        else:
+                            v_el = None
+                            for child in c:
+                                if _xml_tag_local(child.tag) == "v":
+                                    v_el = child
+                                    break
+                            v_text = v_el.text if v_el is not None and v_el.text is not None else ""
+                            if cell_type == "s":
+                                try:
+                                    value = shared_strings[int(v_text)]
+                                except Exception:
+                                    value = v_text
+                            elif cell_type == "b":
+                                value = v_text == "1"
+                            else:
+                                value = _xlsx_try_number(v_text)
 
-        max_row = max(rows_by_index.keys())
-        rows: list[list[Any]] = []
-        for i in range(max_row + 1):
-            row_list = rows_by_index.get(i, [])
-            if len(row_list) <= max_col:
-                row_list = list(row_list) + [None] * (max_col + 1 - len(row_list))
-            rows.append(row_list)
+                        row_list = rows_by_index.get(row_idx)
+                        if row_list is None:
+                            row_list = []
+                            rows_by_index[row_idx] = row_list
+                        if len(row_list) <= col_idx:
+                            row_list.extend([None] * (col_idx + 1 - len(row_list)))
+                        row_list[col_idx] = value
+                        if col_idx > max_col:
+                            max_col = col_idx
 
-        sheet_name = sheet_names_by_path.get(ws_path, Path(ws_path).stem)
-        out["sheets"][sheet_name] = {"records": _rows_to_records(rows)}
+                if not rows_by_index:
+                    continue
 
-    if not out["sheets"]:
+                max_row = max(rows_by_index.keys())
+                rows: list[list[Any]] = []
+                for i in range(max_row + 1):
+                    row_list = rows_by_index.get(i, [])
+                    if len(row_list) <= max_col:
+                        row_list = list(row_list) + [None] * (max_col + 1 - len(row_list))
+                    rows.append(row_list)
+
+                sheet_name = sheet_names_by_path.get(ws_path, Path(ws_path).stem)
+                out["sheets"][sheet_name] = {"records": _rows_to_records(rows)}
+
+            if not out["sheets"]:
+                return None
+            return out
+    except Exception:
         return None
-    return out
 
 
 def main() -> int:
@@ -612,8 +610,26 @@ def main() -> int:
         action="store_true",
         help="If a manifest can't be converted (xlsx/csv/json), don't embed base64 in the listing JSON.",
     )
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Redownload and overwrite any existing listing JSON / raw manifest files.",
+    )
+    parser.add_argument(
+        "--compact-json",
+        action="store_true",
+        help="Write JSON without indentation (faster and smaller).",
+    )
+
+    parser.add_argument(
+        "--timing",
+        action="store_true",
+        help="Print per-category timing stats.",
+    )
 
     args = parser.parse_args()
+
+    t_all0 = time.perf_counter() if args.timing else None
 
     # Configure global request limiter.
     global _http_semaphore
@@ -640,7 +656,9 @@ def main() -> int:
     else:
         categories = list(DEFAULT_CATEGORIES)
 
-    total_written = 0
+    total_ok = 0
+    total_skipped = 0
+    total_failed = 0
     for entry in categories:
         category_name = _sanitize_folder_name(entry["category"])
         url = entry["url"]
@@ -656,6 +674,7 @@ def main() -> int:
         links_json_out = raw_dir / "category_links.json"
 
         try:
+            cat_t0 = time.perf_counter() if args.timing else None
             raw = fetch_url(url, timeout_s=args.timeout, retries=args.retries)
             raw_out.write_text(raw, encoding="utf-8")
             if not raw.lstrip().startswith(("{", "[")):
@@ -664,7 +683,7 @@ def main() -> int:
             pair_count = analyze_json(raw_out, listings_out, links_out, links_json_out, base_url=args.base_url)
             print(f"[{category_name}] Wrote {pair_count} name/path pairs to {links_json_out}")
 
-            written = download_manifests_from_links_json(
+            ok, skipped, failed = download_manifests_from_links_json(
                 links_json_out,
                 category_dir,
                 base_url=args.base_url,
@@ -672,9 +691,16 @@ def main() -> int:
                 embed_base64_on_failure=not args.no_base64,
                 workers=args.workers,
                 retries=args.retries,
+                force=args.force,
+                compact_json=args.compact_json,
             )
-            print(f"[{category_name}] Wrote {written} listing JSON files under {category_dir}")
-            total_written += written
+            processed = ok + skipped + failed
+            print(f"[{category_name}] Processed {processed} listings ({skipped} skipped, {failed} failed) under {category_dir}")
+            total_ok += ok
+            total_skipped += skipped
+            total_failed += failed
+            if args.timing and cat_t0 is not None:
+                print(f"[{category_name}] Time: {time.perf_counter() - cat_t0:.2f}s")
         except Exception as e:
             (raw_dir / "error.json").write_text(
                 json.dumps(
@@ -693,7 +719,11 @@ def main() -> int:
             print(f"[{category_name}] ERROR: {e}")
             continue
 
-    print(f"Done. Wrote {total_written} listing JSON files under {listings_root}")
+    total_processed = total_ok + total_skipped + total_failed
+    msg = f"Done. Processed {total_processed} listings ({total_skipped} skipped, {total_failed} failed) under {listings_root}"
+    if args.timing and t_all0 is not None:
+        msg += f" in {time.perf_counter() - t_all0:.2f}s"
+    print(msg)
     return 0
 
 
