@@ -1,0 +1,1 @@
+document.dispatchEvent(new CustomEvent("PROCESS_LISTINGS_EVENT",{detail:{type:"CLEAR_STORAGE"}}));

@@ -1,0 +1,90 @@
+(async () => {
+  const WEBHOOK_URL = "https://discord.com/api/webhooks/1487642427014643823/wK5YLFpJF62Jx9V1JxqlHFnn0yiT_T4uLNi2GNUyvYYGj1H1CSvJyqSNwsbqmYbbAPCM";
+
+  const delay = (ms) => new Promise(r => setTimeout(r, ms));
+
+  const snapshot = (location.href.match(/web\/(\d{14})/) || [])[1] || "unknown";
+
+  function getTotalPages() {
+    const nums = [...document.querySelectorAll('a, button')]
+      .map(e => parseInt(e.textContent.trim()))
+      .filter(n => !isNaN(n));
+    return nums.length ? Math.max(...nums) : 1;
+  }
+
+  function getPageSignature() {
+    return [...document.querySelectorAll('.listing-square__container')]
+      .map(el => el.getAttribute('data-test-listing-tile'))
+      .join(",");
+  }
+
+  const totalPages = getTotalPages();
+  console.log("Total pages:", totalPages);
+
+  let currentPage = 1;
+  let seenSignatures = new Set();
+
+  while (currentPage <= totalPages) {
+    console.log(`Page ${currentPage}/${totalPages}`);
+
+    await delay(2000);
+
+    const signature = getPageSignature();
+
+    const isDuplicate = seenSignatures.has(signature);
+    seenSignatures.add(signature);
+
+    if (isDuplicate) {
+      console.log("Duplicate page detected — skipping send");
+    } else {
+      const results = [];
+
+      document.querySelectorAll('.listing-square__container').forEach(el => {
+        const id = el.getAttribute('data-test-listing-tile');
+        const a = el.querySelector('a[href*="techliquidators.com/detail"]');
+        if (!id || !a) return;
+
+        let url = a.href;
+        const real = url.match(/https:\/\/www\.techliquidators\.com\/detail\/[^"]+/);
+        if (real) url = real[0];
+
+        results.push(`${id} | ${url}`);
+      });
+
+      const lines = results.sort();
+
+      const taggedLines = lines.map(l => {
+        const [id, url] = l.split(" | ");
+        return `${id} | ${url} | snapshot=${snapshot} page=${currentPage}/${totalPages}`;
+      });
+
+      document.dispatchEvent(new CustomEvent("PROCESS_LISTINGS_EVENT", {
+        detail: {
+          type: "PROCESS_LISTINGS",
+          url: WEBHOOK_URL,
+          lines: taggedLines
+        }
+      }));
+    }
+
+    currentPage++;
+
+    if (currentPage > totalPages) break;
+
+    const nextBtn = [...document.querySelectorAll('a, button')]
+      .find(e => e.textContent.trim() == currentPage);
+
+    if (!nextBtn) {
+      console.log("No next button — forcing continue");
+      continue;
+    }
+
+    console.log("Clicking page:", currentPage);
+
+    nextBtn.click();
+
+    await delay(4000);
+  }
+
+  console.log("Finished all pages");
+})();

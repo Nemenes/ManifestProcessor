@@ -1,0 +1,13 @@
+chrome.storage.local.get(["all_ids", "unique_ids"]).then(data => {
+  const blob = new Blob(
+    [JSON.stringify(data, null, 2)],
+    { type: "application/json" }
+  );
+
+  const url = URL.createObjectURL(blob);
+
+  chrome.downloads.download({
+    url,
+    filename: "listings.json"
+  });
+});
