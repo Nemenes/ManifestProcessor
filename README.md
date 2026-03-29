@@ -8,6 +8,7 @@ RUN grab_all_id_jsons_from_api.py SECOND
 -makes a main ID file in main directory
 -roughly categorizes jsons
 -old&live jsons in Older/All/_master
+-its not frozen, let it run till completion
 
 You wont need it but there is the chrome extension to scrape all wayback IDs by hand, incase theres new snapshots.
 
