@@ -9,6 +9,7 @@ import random
 
 # ===================== CONFIG =====================
 BASE_DETAIL_API = "https://www.techliquidators.com/api/detail/"
+BASE_PRIME_URL = "https://www.techliquidators.com/"
 
 ROOT = Path("TechLiquidators Listings")
 NEWEST = ROOT / "Newest" / "history_ids.txt"
@@ -21,28 +22,44 @@ ALL_DIR = OLDER_ROOT / "All"
 SOLD_DIR = OLDER_ROOT / "Sold"
 LIVE_DIR = OLDER_ROOT / "Live"
 
-TIMEOUT = 20
+CONNECT_TIMEOUT = 10
+READ_TIMEOUT = 30
 DELAY_RANGE = (0.05, 0.15)
+MAX_RETRIES = 3
 
 # ===================== SESSION =====================
-session = requests.Session()
+def create_session():
+    s = requests.Session()
+    s.headers.update({
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "en-US,en;q=0.9",
+        "x-requested-with": "XMLHttpRequest",
+        "Cache-Control": "no-cache",
+        "Pragma": "no-cache",
+        "apiversion": "5",
+        "Connection": "close",
+    })
+    return s
 
-session.headers.update({
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
-    "Accept": "application/json",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Referer": "https://www.techliquidators.com/",
-    "Origin": "https://www.techliquidators.com",
-    "apiversion": "5",
-    "x-requested-with": "XMLHttpRequest",
-    "Cache-Control": "no-cache",
-    "Pragma": "no-cache",
-})
 
-# OPTIONAL: paste cookies if needed
-session.cookies.update({
-    # "_session_id": "...",
-})
+session = create_session()
+
+
+def prime_session():
+    """Prime homepage once"""
+    print("[SESSION] Priming homepage...")
+
+    r = session.get(
+        BASE_PRIME_URL,
+        timeout=(CONNECT_TIMEOUT, READ_TIMEOUT)
+    )
+
+    if r.status_code != 200:
+        raise Exception(f"Session prime failed: {r.status_code}")
+
+    print("[SESSION] Ready")
+
 
 # ===================== STATS =====================
 stats = {
@@ -102,11 +119,23 @@ def get_existing_ids():
 def fetch_detail(_id):
     url = BASE_DETAIL_API + _id
 
-    while True:
+    for attempt in range(1, MAX_RETRIES + 1):
         try:
-            print(f"[FETCH] {_id}")
+            headers = {
+                "accept": "application/json",
+                "x-requested-with": "XMLHttpRequest",
+                "referer": f"https://www.techliquidators.com/detail/{_id}",
+                "User-Agent": session.headers["User-Agent"],
+                "apiversion": "5",
+            }
 
-            r = session.get(url, timeout=TIMEOUT)
+            print(f"[FETCH] {_id} (attempt {attempt})")
+
+            r = session.get(
+                url,
+                headers=headers,
+                timeout=(CONNECT_TIMEOUT, READ_TIMEOUT)
+            )
 
             if r.status_code == 200:
                 data = r.json()
@@ -119,31 +148,26 @@ def fetch_detail(_id):
                 time.sleep(random.uniform(*DELAY_RANGE))
                 return data
 
+            elif r.status_code == 404:
+                print(f"[404] {_id} → does not exist")
+                return None
+
             elif r.status_code == 429:
                 stats["rate_limited"] += 1
-
-                retry_after = r.headers.get("Retry-After")
-
-                if retry_after:
-                    try:
-                        wait_time = float(retry_after)
-                    except:
-                        wait_time = 2
-                else:
-                    wait_time = 2
-
-                print(f"[429] {_id} → waiting {wait_time}s and retrying SAME ID")
-
-                time.sleep(wait_time)
-                continue  # 🔁 retry SAME ID
+                wait = float(r.headers.get("Retry-After", 2))
+                print(f"[429] waiting {wait}s")
+                time.sleep(wait)
+                continue
 
             else:
                 print(f"[HTTP {r.status_code}] {_id}")
-                return None
 
         except Exception as e:
             print(f"[ERROR] {_id} → {e}")
-            return None
+
+        time.sleep(2 * attempt)
+
+    return None
 
 
 # ===================== EXTRACTION =====================
@@ -189,12 +213,10 @@ def process_ids(data):
         base_dir = ALL_DIR / category / condition / _id
         base_dir.mkdir(parents=True, exist_ok=True)
 
-        # SAVE DETAIL
         (base_dir / f"{_id}_detail.json").write_text(
             json.dumps(detail, indent=2), encoding="utf-8"
         )
 
-        # ===================== AUCTION =====================
         auction = detail.get("auction")
 
         if isinstance(auction, dict):
@@ -211,7 +233,6 @@ def process_ids(data):
         else:
             print(f"[NO AUCTION FILE] {_id}")
 
-        # ===================== STATUS =====================
         active = detail.get("active_auction")
 
         if active is True:
@@ -230,6 +251,8 @@ def main():
     ALL_DIR.mkdir(parents=True, exist_ok=True)
     SOLD_DIR.mkdir(parents=True, exist_ok=True)
     LIVE_DIR.mkdir(parents=True, exist_ok=True)
+
+    prime_session()  # ✅ ONLY ONCE HERE
 
     data = build_id_list()
 
