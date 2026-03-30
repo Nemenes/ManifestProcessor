@@ -9,7 +9,6 @@ import random
 
 # ===================== CONFIG =====================
 BASE_DETAIL_API = "https://www.techliquidators.com/api/detail/"
-BASE_MATCH_API = "https://www.techliquidators.com/api/listing_matches/"
 
 ROOT = Path("TechLiquidators Listings")
 NEWEST = ROOT / "Newest" / "history_ids.txt"
@@ -21,19 +20,36 @@ OLDER_ROOT = ROOT / "Older"
 ALL_DIR = OLDER_ROOT / "All"
 SOLD_DIR = OLDER_ROOT / "Sold"
 LIVE_DIR = OLDER_ROOT / "Live"
-ERROR_DIR = OLDER_ROOT / "Errors"
 
 TIMEOUT = 20
 DELAY_RANGE = (0.05, 0.15)
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0",
-    "Accept": "application/json, text/plain, */*",
-}
+# ===================== SESSION =====================
+session = requests.Session()
 
+# 🔴 CRITICAL HEADERS (from your PowerShell)
+session.headers.update({
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+    "Accept": "application/json",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Referer": "https://www.techliquidators.com/",
+    "Origin": "https://www.techliquidators.com",
+    "apiversion": "5",
+    "x-requested-with": "XMLHttpRequest",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache",
+})
+
+# 🔴 OPTIONAL BUT IMPORTANT (paste your cookies here if needed)
+session.cookies.update({
+    # Example (replace with yours if needed):
+    # "_session_id": "YOUR_SESSION_ID",
+    # "INGRESSCOOKIE": "...",
+})
+
+# ===================== STATS =====================
 stats = {
     "ok": 0,
-    "partial": 0,
     "failed": 0,
     "rate_limited": 0,
     "skipped": 0
@@ -74,7 +90,7 @@ def build_id_list():
     output = [{"id": i, "url": u} for i, u in sorted(combined.items())]
     OUTPUT_JSON.write_text(json.dumps(output, indent=2), encoding="utf-8")
 
-    print(f"[ID LIST] {len(output)} IDs built")
+    print(f"[ID LIST] Built {len(output)} IDs")
     return output
 
 
@@ -86,20 +102,36 @@ def get_existing_ids():
 
 
 # ===================== HTTP =====================
-def fetch_json(url):
+def fetch_detail(_id):
+    url = BASE_DETAIL_API + _id
+
     try:
-        r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+        print(f"[FETCH] {_id}")
+
+        r = session.get(url, timeout=TIMEOUT)
 
         if r.status_code == 200:
-            time.sleep(random.uniform(*DELAY_RANGE))
-            return r.json()
+            data = r.json()
 
-        if r.status_code == 429:
+            if "auction" in data:
+                print(f"[OK] {_id} → auction present")
+            else:
+                print(f"[WARN] {_id} → NO auction in response")
+
+            time.sleep(random.uniform(*DELAY_RANGE))
+            return data
+
+        elif r.status_code == 429:
             stats["rate_limited"] += 1
+            print(f"[429] {_id}")
+
+        else:
+            print(f"[HTTP {r.status_code}] {_id}")
 
         return None
 
-    except Exception:
+    except Exception as e:
+        print(f"[ERROR] {_id} → {e}")
         return None
 
 
@@ -115,12 +147,10 @@ def extract_category(detail):
     try:
         top = detail.get("top_categories", {})
 
-        # prefer MSRP
         msrp = top.get("msrp")
         if isinstance(msrp, list) and msrp:
             return msrp[0]["name"].replace("/", "-").strip()
 
-        # fallback to qty
         qty = top.get("qty")
         if isinstance(qty, list) and qty:
             return qty[0]["name"].replace("/", "-").strip()
@@ -131,70 +161,58 @@ def extract_category(detail):
     return "Unknown"
 
 
-# ===================== NORMALIZE =====================
-def normalize(_id, detail, match):
-    return {
-        "id": _id,
-        "status": (
-            (detail or {}).get("status")
-            or (detail or {}).get("item", {}).get("status")
-            or (match or {}).get("status")
-        ),
-        "winning_bid_amount_cents": (
-            (detail or {}).get("winning_bid_amount_cents")
-            or (detail or {}).get("item", {}).get("winning_bid_amount_cents")
-        ),
-        "category": extract_category(detail),
-        "condition": extract_condition(detail),
-        "auction": (
-            (detail or {}).get("auction")
-            or (detail or {}).get("item", {}).get("auction")
-        ),
-        "raw": {
-            "detail": detail,
-            "listing_match": match
-        }
-    }
-
-
 # ===================== PROCESS =====================
 def process_ids(data):
     for item in data:
         _id = item["id"]
 
-        detail = fetch_json(BASE_DETAIL_API + _id)
-        match = fetch_json(BASE_MATCH_API + _id)
+        detail = fetch_detail(_id)
 
-        if not detail and not match:
+        if not detail:
             stats["failed"] += 1
             continue
 
-        merged = normalize(_id, detail, match)
+        category = extract_category(detail)
+        condition = extract_condition(detail)
 
-        base_dir = ALL_DIR / "_master" / _id
+        base_dir = ALL_DIR / category / condition / _id
         base_dir.mkdir(parents=True, exist_ok=True)
 
-        (base_dir / f"{_id}_merged.json").write_text(
-            json.dumps(merged, indent=2), encoding="utf-8"
+        # SAVE DETAIL
+        (base_dir / f"{_id}_detail.json").write_text(
+            json.dumps(detail, indent=2), encoding="utf-8"
         )
 
-        category = merged["category"]
-        condition = merged["condition"]
-        status = merged["status"]
+        # ===================== AUCTION =====================
+        auction = detail.get("auction")
 
-        target_all = ALL_DIR / category / condition / _id
-        shutil.copytree(base_dir, target_all, dirs_exist_ok=True)
+        if isinstance(auction, dict):
+            winbid = auction.get("winning_bid_amount_cents")
+            has_winbid = isinstance(winbid, (int, float)) and winbid > 0
 
-        if status == "sold":
-            shutil.copytree(base_dir, SOLD_DIR / category / condition / _id, dirs_exist_ok=True)
+            filename = "auction_WINBID.json" if has_winbid else "auction.json"
 
-        elif status == "active":
-            shutil.copytree(base_dir, LIVE_DIR / category / condition / _id, dirs_exist_ok=True)
+            (base_dir / filename).write_text(
+                json.dumps(auction, indent=2), encoding="utf-8"
+            )
 
-        if detail and match:
-            stats["ok"] += 1
+            print(f"[AUCTION SAVED] {_id} → {filename}")
+
         else:
-            stats["partial"] += 1
+            print(f"[NO AUCTION FILE] {_id}")
+
+        # ===================== STATUS =====================
+        active = detail.get("active_auction")
+
+        if active is True:
+            shutil.copytree(base_dir, LIVE_DIR / category / condition / _id, dirs_exist_ok=True)
+            print(f"[LIVE] {_id}")
+
+        elif active is False:
+            shutil.copytree(base_dir, SOLD_DIR / category / condition / _id, dirs_exist_ok=True)
+            print(f"[SOLD] {_id}")
+
+        stats["ok"] += 1
 
 
 # ===================== MAIN =====================
@@ -202,7 +220,6 @@ def main():
     ALL_DIR.mkdir(parents=True, exist_ok=True)
     SOLD_DIR.mkdir(parents=True, exist_ok=True)
     LIVE_DIR.mkdir(parents=True, exist_ok=True)
-    ERROR_DIR.mkdir(parents=True, exist_ok=True)
 
     data = build_id_list()
 
@@ -210,7 +227,7 @@ def main():
     filtered = [d for d in data if d["id"] not in existing]
 
     stats["skipped"] = len(data) - len(filtered)
-    print(f"[RESUME] Skipped {stats['skipped']}")
+    print(f"[RESUME] Skipped {stats['skipped']} IDs")
 
     process_ids(filtered)
 
