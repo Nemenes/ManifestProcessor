@@ -78,23 +78,55 @@ def write_sanitized_pairs(links_json_path: Path, out_path: Path, base_url: str =
 def load_history(history_file: Path):
     ids=set(); lines=set()
     if history_file.exists():
-        for line in history_file.read_text().splitlines():
-            if " | " not in line: continue
-            ids.add(line.split(" | ")[0])
-            lines.add(line)
+        for line in history_file.read_text(encoding="utf-8").splitlines():
+            parts = line.split(" | ")
+            if len(parts) >= 1:
+                ids.add(parts[0].strip())
+                lines.add(line.strip())
     return ids, lines
 
 def update_history(sanitized_path: Path, ids:set, lines:set):
-    new=0
+    new_lines = []
     for line in sanitized_path.read_text().splitlines():
-        if " | " not in line: continue
+        if " | " not in line:
+            continue
         i=line.split(" | ")[0]
         if i not in ids:
-            ids.add(i); lines.add(line); new+=1
-    return new
+            ids.add(i)
+            lines.add(line)
+            new_lines.append(line)
+    return new_lines
 
-def save_history(history_file: Path, lines:set):
-    history_file.write_text("\n".join(sorted(lines))+"\n", encoding="utf-8")
+def append_history(history_file: Path, new_lines:list):
+    if not new_lines:
+        return
+    with history_file.open("a", encoding="utf-8") as f:
+        for line in new_lines:
+            f.write(line + "\n")
+
+def dedupe_history_file(history_file: Path):
+    if not history_file.exists():
+        return
+
+    seen_ids = set()
+    unique_lines = []
+
+    for line in history_file.read_text(encoding="utf-8").splitlines():
+        if " | " not in line:
+            continue
+
+        i = line.split(" | ")[0].strip()
+
+        if i not in seen_ids:
+            seen_ids.add(i)
+            unique_lines.append(line.strip())
+
+    tmp = history_file.with_suffix(".tmp")
+    tmp.write_text("\n".join(unique_lines) + "\n", encoding="utf-8")
+    tmp.replace(history_file)
+
+
+
 DEFAULT_WORKERS = 8
 DEFAULT_RETRIES = 3
 DEFAULT_HTTP_TIMEOUT_S = 60
@@ -460,6 +492,8 @@ def main() -> int:
     listings_root.mkdir(parents=True, exist_ok=True)
 
     history_file = listings_root / "history_ids.txt"
+
+    dedupe_history_file(history_file)
     id_set, line_set = load_history(history_file)
     categories: list[dict[str, str]] = []
     if args.categories_file:
@@ -506,8 +540,9 @@ def main() -> int:
             sanitized_out = category_dir / "sanitized.txt"
             write_sanitized_pairs(links_json_out, sanitized_out, base_url=args.base_url)
 
-            new = update_history(sanitized_out, id_set, line_set)
-            print(f"[{category_name}] New IDs added: {new}")
+            new_lines = update_history(sanitized_out, id_set, line_set)
+            append_history(history_file, new_lines)
+            print(f"[{category_name}] New IDs added: {len(new_lines)}")
             ok, skipped, failed = download_listing_details_from_links_json(
                 links_json_out,
                 category_dir,
@@ -543,7 +578,7 @@ def main() -> int:
             print(f"[{category_name}] ERROR: {e}")
             continue
     total_processed = total_ok + total_skipped + total_failed
-    save_history(history_file, line_set)
+    
     print(f"TOTAL UNIQUE IDs: {len(id_set)}")
 
     msg = f"Done. Processed {total_processed} listings ({total_skipped} skipped, {total_failed} failed) under {listings_root}"
