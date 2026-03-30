@@ -27,7 +27,6 @@ DELAY_RANGE = (0.05, 0.15)
 # ===================== SESSION =====================
 session = requests.Session()
 
-# 🔴 CRITICAL HEADERS (from your PowerShell)
 session.headers.update({
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
     "Accept": "application/json",
@@ -40,11 +39,9 @@ session.headers.update({
     "Pragma": "no-cache",
 })
 
-# 🔴 OPTIONAL BUT IMPORTANT (paste your cookies here if needed)
+# OPTIONAL: paste cookies if needed
 session.cookies.update({
-    # Example (replace with yours if needed):
-    # "_session_id": "YOUR_SESSION_ID",
-    # "INGRESSCOOKIE": "...",
+    # "_session_id": "...",
 })
 
 # ===================== STATS =====================
@@ -105,34 +102,48 @@ def get_existing_ids():
 def fetch_detail(_id):
     url = BASE_DETAIL_API + _id
 
-    try:
-        print(f"[FETCH] {_id}")
+    while True:
+        try:
+            print(f"[FETCH] {_id}")
 
-        r = session.get(url, timeout=TIMEOUT)
+            r = session.get(url, timeout=TIMEOUT)
 
-        if r.status_code == 200:
-            data = r.json()
+            if r.status_code == 200:
+                data = r.json()
 
-            if "auction" in data:
-                print(f"[OK] {_id} → auction present")
+                if "auction" in data:
+                    print(f"[OK] {_id} → auction present")
+                else:
+                    print(f"[WARN] {_id} → NO auction")
+
+                time.sleep(random.uniform(*DELAY_RANGE))
+                return data
+
+            elif r.status_code == 429:
+                stats["rate_limited"] += 1
+
+                retry_after = r.headers.get("Retry-After")
+
+                if retry_after:
+                    try:
+                        wait_time = float(retry_after)
+                    except:
+                        wait_time = 2
+                else:
+                    wait_time = 2
+
+                print(f"[429] {_id} → waiting {wait_time}s and retrying SAME ID")
+
+                time.sleep(wait_time)
+                continue  # 🔁 retry SAME ID
+
             else:
-                print(f"[WARN] {_id} → NO auction in response")
+                print(f"[HTTP {r.status_code}] {_id}")
+                return None
 
-            time.sleep(random.uniform(*DELAY_RANGE))
-            return data
-
-        elif r.status_code == 429:
-            stats["rate_limited"] += 1
-            print(f"[429] {_id}")
-
-        else:
-            print(f"[HTTP {r.status_code}] {_id}")
-
-        return None
-
-    except Exception as e:
-        print(f"[ERROR] {_id} → {e}")
-        return None
+        except Exception as e:
+            print(f"[ERROR] {_id} → {e}")
+            return None
 
 
 # ===================== EXTRACTION =====================
@@ -197,7 +208,6 @@ def process_ids(data):
             )
 
             print(f"[AUCTION SAVED] {_id} → {filename}")
-
         else:
             print(f"[NO AUCTION FILE] {_id}")
 
