@@ -102,6 +102,7 @@ def push_to_github(lines:set):
         payload["sha"] = sha
 
     r = requests.put(GITHUB_API_URL, headers=headers, json=payload)
+    print("[GITHUB DEBUG]", r.status_code, r.headers.get("X-RateLimit-Remaining"), r.text[:200])
     if r.status_code not in (200, 201):
         print("GitHub push failed:", r.text)
     else:
