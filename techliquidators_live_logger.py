@@ -62,6 +62,51 @@ DEFAULT_CATEGORIES = [
 BASE_URL = "https://www.techliquidators.com"
 
 # ===================== SANITIZED + HISTORY =====================
+# ===================== GITHUB SYNC =====================
+GITHUB_IDS_FILE = Path(r"REPLACE_WITH_YOUR_GITHUB_REPO_PATH/ids.txt")
+
+
+import base64
+
+GITHUB_API_URL = "https://api.github.com/repos/Nemenes/ManifestProcessor/contents/id_complete.txt"
+GITHUB_TOKEN = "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"
+
+def push_to_github(lines:set):
+    content = "\n".join(sorted(lines)) + "\n"
+    b64 = base64.b64encode(content.encode()).decode()
+
+    headers = {
+        "Authorization": f"token {GITHUB_TOKEN}",
+        "Accept": "application/vnd.github+json"
+    }
+
+    # Get current file SHA (required for update)
+    r = requests.get(GITHUB_API_URL, headers=headers)
+    sha = None
+    if r.status_code == 200:
+        sha = r.json().get("sha")
+
+    payload = {
+        "message": "auto update ids",
+        "content": b64,
+    }
+    if sha:
+        payload["sha"] = sha
+
+    r = requests.put(GITHUB_API_URL, headers=headers, json=payload)
+    if r.status_code not in (200, 201):
+        print("GitHub push failed:", r.text)
+    else:
+        print("GitHub updated.")
+
+
+def write_github_ids(file_path: Path, lines:set):
+    file_path.parent.mkdir(parents=True, exist_ok=True)
+    sorted_lines = sorted(lines)
+    tmp = file_path.with_suffix(".tmp")
+    tmp.write_text("\n".join(sorted_lines) + "\n", encoding="utf-8")
+    tmp.replace(file_path)
+
 def write_sanitized_pairs(links_json_path: Path, out_path: Path, base_url: str = BASE_URL) -> None:
     raw = json.loads(links_json_path.read_text(encoding="utf-8"))
     seen=set(); lines=[]
@@ -542,6 +587,8 @@ def main() -> int:
 
             new_lines = update_history(sanitized_out, id_set, line_set)
             append_history(history_file, new_lines)
+            write_github_ids(GITHUB_IDS_FILE, line_set)
+            push_to_github(line_set)
             print(f"[{category_name}] New IDs added: {len(new_lines)}")
             ok, skipped, failed = download_listing_details_from_links_json(
                 links_json_out,
@@ -595,4 +642,4 @@ if __name__ == "__main__":
             print("FATAL ERROR:", e)
 
         print("Sleeping 180 seconds...\n")
-        time.sleep(180)
+        time.sleep(300)
