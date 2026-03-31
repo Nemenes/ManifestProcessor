@@ -71,7 +71,15 @@ import base64
 GITHUB_API_URL = "https://api.github.com/repos/Nemenes/ManifestProcessor/contents/id_complete.txt"
 GITHUB_TOKEN = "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"
 
+LAST_PUSH_TIME = 0
+PUSH_COOLDOWN = 120
+
 def push_to_github(lines:set):
+    global LAST_PUSH_TIME
+    if time.time() - LAST_PUSH_TIME < PUSH_COOLDOWN:
+        print("[GITHUB] Skipping push (cooldown)")
+        return
+    LAST_PUSH_TIME = time.time()
     content = "\n".join(sorted(lines)) + "\n"
     b64 = base64.b64encode(content.encode()).decode()
 
@@ -97,7 +105,7 @@ def push_to_github(lines:set):
     if r.status_code not in (200, 201):
         print("GitHub push failed:", r.text)
     else:
-        print("GitHub updated.")
+        print("[GITHUB] https://github.com/Nemenes/ManifestProcessor/id_complete.txt updated.")
 
 
 def write_github_ids(file_path: Path, lines:set):
@@ -558,6 +566,7 @@ def main() -> int:
     else:
         categories = list(DEFAULT_CATEGORIES)
     total_ok = 0
+    should_push = False
     total_skipped = 0
     total_failed = 0
     for entry in categories:
@@ -588,7 +597,7 @@ def main() -> int:
             new_lines = update_history(sanitized_out, id_set, line_set)
             append_history(history_file, new_lines)
             write_github_ids(GITHUB_IDS_FILE, line_set)
-            push_to_github(line_set)
+            should_push = True
             print(f"[{category_name}] New IDs added: {len(new_lines)}")
             ok, skipped, failed = download_listing_details_from_links_json(
                 links_json_out,
@@ -626,6 +635,11 @@ def main() -> int:
             continue
     total_processed = total_ok + total_skipped + total_failed
     
+    if should_push:
+        push_to_github(line_set)
+    else:
+        print("[GITHUB] No changes — skipping push")
+
     print(f"TOTAL UNIQUE IDs: {len(id_set)}")
 
     msg = f"Done. Processed {total_processed} listings ({total_skipped} skipped, {total_failed} failed) under {listings_root}"
@@ -641,5 +655,5 @@ if __name__ == "__main__":
         except Exception as e:
             print("FATAL ERROR:", e)
 
-        print("Sleeping 180 seconds...\n")
-        time.sleep(300)
+        print("Sleeping 10 minutes...\n")
+        time.sleep(600)
