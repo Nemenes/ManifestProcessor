@@ -1,0 +1,1268 @@
+{
+  "id": 324535,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 204925,
+  "auction": {
+    "auction_id": 320402,
+    "auction_starts_at": "2026-03-31T15:00:35.148Z",
+    "auction_ends_at": "2026-04-02T15:45:00.000Z",
+    "auction_payment_due_at": "2026-04-06T15:45:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 297500,
+    "new_bid_path": "/detail/PTRG08034/?place_bid_form=1",
+    "number_of_bids": 43,
+    "winning_bid_amount_cents": 297500,
+    "reserve_price_cents": 72852,
+    "runner_up_bid_amount_cents": 292500,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 302500,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 297500,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:41:32.870Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 292500,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:41:32.842Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 287500,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:41:15.174Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 282500,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:41:15.072Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 277500,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:41:07.484Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 272500,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:41:07.443Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 267500,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:40:53.981Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 262500,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:39:04.578Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 252600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:33:12.521Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 235000,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:32:37.485Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 232500,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:32:25.099Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 232100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:32:25.072Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 224700,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:32:14.458Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 222200,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:32:14.438Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 204600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:31:51.470Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 202100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:31:51.444Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 192600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:31:34.416Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 190100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:31:34.396Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 182700,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:31:17.218Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 180200,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:31:17.193Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 177600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:05:16.117Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 175000,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:03:38.048Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 170700,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:03:27.152Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 168200,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:03:27.132Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 165600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:03:13.062Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 163100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:03:13.045Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 157600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:03:01.224Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 155100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:03:01.198Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 147700,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:02:44.798Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 145200,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:02:44.775Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 137700,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T15:02:31.497Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 135200,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T15:02:31.477Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 132600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T04:23:15.887Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 130100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T04:23:15.863Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 122600,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T04:23:05.771Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 120100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T04:23:05.751Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 101100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T04:22:48.935Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 100100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T04:22:48.916Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 91100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T04:22:41.276Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 90100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T04:22:41.263Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 86100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-02T04:22:34.804Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 85100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-02T04:22:33.776Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 72852,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-01T19:26:00.265Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Sa*************",
+      "bid_amount_cents": 297500,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-02T15:41:32.870Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-03-31T15:00:34.816Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 985389,
+  "first_activated_at": "2026-03-31T15:00:34.806Z",
+  "flags": [],
+  "initial_asking_price_cents": 204925,
+  "last_activated_at": "2026-03-31T15:00:34.806Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "889842202700",
+      "title": "SURFACE PEN - PLATIN",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855155580",
+      "title": "G733-BLACK",
+      "msrp_cents": 12999,
+      "extended_msrp_cents": 12999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "027242923522",
+      "title": "INZONE H9 WIRELESS N",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sony",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195174050347",
+      "title": "27\" ULTRAGEAR OLED",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "LG",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "027242927940",
+      "title": "INZONE BUDS TRULY WI",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sony",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116464945",
+      "title": "ALIENWARE PRO WIRELE",
+      "msrp_cents": 14999,
+      "extended_msrp_cents": 14999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Alienware",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195174079553",
+      "title": "45\" OLED MONITOR",
+      "msrp_cents": 169999,
+      "extended_msrp_cents": 169999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "LG",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840408300247",
+      "title": "GMMK 3 65% PREBUILT",
+      "msrp_cents": 11999,
+      "extended_msrp_cents": 11999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Glorious",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6975337035824",
+      "title": "BAMBU LAB A1 MINI 3D",
+      "msrp_cents": 19900,
+      "extended_msrp_cents": 19900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6975337033196",
+      "title": "BAMBU LAB P1S COMBO",
+      "msrp_cents": 84900,
+      "extended_msrp_cents": 424500,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840408304030",
+      "title": "MODEL O3 WIRELESS MO",
+      "msrp_cents": 15999,
+      "extended_msrp_cents": 15999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Glorious",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6937285508393",
+      "title": "P2S AMS COMBO 3D PRI",
+      "msrp_cents": 119999,
+      "extended_msrp_cents": 119999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6977252425421",
+      "title": "BAMBU LAB A1 3D PRIN",
+      "msrp_cents": 34999,
+      "extended_msrp_cents": 34999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrg08034/printers-scanners-pc-gaming-accessories-monitors-bambu-lab-lg-sony.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "Printers & Scanners",
+      "PC Gaming Accessories",
+      "Monitors"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Printers+%26+Scanners&category%5B%5D=PC+Gaming+Accessories&category%5B%5D=Monitors&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRG08034",
+  "path": "/detail/ptrg08034/printers-scanners-pc-gaming-accessories-monitors-bambu-lab-lg-sony",
+  "percent_off_msrp": "79%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1337096/photo/bulq_full/SEALEDVIEW-1774892214279.jpg20260330-47326-rw75wu?1774892242",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1337096/photo/bulq_full/SEALEDVIEW-1774892214279.jpg20260330-47326-rw75wu?1774892242"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1337096/photo/thumb/SEALEDVIEW-1774892214279.jpg20260330-47326-rw75wu?1774892242"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1337096/photo/two_fifty/SEALEDVIEW-1774892214279.jpg20260330-47326-rw75wu?1774892242"
+    ]
+  },
+  "total_starred_lots": 7,
+  "total_watchers": 3,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Printers & Scanners, PC Gaming Accessories, Monitors - Bambu Lab, LG, Sony - Orig. Retail $9,854",
+  "short_title": "Printers & Scanners, PC Gaming Accessories, Monitors - Bambu Lab, LG, Sony",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Bambu Lab",
+        "percent": "60.828566180462741110363521411341",
+        "total_cents": 599398,
+        "total": "$5,994"
+      },
+      {
+        "name": "LG",
+        "percent": "27.400143496629249971331118979408",
+        "total_cents": 269998,
+        "total": "$2,700"
+      },
+      {
+        "name": "Sony",
+        "percent": "5.0739352682037246204290894255974",
+        "total_cents": 49998,
+        "total": "$500"
+      },
+      {
+        "name": "Glorious",
+        "percent": "2.8413144453611720853388864702163",
+        "total_cents": 27998,
+        "total": "$280"
+      },
+      {
+        "name": "Alienware",
+        "percent": "1.52213998735524752153717973308",
+        "total_cents": 14999,
+        "total": "$150"
+      },
+      {
+        "name": "Logitech",
+        "percent": "1.3191744580059245638017067371363",
+        "total_cents": 12999,
+        "total": "$130"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "1.0147261639819401271984972432207",
+        "total_cents": 9999,
+        "total": "$100"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Bambu Lab",
+        "percent": "47.058823529411764705882352941176",
+        "total": "8"
+      },
+      {
+        "name": "Sony",
+        "percent": "11.764705882352941176470588235294",
+        "total": "2"
+      },
+      {
+        "name": "LG",
+        "percent": "11.764705882352941176470588235294",
+        "total": "2"
+      },
+      {
+        "name": "Glorious",
+        "percent": "11.764705882352941176470588235294",
+        "total": "2"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "5.8823529411764705882352941176471",
+        "total": "1"
+      },
+      {
+        "name": "Logitech",
+        "percent": "5.8823529411764705882352941176471",
+        "total": "1"
+      },
+      {
+        "name": "Alienware",
+        "percent": "5.8823529411764705882352941176471",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Printers & Scanners",
+        "percent": "60.828566180462741110363521411341",
+        "total_cents": 599398,
+        "total": "$5,994"
+      },
+      {
+        "name": "Monitors",
+        "percent": "27.400143496629249971331118979408",
+        "total_cents": 269998,
+        "total": "$2,700"
+      },
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "10.75656415892606879110686236603",
+        "total_cents": 105994,
+        "total": "$1,060"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "1.0147261639819401271984972432207",
+        "total_cents": 9999,
+        "total": "$100"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Printers & Scanners",
+        "percent": "47.058823529411764705882352941176",
+        "total": "8"
+      },
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "35.294117647058823529411764705882",
+        "total": "6"
+      },
+      {
+        "name": "Monitors",
+        "percent": "11.764705882352941176470588235294",
+        "total": "2"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "5.8823529411764705882352941176471",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 424500,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174079553",
+        "title": "45\" OLED MONITOR",
+        "msrp_cents": 169999,
+        "extended_msrp_cents": 169999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6937285508393",
+        "title": "P2S AMS COMBO 3D PRI",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174050347",
+        "title": "27\" ULTRAGEAR OLED",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6977252425421",
+        "title": "BAMBU LAB A1 3D PRIN",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242923522",
+        "title": "INZONE H9 WIRELESS N",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242927940",
+        "title": "INZONE BUDS TRULY WI",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6975337035824",
+        "title": "BAMBU LAB A1 MINI 3D",
+        "msrp_cents": 19900,
+        "extended_msrp_cents": 19900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408304030",
+        "title": "MODEL O3 WIRELESS MO",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116464945",
+        "title": "ALIENWARE PRO WIRELE",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 14999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855155580",
+        "title": "G733-BLACK",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 12999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408300247",
+        "title": "GMMK 3 65% PREBUILT",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842202700",
+        "title": "SURFACE PEN - PLATIN",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 424500,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6977252425421",
+        "title": "BAMBU LAB A1 3D PRIN",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6937285508393",
+        "title": "P2S AMS COMBO 3D PRI",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408304030",
+        "title": "MODEL O3 WIRELESS MO",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6975337035824",
+        "title": "BAMBU LAB A1 MINI 3D",
+        "msrp_cents": 19900,
+        "extended_msrp_cents": 19900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408300247",
+        "title": "GMMK 3 65% PREBUILT",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174079553",
+        "title": "45\" OLED MONITOR",
+        "msrp_cents": 169999,
+        "extended_msrp_cents": 169999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116464945",
+        "title": "ALIENWARE PRO WIRELE",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 14999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242927940",
+        "title": "INZONE BUDS TRULY WI",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174050347",
+        "title": "27\" ULTRAGEAR OLED",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242923522",
+        "title": "INZONE H9 WIRELESS N",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855155580",
+        "title": "G733-BLACK",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 12999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842202700",
+        "title": "SURFACE PEN - PLATIN",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 17,
+  "updated_at": "2026-04-02T15:45:51.151Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 372,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
