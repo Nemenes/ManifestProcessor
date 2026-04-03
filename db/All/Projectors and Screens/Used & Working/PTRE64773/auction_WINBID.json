@@ -1,0 +1,34 @@
+{
+  "auction_id": 251176,
+  "auction_starts_at": "2025-05-14T15:00:44.563Z",
+  "auction_ends_at": "2025-05-16T15:05:00.000Z",
+  "auction_payment_due_at": "2025-05-20T15:05:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 3700,
+  "new_bid_path": "/detail/PTRE64773/?place_bid_form=1",
+  "number_of_bids": 1,
+  "winning_bid_amount_cents": 3700,
+  "reserve_price_cents": 3700,
+  "runner_up_bid_amount_cents": null,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 20000,
+  "current_minimum_bid_cents": 3800,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Kh*************",
+      "bid_amount_cents": 3700,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-16T14:16:24.725Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Kh*************",
+    "bid_amount_cents": 3700,
+    "bid_type": "system_bid",
+    "created_at": "2025-05-16T14:16:24.725Z",
+    "deleted_at": null
+  }
+}
