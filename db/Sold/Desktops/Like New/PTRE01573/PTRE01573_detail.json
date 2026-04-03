@@ -1,0 +1,668 @@
+{
+  "id": 281852,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 1026925,
+  "auction": {
+    "auction_id": 277719,
+    "auction_starts_at": "2025-09-10T15:01:26.003Z",
+    "auction_ends_at": "2025-09-12T15:38:07.779Z",
+    "auction_payment_due_at": "2025-09-16T15:35:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 780000,
+    "new_bid_path": "/detail/PTRE01573/?place_bid_form=1",
+    "number_of_bids": 33,
+    "winning_bid_amount_cents": 780000,
+    "reserve_price_cents": 209810,
+    "runner_up_bid_amount_cents": 770000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 790000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 780000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T15:33:17.197Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma*********",
+        "bid_amount_cents": 770000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T15:33:17.110Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 760000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T15:33:07.935Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma*********",
+        "bid_amount_cents": 750000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T15:33:07.853Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 740000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T15:32:54.603Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma*********",
+        "bid_amount_cents": 730000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T15:32:54.515Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 720000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T15:32:45.609Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma*********",
+        "bid_amount_cents": 710000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T15:32:45.545Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 685000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T15:32:35.469Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma*********",
+        "bid_amount_cents": 675000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T15:32:35.361Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 660100,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T15:25:15.438Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra**********",
+        "bid_amount_cents": 650100,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T15:25:15.364Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 630000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T10:43:05.642Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa**********",
+        "bid_amount_cents": 620000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T10:43:05.589Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 610000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T10:41:47.604Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa**********",
+        "bid_amount_cents": 600000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T10:41:47.545Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 590000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T10:40:21.045Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa**********",
+        "bid_amount_cents": 580000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T10:40:20.960Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 570000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T10:37:36.228Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa**********",
+        "bid_amount_cents": 560000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T10:37:36.158Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 515000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T10:37:23.000Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa**********",
+        "bid_amount_cents": 510000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T10:37:22.926Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 465000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T10:37:13.665Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa**********",
+        "bid_amount_cents": 460000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T10:37:13.606Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 415000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-12T10:36:46.266Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa**********",
+        "bid_amount_cents": 410000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-12T10:36:46.202Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Je***********",
+        "bid_amount_cents": 405000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-11T15:26:00.081Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 345000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-11T03:25:47.135Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa*******",
+        "bid_amount_cents": 340000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-11T03:25:38.594Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa*******",
+        "bid_amount_cents": 258100,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-10T21:17:18.982Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 255600,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-10T21:17:18.899Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa*******",
+        "bid_amount_cents": 232500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-10T19:23:09.682Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja**********",
+        "bid_amount_cents": 209810,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-10T18:57:33.549Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Je***********",
+      "bid_amount_cents": 780000,
+      "bid_type": "system_bid",
+      "created_at": "2025-09-12T15:33:17.197Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-09-10T15:01:25.645Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 2098100,
+  "first_activated_at": "2025-09-10T15:01:25.638Z",
+  "flags": [],
+  "initial_asking_price_cents": 1467037,
+  "last_activated_at": "2025-09-10T15:01:25.638Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "194253782476",
+      "title": "IMAC 24\" PNK/M3/8CCP",
+      "msrp_cents": 169900,
+      "extended_msrp_cents": 169900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949080296",
+      "title": "MAC MINI/M4/10C CPU/",
+      "msrp_cents": 59900,
+      "extended_msrp_cents": 59900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949363313",
+      "title": "IMAC 24\"BLU/8CCPU/10",
+      "msrp_cents": 149900,
+      "extended_msrp_cents": 1049300,
+      "quantity": 7,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253688006",
+      "title": "MAC MINI - M2 - 10C",
+      "msrp_cents": 49900,
+      "extended_msrp_cents": 299400,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949363214",
+      "title": "IMAC 24\"GRN/8C CPU/8",
+      "msrp_cents": 129900,
+      "extended_msrp_cents": 519600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre01573/desktops-apple.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Desktops"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Desktops&condition%5B%5D=Like+New&lot_size%5B%5D=Pallet",
+  "name": "PTRE01573",
+  "path": "/detail/ptre01573/desktops-apple",
+  "percent_off_msrp": "51%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1304921/photo/bulq_full/FRONTVIEW-1756387394453.jpg20250828-118719-gpl4sd?1756387810",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304921/photo/bulq_full/FRONTVIEW-1756387394453.jpg20250828-118719-gpl4sd?1756387810",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304922/photo/bulq_full/SEALEDVIEW-1756387394453.jpg20250828-123629-1thxfvt?1756387812"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304921/photo/thumb/FRONTVIEW-1756387394453.jpg20250828-118719-gpl4sd?1756387810",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304922/photo/thumb/SEALEDVIEW-1756387394453.jpg20250828-123629-1thxfvt?1756387812"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304921/photo/two_fifty/FRONTVIEW-1756387394453.jpg20250828-118719-gpl4sd?1756387810",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304922/photo/two_fifty/SEALEDVIEW-1756387394453.jpg20250828-123629-1thxfvt?1756387812"
+    ]
+  },
+  "total_starred_lots": 8,
+  "total_watchers": 8,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Desktops - Apple - Orig. Retail $20,981",
+  "short_title": "Desktops - Apple",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total_cents": 2098100,
+        "total": "$20,981"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total": "19"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total_cents": 2098100,
+        "total": "$20,981"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total": "19"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "195949363313",
+        "title": "IMAC 24\"BLU/8CCPU/10",
+        "msrp_cents": 149900,
+        "extended_msrp_cents": 1049300,
+        "quantity": 7,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949363214",
+        "title": "IMAC 24\"GRN/8C CPU/8",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 519600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253688006",
+        "title": "MAC MINI - M2 - 10C",
+        "msrp_cents": 49900,
+        "extended_msrp_cents": 299400,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253782476",
+        "title": "IMAC 24\" PNK/M3/8CCP",
+        "msrp_cents": 169900,
+        "extended_msrp_cents": 169900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949080296",
+        "title": "MAC MINI/M4/10C CPU/",
+        "msrp_cents": 59900,
+        "extended_msrp_cents": 59900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "195949363313",
+        "title": "IMAC 24\"BLU/8CCPU/10",
+        "msrp_cents": 149900,
+        "extended_msrp_cents": 1049300,
+        "quantity": 7,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253688006",
+        "title": "MAC MINI - M2 - 10C",
+        "msrp_cents": 49900,
+        "extended_msrp_cents": 299400,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949363214",
+        "title": "IMAC 24\"GRN/8C CPU/8",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 519600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949080296",
+        "title": "MAC MINI/M4/10C CPU/",
+        "msrp_cents": 59900,
+        "extended_msrp_cents": 59900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253782476",
+        "title": "IMAC 24\" PNK/M3/8CCP",
+        "msrp_cents": 169900,
+        "extended_msrp_cents": 169900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 19,
+  "updated_at": "2025-09-15T09:02:01.188Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 232,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
