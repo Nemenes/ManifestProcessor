@@ -1,0 +1,1282 @@
+{
+  "id": 252162,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 294232,
+  "auction": {
+    "auction_id": 248097,
+    "auction_starts_at": "2025-05-01T18:00:56.190Z",
+    "auction_ends_at": "2025-05-05T18:24:31.461Z",
+    "auction_payment_due_at": "2025-05-07T18:05:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 371500,
+    "new_bid_path": "/detail/CSRA333021/?place_bid_form=1",
+    "number_of_bids": 44,
+    "winning_bid_amount_cents": 371500,
+    "reserve_price_cents": 27236,
+    "runner_up_bid_amount_cents": 366500,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 376500,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 371500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:19:52.480Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 366500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:19:31.527Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 361500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:18:23.463Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 356500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:17:59.947Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 351500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:17:11.317Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 346500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:15:59.235Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 341500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:13:32.648Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 336500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:12:06.182Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 323800,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:08:53.545Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 318800,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:08:10.914Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 293800,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:08:03.660Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 288800,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:08:03.592Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 261300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:07:55.003Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 258800,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:07:54.946Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 231300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:07:47.123Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 228800,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:07:47.026Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 191300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:07:33.069Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 188800,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:07:32.785Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 160500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:05:40.011Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 158000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:05:39.949Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 155000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:04:21.337Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 152500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:04:21.279Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 149000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:03:10.798Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 146500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:03:10.739Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 144000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:02:58.482Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 141500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:02:58.414Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 139000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:02:51.208Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 136500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:02:51.121Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 132600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:02:29.747Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 130100,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T18:02:29.667Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 122900,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T18:01:33.108Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 113600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T17:55:09.985Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 111100,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T17:54:59.565Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 101100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T17:43:55.398Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 100100,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T17:43:55.331Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 93200,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T17:43:48.904Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 92200,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T17:43:48.805Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 78700,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T17:43:41.884Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 77700,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T17:43:41.815Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 69800,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T17:34:11.576Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 68800,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T17:34:11.514Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 60500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:45:23.974Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch***************",
+        "bid_amount_cents": 32000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:37:58.772Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 27236,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T16:15:44.604Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "To******",
+      "bid_amount_cents": 371500,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T18:19:52.480Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-xs",
+  "condition_detail": {
+    "title": "Salvage",
+    "description": {
+      "functionality": "Not functional and usually can only be used for parts. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "xs",
+    "icons": {
+      "base": "/assets/conditions/icon-xs-ec8db5f0e19c5ff54b2a26c8f447b31dea7536cfb6a86f25e56261b0bb3d0b91.png",
+      "double": "/assets/conditions/icon-xs@2x-6b6dd13aa5ee2b9e89bb682612b844140fe36d6d9ef66bd9bcef15699a8371ad.png",
+      "triple": "/assets/conditions/icon-xs@3x-7aa92449b1c28233c7c22a98c227f2f106c7812064e284398707262f1f32156c.png"
+    }
+  },
+  "created_at": "2025-05-01T18:00:55.936Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1361785,
+  "first_activated_at": "2025-05-01T18:00:55.927Z",
+  "flags": [],
+  "initial_asking_price_cents": 407241,
+  "last_activated_at": "2025-05-01T18:00:55.927Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "190198648952",
+      "title": "IPAD WI-FI 32GB - SP",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 32999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190198817686",
+      "title": "12.9 IPAD PRO 256GB",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 199998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199077522",
+      "title": "10.5\" IPAD AIR WIFI",
+      "msrp_cents": 49999,
+      "extended_msrp_cents": 49999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199189621",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 42999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199416826",
+      "title": "IPAD PRO 12.9 (4TH G",
+      "msrp_cents": 109999,
+      "extended_msrp_cents": 109999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199417106",
+      "title": "IPAD PRO 12.9 (4TH G",
+      "msrp_cents": 109999,
+      "extended_msrp_cents": 109999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199808195",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 42999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199777859",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 59999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199778412",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 119998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252195345",
+      "title": "12.9 IPAD PRO WIFI 2",
+      "msrp_cents": 119999,
+      "extended_msrp_cents": 119999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252796757",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 74999,
+      "extended_msrp_cents": 74999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253387718",
+      "title": "IPAD 10TH GEN  WI-FI",
+      "msrp_cents": 44900,
+      "extended_msrp_cents": 44900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253361336",
+      "title": "IPAD 10TH GEN  WF CL",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063585818",
+      "title": "GSRF 12.9 IPAD PRO 6",
+      "msrp_cents": 72999,
+      "extended_msrp_cents": 72999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065704903",
+      "title": "GSRF IPAD PRO 12.9 W",
+      "msrp_cents": 179900,
+      "extended_msrp_cents": 179900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra333021/tablets-apple.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Salvage"
+    ],
+    "category": [
+      "Tablets"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Tablets&condition%5B%5D=Salvage&lot_size%5B%5D=Case",
+  "name": "CSRA333021",
+  "path": "/detail/csra333021/tablets-apple",
+  "percent_off_msrp": "78%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287830/photo/bulq_full/CASEGUIDEVIEW-1746104219383.jpg20250501-64307-1a85n0o?1746104250",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287830/photo/bulq_full/CASEGUIDEVIEW-1746104219383.jpg20250501-64307-1a85n0o?1746104250"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287830/photo/thumb/CASEGUIDEVIEW-1746104219383.jpg20250501-64307-1a85n0o?1746104250"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287830/photo/two_fifty/CASEGUIDEVIEW-1746104219383.jpg20250501-64307-1a85n0o?1746104250"
+    ]
+  },
+  "total_starred_lots": 4,
+  "total_watchers": 5,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Tablets - Apple - Orig. Retail $13,618",
+  "short_title": "Tablets - Apple",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total_cents": 1361785,
+        "total": "$13,618"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total": "17"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total_cents": 1361785,
+        "total": "$13,618"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total": "17"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "190198817686",
+        "title": "12.9 IPAD PRO 256GB",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065704903",
+        "title": "GSRF IPAD PRO 12.9 W",
+        "msrp_cents": 179900,
+        "extended_msrp_cents": 179900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252195345",
+        "title": "12.9 IPAD PRO WIFI 2",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778412",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 119998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199417106",
+        "title": "IPAD PRO 12.9 (4TH G",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 109999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199416826",
+        "title": "IPAD PRO 12.9 (4TH G",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 109999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253361336",
+        "title": "IPAD 10TH GEN  WF CL",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252796757",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063585818",
+        "title": "GSRF 12.9 IPAD PRO 6",
+        "msrp_cents": 72999,
+        "extended_msrp_cents": 72999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199777859",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199077522",
+        "title": "10.5\" IPAD AIR WIFI",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253387718",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199808195",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199189621",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198648952",
+        "title": "IPAD WI-FI 32GB - SP",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "190199778412",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 119998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198817686",
+        "title": "12.9 IPAD PRO 256GB",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065704903",
+        "title": "GSRF IPAD PRO 12.9 W",
+        "msrp_cents": 179900,
+        "extended_msrp_cents": 179900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063585818",
+        "title": "GSRF 12.9 IPAD PRO 6",
+        "msrp_cents": 72999,
+        "extended_msrp_cents": 72999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253361336",
+        "title": "IPAD 10TH GEN  WF CL",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253387718",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252796757",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252195345",
+        "title": "12.9 IPAD PRO WIFI 2",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199777859",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199808195",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199417106",
+        "title": "IPAD PRO 12.9 (4TH G",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 109999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199416826",
+        "title": "IPAD PRO 12.9 (4TH G",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 109999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199189621",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199077522",
+        "title": "10.5\" IPAD AIR WIFI",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198648952",
+        "title": "IPAD WI-FI 32GB - SP",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 17,
+  "updated_at": "2025-05-07T09:03:38.637Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 22,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
