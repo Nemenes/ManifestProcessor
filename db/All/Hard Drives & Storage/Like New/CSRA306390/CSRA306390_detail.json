@@ -1,0 +1,571 @@
+{
+  "id": 252005,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 45362,
+  "auction": {
+    "auction_id": 247940,
+    "auction_starts_at": "2025-05-01T15:00:52.166Z",
+    "auction_ends_at": "2025-05-05T15:58:08.687Z",
+    "auction_payment_due_at": "2025-05-07T15:55:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 39000,
+    "new_bid_path": "/detail/CSRA306390/?place_bid_form=1",
+    "number_of_bids": 35,
+    "winning_bid_amount_cents": 39000,
+    "reserve_price_cents": 3950,
+    "runner_up_bid_amount_cents": 38500,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 39500,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 39000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:53:37.742Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ig**********",
+        "bid_amount_cents": 38500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:53:29.132Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 38000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:53:29.060Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ig**********",
+        "bid_amount_cents": 37500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:53:17.877Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 37000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:53:17.807Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ig**********",
+        "bid_amount_cents": 36500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:53:08.827Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 36000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:53:08.767Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ig**********",
+        "bid_amount_cents": 35500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:52:15.823Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 33833,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:43:54.672Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 31500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:43:46.497Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 31000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T14:43:46.440Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 30500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:42:58.136Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 30000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T14:42:58.067Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 29000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:42:50.151Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 28500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T14:42:50.083Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 28000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:42:41.939Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 27500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T14:42:41.288Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 27000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T09:05:39.287Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma***********",
+        "bid_amount_cents": 26500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T09:05:39.223Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 26000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T01:27:20.570Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma***********",
+        "bid_amount_cents": 25250,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T01:27:13.534Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 25000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T01:27:13.477Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma***********",
+        "bid_amount_cents": 15350,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T19:49:19.682Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 14100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T22:29:38.043Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch***************",
+        "bid_amount_cents": 6300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T21:58:27.406Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma***********",
+        "bid_amount_cents": 6200,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T21:58:27.347Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch***************",
+        "bid_amount_cents": 6100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T00:53:48.892Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 5100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T20:24:04.478Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 4600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T20:23:55.980Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 4500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T20:23:55.921Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 4400,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:10:49.205Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 4300,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T18:10:49.148Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 4200,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T16:38:09.121Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 4100,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T16:38:09.057Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 3950,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T15:46:56.472Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Br*************",
+      "bid_amount_cents": 39000,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T15:53:37.742Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-05-01T15:00:51.857Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 78997,
+  "first_activated_at": "2025-05-01T15:00:51.851Z",
+  "flags": [],
+  "initial_asking_price_cents": 53367,
+  "last_activated_at": "2025-05-01T15:00:51.851Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "887276657011",
+      "title": "SAMSUNG 990 PRO SERI",
+      "msrp_cents": 28999,
+      "extended_msrp_cents": 28999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276904900",
+      "title": "SAMSUNG 9100 2TB PRO",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276904917",
+      "title": "SAMSUNG 9100 1TB PRO",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra306390/hard-drives-storage-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Hard Drives & Storage"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Hard+Drives+%26+Storage&condition%5B%5D=Like+New&lot_size%5B%5D=Case",
+  "name": "CSRA306390",
+  "path": "/detail/csra306390/hard-drives-storage-samsung",
+  "percent_off_msrp": "43%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287673/photo/bulq_full/CASEGUIDEVIEW-1746032238822.jpg20250430-13844-1b1rlk8?1746032391",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287673/photo/bulq_full/CASEGUIDEVIEW-1746032238822.jpg20250430-13844-1b1rlk8?1746032391"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287673/photo/thumb/CASEGUIDEVIEW-1746032238822.jpg20250430-13844-1b1rlk8?1746032391"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287673/photo/two_fifty/CASEGUIDEVIEW-1746032238822.jpg20250430-13844-1b1rlk8?1746032391"
+    ]
+  },
+  "total_starred_lots": 10,
+  "total_watchers": 7,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Hard Drives & Storage - Samsung - Orig. Retail $790",
+  "short_title": "Hard Drives & Storage - Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total_cents": 78997,
+        "total": "$790"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total": "3"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total_cents": 78997,
+        "total": "$790"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total": "3"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "887276904900",
+        "title": "SAMSUNG 9100 2TB PRO",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276657011",
+        "title": "SAMSUNG 990 PRO SERI",
+        "msrp_cents": 28999,
+        "extended_msrp_cents": 28999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904917",
+        "title": "SAMSUNG 9100 1TB PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "887276904917",
+        "title": "SAMSUNG 9100 1TB PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904900",
+        "title": "SAMSUNG 9100 2TB PRO",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276657011",
+        "title": "SAMSUNG 990 PRO SERI",
+        "msrp_cents": 28999,
+        "extended_msrp_cents": 28999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 3,
+  "updated_at": "2025-05-05T16:08:13.245Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 2,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
