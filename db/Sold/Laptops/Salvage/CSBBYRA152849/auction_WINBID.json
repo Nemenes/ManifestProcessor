@@ -1,0 +1,111 @@
+{
+  "auction_id": 307388,
+  "auction_starts_at": "2026-01-23T16:07:43.196Z",
+  "auction_ends_at": "2026-01-27T16:25:00.000Z",
+  "auction_payment_due_at": "2026-01-29T16:25:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 550500,
+  "new_bid_path": "/detail/CSBBYRA152849/?place_bid_form=1",
+  "number_of_bids": 12,
+  "winning_bid_amount_cents": 550500,
+  "reserve_price_cents": 146280,
+  "runner_up_bid_amount_cents": 545000,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 3000,
+  "current_minimum_bid_cents": 560500,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Al**********",
+      "bid_amount_cents": 550500,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-27T16:11:49.600Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Mi*********",
+      "bid_amount_cents": 545000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-27T16:11:49.574Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Al**********",
+      "bid_amount_cents": 535000,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-27T16:11:42.665Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Mi*********",
+      "bid_amount_cents": 530000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-27T16:11:42.638Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Al**********",
+      "bid_amount_cents": 455000,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-27T04:51:42.204Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ro***********",
+      "bid_amount_cents": 450000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-27T04:51:42.142Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Al**********",
+      "bid_amount_cents": 315000,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-26T20:42:41.066Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "An**************",
+      "bid_amount_cents": 310000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-26T20:42:41.041Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Al**********",
+      "bid_amount_cents": 258000,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-26T18:14:03.435Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "An**************",
+      "bid_amount_cents": 202500,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-26T15:26:36.433Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ir**************",
+      "bid_amount_cents": 200000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-26T15:26:36.422Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "An**************",
+      "bid_amount_cents": 146280,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-25T13:27:29.968Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Al**********",
+    "bid_amount_cents": 550500,
+    "bid_type": "user_bid",
+    "created_at": "2026-01-27T16:11:49.600Z",
+    "deleted_at": null
+  }
+}
