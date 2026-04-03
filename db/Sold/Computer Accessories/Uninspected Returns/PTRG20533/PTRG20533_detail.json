@@ -1,0 +1,6006 @@
+{
+  "id": 309677,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 489149,
+  "auction": {
+    "auction_id": 305544,
+    "auction_starts_at": "2026-01-15T19:00:33.357Z",
+    "auction_ends_at": "2026-01-20T19:30:00.000Z",
+    "auction_payment_due_at": "2026-01-22T19:30:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 354595,
+    "new_bid_path": "/detail/PTRG20533/?place_bid_form=1",
+    "number_of_bids": 1,
+    "winning_bid_amount_cents": 354595,
+    "reserve_price_cents": 354595,
+    "runner_up_bid_amount_cents": null,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 359595,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 354595,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:17:41.976Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Pe*******",
+      "bid_amount_cents": 354595,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T16:17:41.976Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-01-15T19:00:33.022Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 3709739,
+  "first_activated_at": "2026-01-15T19:00:32.960Z",
+  "flags": [],
+  "initial_asking_price_cents": 698785,
+  "last_activated_at": "2026-01-15T19:00:32.960Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "190198914392",
+      "title": "USB-C DIGITAL AV MUL",
+      "msrp_cents": 9000,
+      "extended_msrp_cents": 81000,
+      "quantity": 9,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842167221",
+      "title": "SURFACE ARC BLUETOOT",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 23997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855115300",
+      "title": "WIRELESS TOUCH KEYBO",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 7998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "888462108416",
+      "title": "USB-C TO USB ADAPTER",
+      "msrp_cents": 1999,
+      "extended_msrp_cents": 15992,
+      "quantity": 8,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190198383396",
+      "title": "MAGIC KEYBOARD W NUM",
+      "msrp_cents": 12999,
+      "extended_msrp_cents": 25998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "888462859158",
+      "title": "THUNDERBOLT 3 (USB-C",
+      "msrp_cents": 4900,
+      "extended_msrp_cents": 44100,
+      "quantity": 9,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190198905000",
+      "title": "USB-C TO SD CARD REA",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 41994,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190198886804",
+      "title": "USB-C TO 3.5 MM HEAD",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 202971,
+      "quantity": 29,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199307001",
+      "title": "SMART KEYBRD IPAD 7T",
+      "msrp_cents": 15900,
+      "extended_msrp_cents": 63600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199568440",
+      "title": "SMART KEYBOARD FOLIO",
+      "msrp_cents": 17900,
+      "extended_msrp_cents": 17900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855121899",
+      "title": "LOGITECH M720 TRIATH",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 7998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883692378",
+      "title": "BELKIN USB 3.0 USB-C",
+      "msrp_cents": 1999,
+      "extended_msrp_cents": 11994,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855124265",
+      "title": "LOGITECH MK850 PERFO",
+      "msrp_cents": 8999,
+      "extended_msrp_cents": 17998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "846654030914",
+      "title": "10' EXTERNAL C TO HD",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 24995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Native Union",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855144461",
+      "title": "LOGITECH MX VERTICAL",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883799060",
+      "title": "ADAPTER, USB-C TO HD",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 17495,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855154095",
+      "title": "LOGITECH SLIM WIRELE",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 9998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855153326",
+      "title": "LOGITECH MK470 SLIM",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 9998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855137265",
+      "title": "LOGITECH MK540 ADVAN",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 9998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855151667",
+      "title": "LOGITECH ERGO KEYBOA",
+      "msrp_cents": 12999,
+      "extended_msrp_cents": 25998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252087480",
+      "title": "SMART FOLIO FOR IPAD",
+      "msrp_cents": 7900,
+      "extended_msrp_cents": 7900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842617320",
+      "title": "USB-C TRAVEL HUB - B",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199315891",
+      "title": "SMART COVER IPAD 7TH",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842178470",
+      "title": "SURFACE ARC BLUETOOT",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 23997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "885909561247",
+      "title": "THUNDERBOLT GIGABIT",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 2999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064494324",
+      "title": "GSRF SMART KEYBRD IP",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252543948",
+      "title": "MAGIC KEYBOARD TOUCH",
+      "msrp_cents": 17999,
+      "extended_msrp_cents": 89995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855169617",
+      "title": "MX KEYS MINI BLACK",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 19998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "817110015936",
+      "title": "DUAL HDMI 10-IN1 USB",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 39998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252987247",
+      "title": "MAGIC KEYBOARD TOUCH",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855167668",
+      "title": "SIGNATURE M650 L WIR",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 3999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855167583",
+      "title": "SIGNATURE M650 L WIR",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 3999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855174796",
+      "title": "MX MASTER 3S WIRELES",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 19998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855174819",
+      "title": "MX MASTER 3S WIRELES",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 49995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855174659",
+      "title": "MX MECHANICAL WIRELE",
+      "msrp_cents": 16999,
+      "extended_msrp_cents": 16999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883824038",
+      "title": "4K ULTRA HIGH SPEED",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 3499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253109365",
+      "title": "IPAD AIR SMART FOLIO",
+      "msrp_cents": 7900,
+      "extended_msrp_cents": 7900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253417279",
+      "title": "MAGIC KEYBOARD FOLIO",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 109989,
+      "quantity": 11,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "888462756839",
+      "title": "APPLE - PENCIL TIPS",
+      "msrp_cents": 1999,
+      "extended_msrp_cents": 7996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855174826",
+      "title": "MX MASTER 3S FOR MAC",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 29997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855169587",
+      "title": "MX KEYS MINI FOR MAC",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388142026",
+      "title": "SURFACE THUNDERBOLT",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855171986",
+      "title": "LOGITECH POP KEYS-HE",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855172679",
+      "title": "LOGITECH POP MOUSE-H",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 7998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "817110017107",
+      "title": "HYPERDRIVE NEXT 10 P",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 99990,
+      "quantity": 10,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "817110017053",
+      "title": "HYPERDRIVE NEXT 6 PO",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 34995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883824816",
+      "title": "USB4 USB-C TO USB-C",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 2999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "817110017114",
+      "title": "HYPERDRIVE NEXT 11 P",
+      "msrp_cents": 11999,
+      "extended_msrp_cents": 119990,
+      "quantity": 10,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855187857",
+      "title": "LOGITECH MX KEYS S P",
+      "msrp_cents": 11999,
+      "extended_msrp_cents": 11999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855189936",
+      "title": "MX KEYS S COMBO",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855187918",
+      "title": "LOGITECH MX KEYS S B",
+      "msrp_cents": 11999,
+      "extended_msrp_cents": 11999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855184030",
+      "title": "MX ANYWHERE 3S BLACK",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 7999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855171016",
+      "title": "LIFT FOR MAC VERTICA",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 13998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "817110017008",
+      "title": "8 ULTRA-FAST PORTS F",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 19998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883850181",
+      "title": "USB-C TO 4-PORT USB-",
+      "msrp_cents": 4499,
+      "extended_msrp_cents": 13497,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855170941",
+      "title": "MX LIFT VERTICAL ERG",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 13998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603296352",
+      "title": "USB-C TO DUAL-HDMI A",
+      "msrp_cents": 5999,
+      "extended_msrp_cents": 5999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "812887017480",
+      "title": "EPIC KEYBOARD - BLAC",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 6999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "JLab",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603301506",
+      "title": "INSIGNIA-6' USB-C TO",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 3499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196548418312",
+      "title": "HP X3000 G3 MOUSE",
+      "msrp_cents": 1899,
+      "extended_msrp_cents": 18990,
+      "quantity": 10,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HP",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116431480",
+      "title": "DELL 6-IN-1 MULTIPOR",
+      "msrp_cents": 11499,
+      "extended_msrp_cents": 34497,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949442100",
+      "title": "USB-C TO APPLE PENCI",
+      "msrp_cents": 9900,
+      "extended_msrp_cents": 29700,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840283914072",
+      "title": "METROPOLIS SE SERIES",
+      "msrp_cents": 6994,
+      "extended_msrp_cents": 6994,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "UAG",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840283914089",
+      "title": "METROPOLIS SE SERIES",
+      "msrp_cents": 7994,
+      "extended_msrp_cents": 15988,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "UAG",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883866328",
+      "title": "USB-C 6-IN-1 CORE GA",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195892053262",
+      "title": "DIGITAL PEN 2",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 39990,
+      "quantity": 10,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949438684",
+      "title": "SMART FOLIO IPAD PRO",
+      "msrp_cents": 9900,
+      "extended_msrp_cents": 19800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810119070845",
+      "title": "JBUDS ERGONOMIC MOUS",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 3999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "JLab",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195892059288",
+      "title": "LENOVO USI PEN 2 - D",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 4999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883877584",
+      "title": "ADAPTER, USB-C TO GI",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 10497,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883870622",
+      "title": "USB-C 8-IN-1 DUAL DI",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 167988,
+      "quantity": 12,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883896776",
+      "title": "ADAPTER, USB-C TO HD",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 34990,
+      "quantity": 10,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883896769",
+      "title": "MULTIPORT ADAPTER",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 44991,
+      "quantity": 9,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883896783",
+      "title": "USB-C 11-IN-1 MULTIP",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 49995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949655630",
+      "title": "MAGIC KEYBOARD TOUCH",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 29997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949655883",
+      "title": "MAGIC MOUSE WH",
+      "msrp_cents": 17999,
+      "extended_msrp_cents": 827954,
+      "quantity": 46,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949654411",
+      "title": "MAGIC TRACKPAD BL",
+      "msrp_cents": 14999,
+      "extended_msrp_cents": 74995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949634079",
+      "title": "MAGIC KEYBOARD TOUCH",
+      "msrp_cents": 14999,
+      "extended_msrp_cents": 74995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949656002",
+      "title": "MAGIC MOUSE BL",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 119994,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949654305",
+      "title": "MAGIC TRACKPAD WH",
+      "msrp_cents": 12999,
+      "extended_msrp_cents": 38997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949634512",
+      "title": "MAGIC KEYBOARD",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 29997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949654954",
+      "title": "MAGIC KEYBOARD TOUCH",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 31996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855188212",
+      "title": "PEBBLE 2 WIRELESS CO",
+      "msrp_cents": 5999,
+      "extended_msrp_cents": 5999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949894411",
+      "title": "APPLE THUNDERBOLT 5",
+      "msrp_cents": 6900,
+      "extended_msrp_cents": 27600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949438776",
+      "title": "SMART FOLIO IPAD PRO",
+      "msrp_cents": 9900,
+      "extended_msrp_cents": 9900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855184115",
+      "title": "MX ANYWHERE 3S FOR M",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 7999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196337618879",
+      "title": "HP 230 WIRELESS KEYB",
+      "msrp_cents": 1899,
+      "extended_msrp_cents": 1899,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HP",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855185556",
+      "title": "PEBBLE MOUSE2 M350S",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 2999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810156700743",
+      "title": "HYPERDRIVE FLEX 5 PO",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 10497,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388442867",
+      "title": "SURFACE USB4 DOCK -",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 59997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388542451",
+      "title": "SURFACE ARC BLUETOOT",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 15998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855191403",
+      "title": "WAVE KEYS WIRELESS E",
+      "msrp_cents": 5999,
+      "extended_msrp_cents": 5999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810156700736",
+      "title": "HYPERDRIVE FLEX 8 PO",
+      "msrp_cents": 4499,
+      "extended_msrp_cents": 13497,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949438837",
+      "title": "SMART FOLIO IPAD AIR",
+      "msrp_cents": 9900,
+      "extended_msrp_cents": 39600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195161120916",
+      "title": "HP USB-C DOCK G5",
+      "msrp_cents": 14999,
+      "extended_msrp_cents": 59996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HP",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388542949",
+      "title": "SURFACE ARC BLUETOOT",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 7999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810156700712",
+      "title": "HYPERDRIVE FLEX MAGC",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 6999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Hyper",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195950178319",
+      "title": "SMART FOLIO FOR IPAD",
+      "msrp_cents": 7900,
+      "extended_msrp_cents": 7900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883924240",
+      "title": "USB-C 5-IN-1 DISPLAY",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 24995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883904129",
+      "title": "THUNDERBOLT 5 CABLE,",
+      "msrp_cents": 5199,
+      "extended_msrp_cents": 5199,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603318986",
+      "title": "USB-C TO DISPLAYPORT",
+      "msrp_cents": 2499,
+      "extended_msrp_cents": 2499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949438950",
+      "title": "SMART FOLIO IPAD AIR",
+      "msrp_cents": 9900,
+      "extended_msrp_cents": 19800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603317057",
+      "title": "RJ-45 COUPLER",
+      "msrp_cents": 999,
+      "extended_msrp_cents": 999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855194039",
+      "title": "MX KEYS S FOR MAC KE",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195950178357",
+      "title": "SMART FOLIO FOR IPAD",
+      "msrp_cents": 7900,
+      "extended_msrp_cents": 7900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949439049",
+      "title": "SMART FOLIO IPAD AIR",
+      "msrp_cents": 9900,
+      "extended_msrp_cents": 9900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrg20533/computer-accessories-tablet-accessories-apple-belkin-logitech.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "Computer Accessories",
+      "Tablet Accessories"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Computer+Accessories&category%5B%5D=Tablet+Accessories&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRG20533",
+  "path": "/detail/ptrg20533/computer-accessories-tablet-accessories-apple-belkin-logitech",
+  "percent_off_msrp": "87%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1325571/photo/bulq_full/SEALEDVIEW-1768258996217.jpg20260112-92660-ym72rl?1768259296",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325571/photo/bulq_full/SEALEDVIEW-1768258996217.jpg20260112-92660-ym72rl?1768259296"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325571/photo/thumb/SEALEDVIEW-1768258996217.jpg20260112-92660-ym72rl?1768259296"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325571/photo/two_fifty/SEALEDVIEW-1768258996217.jpg20260112-92660-ym72rl?1768259296"
+    ]
+  },
+  "total_starred_lots": 7,
+  "total_watchers": 1,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Computer Accessories, Tablet Accessories - Apple, Belkin, Logitech - Orig. Retail $37,097",
+  "short_title": "Computer Accessories, Tablet Accessories - Apple, Belkin, Logitech",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "58.261672856230586572262900435853",
+        "total_cents": 2161356,
+        "total": "$21,614"
+      },
+      {
+        "name": "Belkin",
+        "percent": "10.840061794104652645374782430786",
+        "total_cents": 402138,
+        "total": "$4,021"
+      },
+      {
+        "name": "Logitech",
+        "percent": "10.673338474755232106625290889736",
+        "total_cents": 395953,
+        "total": "$3,960"
+      },
+      {
+        "name": "Hyper",
+        "percent": "9.3258312781573043278785919979815",
+        "total_cents": 345964,
+        "total": "$3,460"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "4.6360673891074277732207036667539",
+        "total_cents": 171986,
+        "total": "$1,720"
+      },
+      {
+        "name": "HP",
+        "percent": "2.1803420671912498426439164588129",
+        "total_cents": 80885,
+        "total": "$809"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "1.2127268252564398735328819628551",
+        "total_cents": 44989,
+        "total": "$450"
+      },
+      {
+        "name": "Dell",
+        "percent": "0.92990369403346165323220851925162",
+        "total_cents": 34497,
+        "total": "$345"
+      },
+      {
+        "name": "Native Union",
+        "percent": "0.67376707633609803816387082757035",
+        "total_cents": 24995,
+        "total": "$250"
+      },
+      {
+        "name": "UAG",
+        "percent": "0.61950449883401500752478813199527",
+        "total_cents": 22982,
+        "total": "$230"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "48.205128205128205128205128205128",
+        "total": "188"
+      },
+      {
+        "name": "Belkin",
+        "percent": "15.897435897435897435897435897436",
+        "total": "62"
+      },
+      {
+        "name": "Logitech",
+        "percent": "12.051282051282051282051282051282",
+        "total": "47"
+      },
+      {
+        "name": "Hyper",
+        "percent": "9.2307692307692307692307692307692",
+        "total": "36"
+      },
+      {
+        "name": "HP",
+        "percent": "3.8461538461538461538461538461538",
+        "total": "15"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "3.5897435897435897435897435897436",
+        "total": "14"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "2.8205128205128205128205128205128",
+        "total": "11"
+      },
+      {
+        "name": "Native Union",
+        "percent": "1.2820512820512820512820512820513",
+        "total": "5"
+      },
+      {
+        "name": "Insignia",
+        "percent": "1.025641025641025641025641025641",
+        "total": "4"
+      },
+      {
+        "name": "Dell",
+        "percent": "0.76923076923076923076923076923077",
+        "total": "3"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Computer Accessories",
+        "percent": "77.903674625088180057950168461986",
+        "total_cents": 2890023,
+        "total": "$28,900"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "22.096325374911819942049831538014",
+        "total_cents": 819716,
+        "total": "$8,197"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Computer Accessories",
+        "percent": "76.666666666666666666666666666667",
+        "total": "299"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "23.333333333333333333333333333333",
+        "total": "91"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "195949655883",
+        "title": "MAGIC MOUSE WH",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 827954,
+        "quantity": 46,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198886804",
+        "title": "USB-C TO 3.5 MM HEAD",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 202971,
+        "quantity": 29,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883870622",
+        "title": "USB-C 8-IN-1 DUAL DI",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 167988,
+        "quantity": 12,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949656002",
+        "title": "MAGIC MOUSE BL",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 119994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017114",
+        "title": "HYPERDRIVE NEXT 11 P",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 119990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253417279",
+        "title": "MAGIC KEYBOARD FOLIO",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 109989,
+        "quantity": 11,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017107",
+        "title": "HYPERDRIVE NEXT 10 P",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 99990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252543948",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 89995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198914392",
+        "title": "USB-C DIGITAL AV MUL",
+        "msrp_cents": 9000,
+        "extended_msrp_cents": 81000,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949654411",
+        "title": "MAGIC TRACKPAD BL",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 74995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949634079",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 74995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199307001",
+        "title": "SMART KEYBRD IPAD 7T",
+        "msrp_cents": 15900,
+        "extended_msrp_cents": 63600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388442867",
+        "title": "SURFACE USB4 DOCK -",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 59997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195161120916",
+        "title": "HP USB-C DOCK G5",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 59996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883896783",
+        "title": "USB-C 11-IN-1 MULTIP",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 49995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174819",
+        "title": "MX MASTER 3S WIRELES",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 49995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883896769",
+        "title": "MULTIPORT ADAPTER",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 44991,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888462859158",
+        "title": "THUNDERBOLT 3 (USB-C",
+        "msrp_cents": 4900,
+        "extended_msrp_cents": 44100,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198905000",
+        "title": "USB-C TO SD CARD REA",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 41994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110015936",
+        "title": "DUAL HDMI 10-IN1 USB",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 39998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892053262",
+        "title": "DIGITAL PEN 2",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 39990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438837",
+        "title": "SMART FOLIO IPAD AIR",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 39600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949654305",
+        "title": "MAGIC TRACKPAD WH",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 38997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017053",
+        "title": "HYPERDRIVE NEXT 6 PO",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 34995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883896776",
+        "title": "ADAPTER, USB-C TO HD",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 34990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116431480",
+        "title": "DELL 6-IN-1 MULTIPOR",
+        "msrp_cents": 11499,
+        "extended_msrp_cents": 34497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949654954",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 31996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388142026",
+        "title": "SURFACE THUNDERBOLT",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174826",
+        "title": "MX MASTER 3S FOR MAC",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 29997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949634512",
+        "title": "MAGIC KEYBOARD",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 29997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949655630",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 29997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949442100",
+        "title": "USB-C TO APPLE PENCI",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 29700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949894411",
+        "title": "APPLE THUNDERBOLT 5",
+        "msrp_cents": 6900,
+        "extended_msrp_cents": 27600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855151667",
+        "title": "LOGITECH ERGO KEYBOA",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 25998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198383396",
+        "title": "MAGIC KEYBOARD W NUM",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 25998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "846654030914",
+        "title": "10' EXTERNAL C TO HD",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 24995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Native Union",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883924240",
+        "title": "USB-C 5-IN-1 DISPLAY",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 24995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842178470",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 23997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842167221",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 23997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252987247",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855189936",
+        "title": "MX KEYS S COMBO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855194039",
+        "title": "MX KEYS S FOR MAC KE",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174796",
+        "title": "MX MASTER 3S WIRELES",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 19998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855169617",
+        "title": "MX KEYS MINI BLACK",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 19998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017008",
+        "title": "8 ULTRA-FAST PORTS F",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 19998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438950",
+        "title": "SMART FOLIO IPAD AIR",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 19800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438684",
+        "title": "SMART FOLIO IPAD PRO",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 19800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196548418312",
+        "title": "HP X3000 G3 MOUSE",
+        "msrp_cents": 1899,
+        "extended_msrp_cents": 18990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855124265",
+        "title": "LOGITECH MK850 PERFO",
+        "msrp_cents": 8999,
+        "extended_msrp_cents": 17998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199568440",
+        "title": "SMART KEYBOARD FOLIO",
+        "msrp_cents": 17900,
+        "extended_msrp_cents": 17900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883799060",
+        "title": "ADAPTER, USB-C TO HD",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 17495,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174659",
+        "title": "MX MECHANICAL WIRELE",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388542451",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 15998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888462108416",
+        "title": "USB-C TO USB ADAPTER",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 15992,
+        "quantity": 8,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840283914089",
+        "title": "METROPOLIS SE SERIES",
+        "msrp_cents": 7994,
+        "extended_msrp_cents": 15988,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "UAG",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883866328",
+        "title": "USB-C 6-IN-1 CORE GA",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855171016",
+        "title": "LIFT FOR MAC VERTICA",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 13998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855170941",
+        "title": "MX LIFT VERTICAL ERG",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 13998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810156700736",
+        "title": "HYPERDRIVE FLEX 8 PO",
+        "msrp_cents": 4499,
+        "extended_msrp_cents": 13497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883850181",
+        "title": "USB-C TO 4-PORT USB-",
+        "msrp_cents": 4499,
+        "extended_msrp_cents": 13497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855187918",
+        "title": "LOGITECH MX KEYS S B",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855187857",
+        "title": "LOGITECH MX KEYS S P",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883692378",
+        "title": "BELKIN USB 3.0 USB-C",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 11994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883877584",
+        "title": "ADAPTER, USB-C TO GI",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 10497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810156700743",
+        "title": "HYPERDRIVE FLEX 5 PO",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 10497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855171986",
+        "title": "LOGITECH POP KEYS-HE",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855169587",
+        "title": "MX KEYS MINI FOR MAC",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064494324",
+        "title": "GSRF SMART KEYBRD IP",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199315891",
+        "title": "SMART COVER IPAD 7TH",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855144461",
+        "title": "LOGITECH MX VERTICAL",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842617320",
+        "title": "USB-C TRAVEL HUB - B",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855154095",
+        "title": "LOGITECH SLIM WIRELE",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855137265",
+        "title": "LOGITECH MK540 ADVAN",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855153326",
+        "title": "LOGITECH MK470 SLIM",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438776",
+        "title": "SMART FOLIO IPAD PRO",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 9900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949439049",
+        "title": "SMART FOLIO IPAD AIR",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 9900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855184115",
+        "title": "MX ANYWHERE 3S FOR M",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855184030",
+        "title": "MX ANYWHERE 3S BLACK",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388542949",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855121899",
+        "title": "LOGITECH M720 TRIATH",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 7998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855172679",
+        "title": "LOGITECH POP MOUSE-H",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 7998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855115300",
+        "title": "WIRELESS TOUCH KEYBO",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 7998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888462756839",
+        "title": "APPLE - PENCIL TIPS",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 7996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253109365",
+        "title": "IPAD AIR SMART FOLIO",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950178319",
+        "title": "SMART FOLIO FOR IPAD",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252087480",
+        "title": "SMART FOLIO FOR IPAD",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950178357",
+        "title": "SMART FOLIO FOR IPAD",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810156700712",
+        "title": "HYPERDRIVE FLEX MAGC",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "812887017480",
+        "title": "EPIC KEYBOARD - BLAC",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "JLab",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840283914072",
+        "title": "METROPOLIS SE SERIES",
+        "msrp_cents": 6994,
+        "extended_msrp_cents": 6994,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "UAG",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855191403",
+        "title": "WAVE KEYS WIRELESS E",
+        "msrp_cents": 5999,
+        "extended_msrp_cents": 5999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603296352",
+        "title": "USB-C TO DUAL-HDMI A",
+        "msrp_cents": 5999,
+        "extended_msrp_cents": 5999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855188212",
+        "title": "PEBBLE 2 WIRELESS CO",
+        "msrp_cents": 5999,
+        "extended_msrp_cents": 5999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883904129",
+        "title": "THUNDERBOLT 5 CABLE,",
+        "msrp_cents": 5199,
+        "extended_msrp_cents": 5199,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892059288",
+        "title": "LENOVO USI PEN 2 - D",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 4999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855167583",
+        "title": "SIGNATURE M650 L WIR",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855167668",
+        "title": "SIGNATURE M650 L WIR",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810119070845",
+        "title": "JBUDS ERGONOMIC MOUS",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "JLab",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883824038",
+        "title": "4K ULTRA HIGH SPEED",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603301506",
+        "title": "INSIGNIA-6' USB-C TO",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883824816",
+        "title": "USB4 USB-C TO USB-C",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855185556",
+        "title": "PEBBLE MOUSE2 M350S",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "885909561247",
+        "title": "THUNDERBOLT GIGABIT",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603318986",
+        "title": "USB-C TO DISPLAYPORT",
+        "msrp_cents": 2499,
+        "extended_msrp_cents": 2499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196337618879",
+        "title": "HP 230 WIRELESS KEYB",
+        "msrp_cents": 1899,
+        "extended_msrp_cents": 1899,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603317057",
+        "title": "RJ-45 COUPLER",
+        "msrp_cents": 999,
+        "extended_msrp_cents": 999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "195949655883",
+        "title": "MAGIC MOUSE WH",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 827954,
+        "quantity": 46,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198886804",
+        "title": "USB-C TO 3.5 MM HEAD",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 202971,
+        "quantity": 29,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883870622",
+        "title": "USB-C 8-IN-1 DUAL DI",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 167988,
+        "quantity": 12,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253417279",
+        "title": "MAGIC KEYBOARD FOLIO",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 109989,
+        "quantity": 11,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017114",
+        "title": "HYPERDRIVE NEXT 11 P",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 119990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017107",
+        "title": "HYPERDRIVE NEXT 10 P",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 99990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196548418312",
+        "title": "HP X3000 G3 MOUSE",
+        "msrp_cents": 1899,
+        "extended_msrp_cents": 18990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892053262",
+        "title": "DIGITAL PEN 2",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 39990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883896776",
+        "title": "ADAPTER, USB-C TO HD",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 34990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883896769",
+        "title": "MULTIPORT ADAPTER",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 44991,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198914392",
+        "title": "USB-C DIGITAL AV MUL",
+        "msrp_cents": 9000,
+        "extended_msrp_cents": 81000,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888462859158",
+        "title": "THUNDERBOLT 3 (USB-C",
+        "msrp_cents": 4900,
+        "extended_msrp_cents": 44100,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888462108416",
+        "title": "USB-C TO USB ADAPTER",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 15992,
+        "quantity": 8,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883692378",
+        "title": "BELKIN USB 3.0 USB-C",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 11994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198905000",
+        "title": "USB-C TO SD CARD REA",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 41994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949656002",
+        "title": "MAGIC MOUSE BL",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 119994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017053",
+        "title": "HYPERDRIVE NEXT 6 PO",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 34995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174819",
+        "title": "MX MASTER 3S WIRELES",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 49995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252543948",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 89995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883924240",
+        "title": "USB-C 5-IN-1 DISPLAY",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 24995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883896783",
+        "title": "USB-C 11-IN-1 MULTIP",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 49995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949654411",
+        "title": "MAGIC TRACKPAD BL",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 74995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949634079",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 74995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883799060",
+        "title": "ADAPTER, USB-C TO HD",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 17495,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "846654030914",
+        "title": "10' EXTERNAL C TO HD",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 24995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Native Union",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949654954",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 31996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949894411",
+        "title": "APPLE THUNDERBOLT 5",
+        "msrp_cents": 6900,
+        "extended_msrp_cents": 27600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195161120916",
+        "title": "HP USB-C DOCK G5",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 59996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438837",
+        "title": "SMART FOLIO IPAD AIR",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 39600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199307001",
+        "title": "SMART KEYBRD IPAD 7T",
+        "msrp_cents": 15900,
+        "extended_msrp_cents": 63600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888462756839",
+        "title": "APPLE - PENCIL TIPS",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 7996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810156700736",
+        "title": "HYPERDRIVE FLEX 8 PO",
+        "msrp_cents": 4499,
+        "extended_msrp_cents": 13497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116431480",
+        "title": "DELL 6-IN-1 MULTIPOR",
+        "msrp_cents": 11499,
+        "extended_msrp_cents": 34497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949442100",
+        "title": "USB-C TO APPLE PENCI",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 29700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174826",
+        "title": "MX MASTER 3S FOR MAC",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 29997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883850181",
+        "title": "USB-C TO 4-PORT USB-",
+        "msrp_cents": 4499,
+        "extended_msrp_cents": 13497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842178470",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 23997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883877584",
+        "title": "ADAPTER, USB-C TO GI",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 10497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388442867",
+        "title": "SURFACE USB4 DOCK -",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 59997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810156700743",
+        "title": "HYPERDRIVE FLEX 5 PO",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 10497,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949655630",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 29997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842167221",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 23997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949654305",
+        "title": "MAGIC TRACKPAD WH",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 38997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949634512",
+        "title": "MAGIC KEYBOARD",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 29997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855172679",
+        "title": "LOGITECH POP MOUSE-H",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 7998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855115300",
+        "title": "WIRELESS TOUCH KEYBO",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 7998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855121899",
+        "title": "LOGITECH M720 TRIATH",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 7998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174796",
+        "title": "MX MASTER 3S WIRELES",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 19998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110015936",
+        "title": "DUAL HDMI 10-IN1 USB",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 39998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855169617",
+        "title": "MX KEYS MINI BLACK",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 19998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198383396",
+        "title": "MAGIC KEYBOARD W NUM",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 25998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855124265",
+        "title": "LOGITECH MK850 PERFO",
+        "msrp_cents": 8999,
+        "extended_msrp_cents": 17998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855151667",
+        "title": "LOGITECH ERGO KEYBOA",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 25998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855154095",
+        "title": "LOGITECH SLIM WIRELE",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855153326",
+        "title": "LOGITECH MK470 SLIM",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855137265",
+        "title": "LOGITECH MK540 ADVAN",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388542451",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 15998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438950",
+        "title": "SMART FOLIO IPAD AIR",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 19800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855171016",
+        "title": "LIFT FOR MAC VERTICA",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 13998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "817110017008",
+        "title": "8 ULTRA-FAST PORTS F",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 19998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438684",
+        "title": "SMART FOLIO IPAD PRO",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 19800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840283914089",
+        "title": "METROPOLIS SE SERIES",
+        "msrp_cents": 7994,
+        "extended_msrp_cents": 15988,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "UAG",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855170941",
+        "title": "MX LIFT VERTICAL ERG",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 13998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855185556",
+        "title": "PEBBLE MOUSE2 M350S",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855144461",
+        "title": "LOGITECH MX VERTICAL",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196337618879",
+        "title": "HP 230 WIRELESS KEYB",
+        "msrp_cents": 1899,
+        "extended_msrp_cents": 1899,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855184115",
+        "title": "MX ANYWHERE 3S FOR M",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949438776",
+        "title": "SMART FOLIO IPAD PRO",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 9900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855188212",
+        "title": "PEBBLE 2 WIRELESS CO",
+        "msrp_cents": 5999,
+        "extended_msrp_cents": 5999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892059288",
+        "title": "LENOVO USI PEN 2 - D",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 4999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252087480",
+        "title": "SMART FOLIO FOR IPAD",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842617320",
+        "title": "USB-C TRAVEL HUB - B",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199315891",
+        "title": "SMART COVER IPAD 7TH",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855191403",
+        "title": "WAVE KEYS WIRELESS E",
+        "msrp_cents": 5999,
+        "extended_msrp_cents": 5999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388542949",
+        "title": "SURFACE ARC BLUETOOT",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199568440",
+        "title": "SMART KEYBOARD FOLIO",
+        "msrp_cents": 17900,
+        "extended_msrp_cents": 17900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810156700712",
+        "title": "HYPERDRIVE FLEX MAGC",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Hyper",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950178319",
+        "title": "SMART FOLIO FOR IPAD",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883904129",
+        "title": "THUNDERBOLT 5 CABLE,",
+        "msrp_cents": 5199,
+        "extended_msrp_cents": 5199,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603318986",
+        "title": "USB-C TO DISPLAYPORT",
+        "msrp_cents": 2499,
+        "extended_msrp_cents": 2499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603317057",
+        "title": "RJ-45 COUPLER",
+        "msrp_cents": 999,
+        "extended_msrp_cents": 999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855194039",
+        "title": "MX KEYS S FOR MAC KE",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950178357",
+        "title": "SMART FOLIO FOR IPAD",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855189936",
+        "title": "MX KEYS S COMBO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855187857",
+        "title": "LOGITECH MX KEYS S P",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855187918",
+        "title": "LOGITECH MX KEYS S B",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883824816",
+        "title": "USB4 USB-C TO USB-C",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855184030",
+        "title": "MX ANYWHERE 3S BLACK",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855171986",
+        "title": "LOGITECH POP KEYS-HE",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388142026",
+        "title": "SURFACE THUNDERBOLT",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855169587",
+        "title": "MX KEYS MINI FOR MAC",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603296352",
+        "title": "USB-C TO DUAL-HDMI A",
+        "msrp_cents": 5999,
+        "extended_msrp_cents": 5999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "812887017480",
+        "title": "EPIC KEYBOARD - BLAC",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "JLab",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253109365",
+        "title": "IPAD AIR SMART FOLIO",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883824038",
+        "title": "4K ULTRA HIGH SPEED",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855174659",
+        "title": "MX MECHANICAL WIRELE",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603301506",
+        "title": "INSIGNIA-6' USB-C TO",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840283914072",
+        "title": "METROPOLIS SE SERIES",
+        "msrp_cents": 6994,
+        "extended_msrp_cents": 6994,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "UAG",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855167583",
+        "title": "SIGNATURE M650 L WIR",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855167668",
+        "title": "SIGNATURE M650 L WIR",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252987247",
+        "title": "MAGIC KEYBOARD TOUCH",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883866328",
+        "title": "USB-C 6-IN-1 CORE GA",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064494324",
+        "title": "GSRF SMART KEYBRD IP",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "885909561247",
+        "title": "THUNDERBOLT GIGABIT",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810119070845",
+        "title": "JBUDS ERGONOMIC MOUS",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "JLab",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949439049",
+        "title": "SMART FOLIO IPAD AIR",
+        "msrp_cents": 9900,
+        "extended_msrp_cents": 9900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 390,
+  "updated_at": "2026-01-22T11:29:02.333Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 272,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
