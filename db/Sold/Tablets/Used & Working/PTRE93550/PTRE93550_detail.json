@@ -1,0 +1,895 @@
+{
+  "id": 252033,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 369381,
+  "auction": {
+    "auction_id": 247968,
+    "auction_starts_at": "2025-05-01T15:01:05.587Z",
+    "auction_ends_at": "2025-05-05T15:10:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:10:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 410000,
+    "new_bid_path": "/detail/PTRE93550/?place_bid_form=1",
+    "number_of_bids": 11,
+    "winning_bid_amount_cents": 410000,
+    "reserve_price_cents": 31312,
+    "runner_up_bid_amount_cents": 371600,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 415000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "bo************",
+        "bid_amount_cents": 410000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T13:06:54.077Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 371600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T13:07:37.512Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 364999,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T06:11:24.826Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 338300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T06:10:42.777Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 333300,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-03T06:10:42.714Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 302500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T02:56:51.315Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 300000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T02:56:51.249Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 201000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T02:56:35.080Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 200000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T02:56:35.019Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 89300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T21:26:26.025Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 31312,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T17:48:52.653Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "bo************",
+      "bid_amount_cents": 410000,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T13:06:54.077Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-cs",
+  "condition_detail": {
+    "title": "Used & Working",
+    "description": {
+      "functionality": "Main component has passed basic functionality tests which include: Wi-Fi, Bluetooth, camera (front and default), video, USB, battery charge, screens, buttons, microphones and speakers. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "cs",
+    "icons": {
+      "base": "/assets/conditions/icon-cs-1bb575cb98fe5c34c960cf19e441ed01e9bbaebac74f296ce36498f702d7dda5.png",
+      "double": "/assets/conditions/icon-cs@2x-5e37eeb5b244ae41ba59f8b3cff23a432db2f6a3d66528fe2434c226168017bf.png",
+      "triple": "/assets/conditions/icon-cs@3x-f84cf49a16fa9512cff5f3461c5c6f85735764aa1c4dbaac47b3889618231333.png"
+    }
+  },
+  "created_at": "2025-05-01T15:01:05.317Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1565587,
+  "first_activated_at": "2025-05-01T15:01:05.312Z",
+  "flags": [],
+  "initial_asking_price_cents": 434566,
+  "last_activated_at": "2025-05-01T15:01:05.312Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "889842477009",
+      "title": "SURFACE PRO 7 PLATIN",
+      "msrp_cents": 74900,
+      "extended_msrp_cents": 74900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842309706",
+      "title": "MSFT SURFACE GO 8/12",
+      "msrp_cents": 54900,
+      "extended_msrp_cents": 54900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842370270",
+      "title": "SURFACE PRO6 I5/8/25",
+      "msrp_cents": 119900,
+      "extended_msrp_cents": 119900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842512366",
+      "title": "SURFACE PRO 7 MATTE",
+      "msrp_cents": 132998,
+      "extended_msrp_cents": 132998,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842593686",
+      "title": "SURFACE GO 2 8GB/128",
+      "msrp_cents": 54999,
+      "extended_msrp_cents": 109998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842593549",
+      "title": "SURFACE GO 2 4GB/64G",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 79998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842593860",
+      "title": "SURFACE GO2 M/8/128",
+      "msrp_cents": 62999,
+      "extended_msrp_cents": 62999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842476972",
+      "title": "SURFACE PRO 7 PLATIN",
+      "msrp_cents": 149900,
+      "extended_msrp_cents": 149900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388073658",
+      "title": "SURFACE PRO 9 - I5R/",
+      "msrp_cents": 109999,
+      "extended_msrp_cents": 219998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388074136",
+      "title": "SURFACE PRO 9 - I7R/",
+      "msrp_cents": 159999,
+      "extended_msrp_cents": 159999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388288922",
+      "title": "SURFACE PRO 11 - 10C",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388292523",
+      "title": "SURFACE PRO 11 - 12C",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 299998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre93550/tablets-microsoft.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Used & Working"
+    ],
+    "category": [
+      "Tablets"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Tablets&condition%5B%5D=Used+%26+Working&lot_size%5B%5D=Pallet",
+  "name": "PTRE93550",
+  "path": "/detail/ptre93550/tablets-microsoft",
+  "percent_off_msrp": "76%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287693/photo/bulq_full/TOPVIEW-1746037369725.jpg20250430-22068-1x0magc?1746037387",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287693/photo/bulq_full/TOPVIEW-1746037369725.jpg20250430-22068-1x0magc?1746037387",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287694/photo/bulq_full/SEALEDVIEW-1746037369725.jpg20250430-26958-186j4sw?1746037389",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287695/photo/bulq_full/FRONTVIEW-1746037369725.jpg20250430-25240-z8v8gd?1746037388"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287693/photo/thumb/TOPVIEW-1746037369725.jpg20250430-22068-1x0magc?1746037387",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287694/photo/thumb/SEALEDVIEW-1746037369725.jpg20250430-26958-186j4sw?1746037389",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287695/photo/thumb/FRONTVIEW-1746037369725.jpg20250430-25240-z8v8gd?1746037388"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287693/photo/two_fifty/TOPVIEW-1746037369725.jpg20250430-22068-1x0magc?1746037387",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287694/photo/two_fifty/SEALEDVIEW-1746037369725.jpg20250430-26958-186j4sw?1746037389",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287695/photo/two_fifty/FRONTVIEW-1746037369725.jpg20250430-25240-z8v8gd?1746037388"
+    ]
+  },
+  "total_starred_lots": 7,
+  "total_watchers": 5,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Tablets - Microsoft - Orig. Retail $15,656",
+  "short_title": "Tablets - Microsoft",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Microsoft",
+        "percent": "100.0",
+        "total_cents": 1565587,
+        "total": "$15,656"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Microsoft",
+        "percent": "100.0",
+        "total": "16"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total_cents": 1565587,
+        "total": "$15,656"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total": "16"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "196388292523",
+        "title": "SURFACE PRO 11 - 12C",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 299998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388073658",
+        "title": "SURFACE PRO 9 - I5R/",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 219998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388074136",
+        "title": "SURFACE PRO 9 - I7R/",
+        "msrp_cents": 159999,
+        "extended_msrp_cents": 159999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842476972",
+        "title": "SURFACE PRO 7 PLATIN",
+        "msrp_cents": 149900,
+        "extended_msrp_cents": 149900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842512366",
+        "title": "SURFACE PRO 7 MATTE",
+        "msrp_cents": 132998,
+        "extended_msrp_cents": 132998,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842370270",
+        "title": "SURFACE PRO6 I5/8/25",
+        "msrp_cents": 119900,
+        "extended_msrp_cents": 119900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842593686",
+        "title": "SURFACE GO 2 8GB/128",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 109998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388288922",
+        "title": "SURFACE PRO 11 - 10C",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842593549",
+        "title": "SURFACE GO 2 4GB/64G",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 79998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842477009",
+        "title": "SURFACE PRO 7 PLATIN",
+        "msrp_cents": 74900,
+        "extended_msrp_cents": 74900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842593860",
+        "title": "SURFACE GO2 M/8/128",
+        "msrp_cents": 62999,
+        "extended_msrp_cents": 62999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842309706",
+        "title": "MSFT SURFACE GO 8/12",
+        "msrp_cents": 54900,
+        "extended_msrp_cents": 54900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "196388292523",
+        "title": "SURFACE PRO 11 - 12C",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 299998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388073658",
+        "title": "SURFACE PRO 9 - I5R/",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 219998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842593549",
+        "title": "SURFACE GO 2 4GB/64G",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 79998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842593686",
+        "title": "SURFACE GO 2 8GB/128",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 109998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388288922",
+        "title": "SURFACE PRO 11 - 10C",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388074136",
+        "title": "SURFACE PRO 9 - I7R/",
+        "msrp_cents": 159999,
+        "extended_msrp_cents": 159999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842476972",
+        "title": "SURFACE PRO 7 PLATIN",
+        "msrp_cents": 149900,
+        "extended_msrp_cents": 149900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842593860",
+        "title": "SURFACE GO2 M/8/128",
+        "msrp_cents": 62999,
+        "extended_msrp_cents": 62999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842512366",
+        "title": "SURFACE PRO 7 MATTE",
+        "msrp_cents": 132998,
+        "extended_msrp_cents": 132998,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842370270",
+        "title": "SURFACE PRO6 I5/8/25",
+        "msrp_cents": 119900,
+        "extended_msrp_cents": 119900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842309706",
+        "title": "MSFT SURFACE GO 8/12",
+        "msrp_cents": 54900,
+        "extended_msrp_cents": 54900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842477009",
+        "title": "SURFACE PRO 7 PLATIN",
+        "msrp_cents": 74900,
+        "extended_msrp_cents": 74900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 16,
+  "updated_at": "2025-05-05T16:25:54.335Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 30,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
