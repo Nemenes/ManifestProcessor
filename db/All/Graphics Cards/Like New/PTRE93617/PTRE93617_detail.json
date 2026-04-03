@@ -1,0 +1,1875 @@
+{
+  "id": 252008,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 1088677,
+  "auction": {
+    "auction_id": 247943,
+    "auction_starts_at": "2025-05-01T15:00:53.410Z",
+    "auction_ends_at": "2025-05-05T15:25:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:25:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 3400000,
+    "new_bid_path": "/detail/PTRE93617/?place_bid_form=1",
+    "number_of_bids": 28,
+    "winning_bid_amount_cents": 3400000,
+    "reserve_price_cents": 496399,
+    "runner_up_bid_amount_cents": 3310000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 3410000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ma*********",
+        "bid_amount_cents": 3400000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:22:37.694Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "As********",
+        "bid_amount_cents": 3310000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:21:49.660Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma*********",
+        "bid_amount_cents": 3300000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:21:49.593Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "As********",
+        "bid_amount_cents": 3210000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:03:18.776Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 3030500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T16:41:18.032Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa************",
+        "bid_amount_cents": 3020500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T16:41:17.962Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 2832200,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T16:00:05.052Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa************",
+        "bid_amount_cents": 2510000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T15:56:18.766Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 2500000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T15:56:18.704Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa************",
+        "bid_amount_cents": 2030000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T15:48:17.493Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja**********",
+        "bid_amount_cents": 2020000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T15:48:17.433Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa************",
+        "bid_amount_cents": 2010000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T04:30:59.249Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 1719599,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:57:47.850Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1709599,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T19:57:47.783Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 1669599,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:57:08.529Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1659599,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T19:57:08.467Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 1519699,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:56:05.296Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1509699,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T19:54:29.732Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 1369699,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:54:17.253Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1359699,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T19:54:17.200Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 1269996,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:53:58.718Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1259996,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T19:53:58.617Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 1169999,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:53:44.088Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1159999,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T19:53:44.025Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 1010000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:44:42.551Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 1000000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T19:44:42.479Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 505000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:23:34.962Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 496399,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T17:57:16.111Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ma*********",
+      "bid_amount_cents": 3400000,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T15:22:37.694Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-05-01T15:00:53.134Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 5523953,
+  "first_activated_at": "2025-05-01T15:00:53.125Z",
+  "flags": [],
+  "initial_asking_price_cents": 1280796,
+  "last_activated_at": "2025-05-05T16:00:10.270Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "400063408384",
+      "title": "IPAD LTE 64GB SPG VR",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063405956",
+      "title": "IPAD LTE 64GB SPG AT",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 199998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063408391",
+      "title": "IPAD LTE 64GB SLV VR",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063406007",
+      "title": "IPAD MINI LTE 64GB S",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063408407",
+      "title": "IPAD LTE 256GB SPG V",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 199998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "193575031392",
+      "title": "NEST WIFI PRO MESH R",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Google",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "193575031408",
+      "title": "NEST WIFI PRO MESH R",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Google",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105450899",
+      "title": "TUF GAMING RTX 4070",
+      "msrp_cents": 68999,
+      "extended_msrp_cents": 68999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523047521",
+      "title": "GV-N5080GAMING OC-16",
+      "msrp_cents": 153999,
+      "extended_msrp_cents": 1539990,
+      "quantity": 10,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048177",
+      "title": "GV-N5080AORUSM ICE-1",
+      "msrp_cents": 162999,
+      "extended_msrp_cents": 162999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105878075",
+      "title": "TUF-RTX5070TI-O16G-G",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048054",
+      "title": "GV-N507TGAMING OC-16",
+      "msrp_cents": 96999,
+      "extended_msrp_cents": 484995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105868335",
+      "title": "TUF-RTX5080-O16G-GAM",
+      "msrp_cents": 134999,
+      "extended_msrp_cents": 404997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048429",
+      "title": "GV-N5070EAGLEOC ICE-",
+      "msrp_cents": 65999,
+      "extended_msrp_cents": 65999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048061",
+      "title": "GV-N5080AORUS M-16GD",
+      "msrp_cents": 162999,
+      "extended_msrp_cents": 162999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105878044",
+      "title": "PRIME-RTX5070TI-O16G",
+      "msrp_cents": 93999,
+      "extended_msrp_cents": 93999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048511",
+      "title": "GV-N5070AERO OC-12GD",
+      "msrp_cents": 71999,
+      "extended_msrp_cents": 71999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105868397",
+      "title": "PRIME-RTX5080-O16G",
+      "msrp_cents": 119999,
+      "extended_msrp_cents": 119999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048191",
+      "title": "GV-N5070WF3OC-12GD",
+      "msrp_cents": 60999,
+      "extended_msrp_cents": 60999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048030",
+      "title": "GV-N5080AERO OC-16GD",
+      "msrp_cents": 157999,
+      "extended_msrp_cents": 157999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105870413",
+      "title": "PRIME-RTX5070-12G",
+      "msrp_cents": 65999,
+      "extended_msrp_cents": 131998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048160",
+      "title": "GV-N507TAORUS M-16GD",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048528",
+      "title": "GV-N5080WF3OC-16GD",
+      "msrp_cents": 139999,
+      "extended_msrp_cents": 139999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105890299",
+      "title": "ROG-ASTRAL-RTX5090-O",
+      "msrp_cents": 279999,
+      "extended_msrp_cents": 559998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048559",
+      "title": "GV-N507TEAGLE OC-16G",
+      "msrp_cents": 89999,
+      "extended_msrp_cents": 179998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523047545",
+      "title": "GV-R9070XTAORUS E-16",
+      "msrp_cents": 75999,
+      "extended_msrp_cents": 75999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048504",
+      "title": "GV-N507TEAGLEOC ICE-",
+      "msrp_cents": 89999,
+      "extended_msrp_cents": 89999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre93617/graphics-cards-tablets-routers-networking-gigabyte-asus-apple.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Graphics Cards",
+      "Tablets",
+      "Routers & Networking"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Graphics+Cards&category%5B%5D=Tablets&category%5B%5D=Routers+%26+Networking&condition%5B%5D=Like+New&lot_size%5B%5D=Pallet",
+  "name": "PTRE93617",
+  "path": "/detail/ptre93617/graphics-cards-tablets-routers-networking-gigabyte-asus-apple",
+  "percent_off_msrp": "80%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287736/photo/bulq_full/SEALEDVIEW-1746046173610.jpg20250430-35049-1bvwkux?1746046366",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287736/photo/bulq_full/SEALEDVIEW-1746046173610.jpg20250430-35049-1bvwkux?1746046366"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287736/photo/thumb/SEALEDVIEW-1746046173610.jpg20250430-35049-1bvwkux?1746046366"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287736/photo/two_fifty/SEALEDVIEW-1746046173610.jpg20250430-35049-1bvwkux?1746046366"
+    ]
+  },
+  "total_starred_lots": 15,
+  "total_watchers": 7,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Graphics Cards, Tablets, Routers & Networking - GIGABYTE, ASUS, Apple - Orig. Retail $55,240",
+  "short_title": "Graphics Cards, Tablets, Routers & Networking - GIGABYTE, ASUS, Apple",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "GIGABYTE",
+        "percent": "59.630720971014778728204240695024",
+        "total_cents": 3293973,
+        "total": "$32,940"
+      },
+      {
+        "name": "ASUS",
+        "percent": "26.792208405828217582589859109953",
+        "total_cents": 1479989,
+        "total": "$14,800"
+      },
+      {
+        "name": "Apple",
+        "percent": "12.671957925782496701184821811482",
+        "total_cents": 699993,
+        "total": "$7,000"
+      },
+      {
+        "name": "Google",
+        "percent": "0.90511269737450698802107838354164",
+        "total_cents": 49998,
+        "total": "$500"
+      }
+    ],
+    "qty": [
+      {
+        "name": "GIGABYTE",
+        "percent": "57.446808510638297872340425531915",
+        "total": "27"
+      },
+      {
+        "name": "ASUS",
+        "percent": "23.404255319148936170212765957447",
+        "total": "11"
+      },
+      {
+        "name": "Apple",
+        "percent": "14.89361702127659574468085106383",
+        "total": "7"
+      },
+      {
+        "name": "Google",
+        "percent": "4.2553191489361702127659574468085",
+        "total": "2"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Graphics Cards",
+        "percent": "86.422929376842996310794099804977",
+        "total_cents": 4773962,
+        "total": "$47,740"
+      },
+      {
+        "name": "Tablets",
+        "percent": "12.671957925782496701184821811482",
+        "total_cents": 699993,
+        "total": "$7,000"
+      },
+      {
+        "name": "Routers & Networking",
+        "percent": "0.90511269737450698802107838354164",
+        "total_cents": 49998,
+        "total": "$500"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Graphics Cards",
+        "percent": "80.851063829787234042553191489362",
+        "total": "38"
+      },
+      {
+        "name": "Tablets",
+        "percent": "14.89361702127659574468085106383",
+        "total": "7"
+      },
+      {
+        "name": "Routers & Networking",
+        "percent": "4.2553191489361702127659574468085",
+        "total": "2"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "889523047521",
+        "title": "GV-N5080GAMING OC-16",
+        "msrp_cents": 153999,
+        "extended_msrp_cents": 1539990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105890299",
+        "title": "ROG-ASTRAL-RTX5090-O",
+        "msrp_cents": 279999,
+        "extended_msrp_cents": 559998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048054",
+        "title": "GV-N507TGAMING OC-16",
+        "msrp_cents": 96999,
+        "extended_msrp_cents": 484995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105868335",
+        "title": "TUF-RTX5080-O16G-GAM",
+        "msrp_cents": 134999,
+        "extended_msrp_cents": 404997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063405956",
+        "title": "IPAD LTE 64GB SPG AT",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063408407",
+        "title": "IPAD LTE 256GB SPG V",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048559",
+        "title": "GV-N507TEAGLE OC-16G",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 179998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048177",
+        "title": "GV-N5080AORUSM ICE-1",
+        "msrp_cents": 162999,
+        "extended_msrp_cents": 162999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048061",
+        "title": "GV-N5080AORUS M-16GD",
+        "msrp_cents": 162999,
+        "extended_msrp_cents": 162999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048030",
+        "title": "GV-N5080AERO OC-16GD",
+        "msrp_cents": 157999,
+        "extended_msrp_cents": 157999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048528",
+        "title": "GV-N5080WF3OC-16GD",
+        "msrp_cents": 139999,
+        "extended_msrp_cents": 139999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105870413",
+        "title": "PRIME-RTX5070-12G",
+        "msrp_cents": 65999,
+        "extended_msrp_cents": 131998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105868397",
+        "title": "PRIME-RTX5080-O16G",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063406007",
+        "title": "IPAD MINI LTE 64GB S",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063408391",
+        "title": "IPAD LTE 64GB SLV VR",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105878075",
+        "title": "TUF-RTX5070TI-O16G-G",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048160",
+        "title": "GV-N507TAORUS M-16GD",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063408384",
+        "title": "IPAD LTE 64GB SPG VR",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105878044",
+        "title": "PRIME-RTX5070TI-O16G",
+        "msrp_cents": 93999,
+        "extended_msrp_cents": 93999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048504",
+        "title": "GV-N507TEAGLEOC ICE-",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523047545",
+        "title": "GV-R9070XTAORUS E-16",
+        "msrp_cents": 75999,
+        "extended_msrp_cents": 75999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048511",
+        "title": "GV-N5070AERO OC-12GD",
+        "msrp_cents": 71999,
+        "extended_msrp_cents": 71999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105450899",
+        "title": "TUF GAMING RTX 4070",
+        "msrp_cents": 68999,
+        "extended_msrp_cents": 68999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048429",
+        "title": "GV-N5070EAGLEOC ICE-",
+        "msrp_cents": 65999,
+        "extended_msrp_cents": 65999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048191",
+        "title": "GV-N5070WF3OC-12GD",
+        "msrp_cents": 60999,
+        "extended_msrp_cents": 60999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575031408",
+        "title": "NEST WIFI PRO MESH R",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575031392",
+        "title": "NEST WIFI PRO MESH R",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "889523047521",
+        "title": "GV-N5080GAMING OC-16",
+        "msrp_cents": 153999,
+        "extended_msrp_cents": 1539990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048054",
+        "title": "GV-N507TGAMING OC-16",
+        "msrp_cents": 96999,
+        "extended_msrp_cents": 484995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105868335",
+        "title": "TUF-RTX5080-O16G-GAM",
+        "msrp_cents": 134999,
+        "extended_msrp_cents": 404997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063405956",
+        "title": "IPAD LTE 64GB SPG AT",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048559",
+        "title": "GV-N507TEAGLE OC-16G",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 179998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105890299",
+        "title": "ROG-ASTRAL-RTX5090-O",
+        "msrp_cents": 279999,
+        "extended_msrp_cents": 559998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105870413",
+        "title": "PRIME-RTX5070-12G",
+        "msrp_cents": 65999,
+        "extended_msrp_cents": 131998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063408407",
+        "title": "IPAD LTE 256GB SPG V",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063408384",
+        "title": "IPAD LTE 64GB SPG VR",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063408391",
+        "title": "IPAD LTE 64GB SLV VR",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063406007",
+        "title": "IPAD MINI LTE 64GB S",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575031392",
+        "title": "NEST WIFI PRO MESH R",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575031408",
+        "title": "NEST WIFI PRO MESH R",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105450899",
+        "title": "TUF GAMING RTX 4070",
+        "msrp_cents": 68999,
+        "extended_msrp_cents": 68999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048177",
+        "title": "GV-N5080AORUSM ICE-1",
+        "msrp_cents": 162999,
+        "extended_msrp_cents": 162999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105878075",
+        "title": "TUF-RTX5070TI-O16G-G",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048429",
+        "title": "GV-N5070EAGLEOC ICE-",
+        "msrp_cents": 65999,
+        "extended_msrp_cents": 65999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048061",
+        "title": "GV-N5080AORUS M-16GD",
+        "msrp_cents": 162999,
+        "extended_msrp_cents": 162999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105878044",
+        "title": "PRIME-RTX5070TI-O16G",
+        "msrp_cents": 93999,
+        "extended_msrp_cents": 93999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048511",
+        "title": "GV-N5070AERO OC-12GD",
+        "msrp_cents": 71999,
+        "extended_msrp_cents": 71999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105868397",
+        "title": "PRIME-RTX5080-O16G",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048191",
+        "title": "GV-N5070WF3OC-12GD",
+        "msrp_cents": 60999,
+        "extended_msrp_cents": 60999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048030",
+        "title": "GV-N5080AERO OC-16GD",
+        "msrp_cents": 157999,
+        "extended_msrp_cents": 157999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048160",
+        "title": "GV-N507TAORUS M-16GD",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048528",
+        "title": "GV-N5080WF3OC-16GD",
+        "msrp_cents": 139999,
+        "extended_msrp_cents": 139999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523047545",
+        "title": "GV-R9070XTAORUS E-16",
+        "msrp_cents": 75999,
+        "extended_msrp_cents": 75999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048504",
+        "title": "GV-N507TEAGLEOC ICE-",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 47,
+  "updated_at": "2025-05-05T16:04:52.432Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 279,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
