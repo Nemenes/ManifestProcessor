@@ -1,0 +1,90 @@
+{
+  "auction_id": 247952,
+  "auction_starts_at": "2025-05-01T15:00:57.342Z",
+  "auction_ends_at": "2025-05-05T15:40:00.000Z",
+  "auction_payment_due_at": "2025-05-07T15:40:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 152500,
+  "new_bid_path": "/detail/CSRA329265/?place_bid_form=1",
+  "number_of_bids": 9,
+  "winning_bid_amount_cents": 152500,
+  "reserve_price_cents": 71820,
+  "runner_up_bid_amount_cents": 148100,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 3000,
+  "current_minimum_bid_cents": 155000,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Mi*********",
+      "bid_amount_cents": 152500,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T15:04:29.892Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Am*************",
+      "bid_amount_cents": 148100,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T14:47:24.757Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Mi*********",
+      "bid_amount_cents": 117500,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T14:47:13.898Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Am*************",
+      "bid_amount_cents": 115000,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T14:47:13.821Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Mi*********",
+      "bid_amount_cents": 110000,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T14:26:14.166Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ra***************",
+      "bid_amount_cents": 101300,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T12:03:06.029Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ty**********",
+      "bid_amount_cents": 88900,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T04:50:41.231Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ch***************",
+      "bid_amount_cents": 78300,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T02:54:23.182Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ra***************",
+      "bid_amount_cents": 71820,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-03T22:22:58.485Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Mi*********",
+    "bid_amount_cents": 152500,
+    "bid_type": "system_bid",
+    "created_at": "2025-05-05T15:04:29.892Z",
+    "deleted_at": null
+  }
+}
