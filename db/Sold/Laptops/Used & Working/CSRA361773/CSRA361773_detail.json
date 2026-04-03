@@ -1,0 +1,1001 @@
+{
+  "id": 280542,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 473916,
+  "auction": {
+    "auction_id": 276409,
+    "auction_starts_at": "2025-09-04T21:00:43.523Z",
+    "auction_ends_at": "2025-09-08T21:30:00.000Z",
+    "auction_payment_due_at": "2025-09-10T21:30:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 315000,
+    "new_bid_path": "/detail/CSRA361773/?place_bid_form=1",
+    "number_of_bids": 13,
+    "winning_bid_amount_cents": 315000,
+    "reserve_price_cents": 138032,
+    "runner_up_bid_amount_cents": 305000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 320000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 315000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-08T18:49:30.107Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Gr***********",
+        "bid_amount_cents": 305000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-08T18:04:07.539Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 300000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-08T17:46:10.398Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 252500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-08T17:45:49.876Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mo**************",
+        "bid_amount_cents": 250000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-08T17:45:49.815Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 242500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-08T17:45:40.207Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mo**************",
+        "bid_amount_cents": 240000,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-08T17:45:40.129Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 234800,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-08T17:45:26.434Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mo**************",
+        "bid_amount_cents": 232300,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-08T17:45:26.374Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 229700,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-08T17:45:03.672Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mo**************",
+        "bid_amount_cents": 227200,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-08T17:45:03.579Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 224700,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-06T00:28:44.417Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 138032,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-04T21:30:55.442Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "St**********",
+      "bid_amount_cents": 315000,
+      "bid_type": "system_bid",
+      "created_at": "2025-09-08T18:49:30.107Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-cs",
+  "condition_detail": {
+    "title": "Used & Working",
+    "description": {
+      "functionality": "Main component has passed basic functionality tests which include: Wi-Fi, Bluetooth, camera (front and default), video, USB, battery charge, screens, buttons, microphones and speakers. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "cs",
+    "icons": {
+      "base": "/assets/conditions/icon-cs-1bb575cb98fe5c34c960cf19e441ed01e9bbaebac74f296ce36498f702d7dda5.png",
+      "double": "/assets/conditions/icon-cs@2x-5e37eeb5b244ae41ba59f8b3cff23a432db2f6a3d66528fe2434c226168017bf.png",
+      "triple": "/assets/conditions/icon-cs@3x-f84cf49a16fa9512cff5f3461c5c6f85735764aa1c4dbaac47b3889618231333.png"
+    }
+  },
+  "created_at": "2025-09-04T21:00:43.141Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1725392,
+  "first_activated_at": "2025-09-04T21:00:43.128Z",
+  "flags": [],
+  "initial_asking_price_cents": 677023,
+  "last_activated_at": "2025-09-04T21:00:43.128Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "889842170658",
+      "title": "SURFACE LAPTOP I5/8/",
+      "msrp_cents": 129900,
+      "extended_msrp_cents": 129900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842386356",
+      "title": "SRFC LPTP2 I5/8/256",
+      "msrp_cents": 129900,
+      "extended_msrp_cents": 259800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842384604",
+      "title": "SRFC LPTP2 I5/8/128",
+      "msrp_cents": 99900,
+      "extended_msrp_cents": 99900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842486650",
+      "title": "LPTP3 - 13\" I7/16/25",
+      "msrp_cents": 159900,
+      "extended_msrp_cents": 159900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842255997",
+      "title": "SURFACE LAPTOP I7/8/",
+      "msrp_cents": 159900,
+      "extended_msrp_cents": 159900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064636328",
+      "title": "GSRF SURFACE LAPTOP",
+      "msrp_cents": 129999,
+      "extended_msrp_cents": 129999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842760156",
+      "title": "SURFACE LAPTOP 4 13",
+      "msrp_cents": 89999,
+      "extended_msrp_cents": 89999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195553749985",
+      "title": "ASUS CHROME 2024 16I",
+      "msrp_cents": 61999,
+      "extended_msrp_cents": 61999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105069022",
+      "title": "PRO 15.6\" I9 - 16GB/",
+      "msrp_cents": 129999,
+      "extended_msrp_cents": 129999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116428312",
+      "title": "INSPIRON 16\" I7 - 16",
+      "msrp_cents": 124999,
+      "extended_msrp_cents": 124999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388285143",
+      "title": "LAPTOP 7 13.8\" 10C/1",
+      "msrp_cents": 119999,
+      "extended_msrp_cents": 119999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197531069191",
+      "title": "YOGA 7I 16\" U5/16GB/",
+      "msrp_cents": 89999,
+      "extended_msrp_cents": 89999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "198122176526",
+      "title": "ENVY 16\" C7 - 16GB/1",
+      "msrp_cents": 168999,
+      "extended_msrp_cents": 168999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HP",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra361773/laptops-microsoft-asus-dell.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Used & Working"
+    ],
+    "category": [
+      "Laptops"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Laptops&condition%5B%5D=Used+%26+Working&lot_size%5B%5D=Case",
+  "name": "CSRA361773",
+  "path": "/detail/csra361773/laptops-microsoft-asus-dell",
+  "percent_off_msrp": "73%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1304146/photo/bulq_full/CASEGUIDEVIEW-1755821555387.jpg20250822-396290-1m3li2g?1755821577",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304146/photo/bulq_full/CASEGUIDEVIEW-1755821555387.jpg20250822-396290-1m3li2g?1755821577"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304146/photo/thumb/CASEGUIDEVIEW-1755821555387.jpg20250822-396290-1m3li2g?1755821577"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304146/photo/two_fifty/CASEGUIDEVIEW-1755821555387.jpg20250822-396290-1m3li2g?1755821577"
+    ]
+  },
+  "total_starred_lots": 14,
+  "total_watchers": 4,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Laptops - Microsoft, ASUS, Dell - Orig. Retail $17,254",
+  "short_title": "Laptops - Microsoft, ASUS, Dell",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Microsoft",
+        "percent": "66.616571770357113050251768873392",
+        "total_cents": 1149397,
+        "total": "$11,494"
+      },
+      {
+        "name": "ASUS",
+        "percent": "11.127790090599701401188831291672",
+        "total_cents": 191998,
+        "total": "$1,920"
+      },
+      {
+        "name": "HP",
+        "percent": "9.7948176414403219674137819115888",
+        "total_cents": 168999,
+        "total": "$1,690"
+      },
+      {
+        "name": "Dell",
+        "percent": "7.2446725149994899709747118336007",
+        "total_cents": 124999,
+        "total": "$1,250"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "5.2161479826033736101709060897466",
+        "total_cents": 89999,
+        "total": "$900"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Microsoft",
+        "percent": "64.285714285714285714285714285714",
+        "total": "9"
+      },
+      {
+        "name": "ASUS",
+        "percent": "14.285714285714285714285714285714",
+        "total": "2"
+      },
+      {
+        "name": "Dell",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "HP",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Laptops",
+        "percent": "100.0",
+        "total_cents": 1725392,
+        "total": "$17,254"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Laptops",
+        "percent": "100.0",
+        "total": "14"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "889842386356",
+        "title": "SRFC LPTP2 I5/8/256",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 259800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "198122176526",
+        "title": "ENVY 16\" C7 - 16GB/1",
+        "msrp_cents": 168999,
+        "extended_msrp_cents": 168999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842255997",
+        "title": "SURFACE LAPTOP I7/8/",
+        "msrp_cents": 159900,
+        "extended_msrp_cents": 159900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842486650",
+        "title": "LPTP3 - 13\" I7/16/25",
+        "msrp_cents": 159900,
+        "extended_msrp_cents": 159900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105069022",
+        "title": "PRO 15.6\" I9 - 16GB/",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 129999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064636328",
+        "title": "GSRF SURFACE LAPTOP",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 129999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842170658",
+        "title": "SURFACE LAPTOP I5/8/",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 129900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116428312",
+        "title": "INSPIRON 16\" I7 - 16",
+        "msrp_cents": 124999,
+        "extended_msrp_cents": 124999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388285143",
+        "title": "LAPTOP 7 13.8\" 10C/1",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842384604",
+        "title": "SRFC LPTP2 I5/8/128",
+        "msrp_cents": 99900,
+        "extended_msrp_cents": 99900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197531069191",
+        "title": "YOGA 7I 16\" U5/16GB/",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842760156",
+        "title": "SURFACE LAPTOP 4 13",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195553749985",
+        "title": "ASUS CHROME 2024 16I",
+        "msrp_cents": 61999,
+        "extended_msrp_cents": 61999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "889842386356",
+        "title": "SRFC LPTP2 I5/8/256",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 259800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "198122176526",
+        "title": "ENVY 16\" C7 - 16GB/1",
+        "msrp_cents": 168999,
+        "extended_msrp_cents": 168999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197531069191",
+        "title": "YOGA 7I 16\" U5/16GB/",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388285143",
+        "title": "LAPTOP 7 13.8\" 10C/1",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116428312",
+        "title": "INSPIRON 16\" I7 - 16",
+        "msrp_cents": 124999,
+        "extended_msrp_cents": 124999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105069022",
+        "title": "PRO 15.6\" I9 - 16GB/",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 129999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195553749985",
+        "title": "ASUS CHROME 2024 16I",
+        "msrp_cents": 61999,
+        "extended_msrp_cents": 61999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842760156",
+        "title": "SURFACE LAPTOP 4 13",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064636328",
+        "title": "GSRF SURFACE LAPTOP",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 129999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842255997",
+        "title": "SURFACE LAPTOP I7/8/",
+        "msrp_cents": 159900,
+        "extended_msrp_cents": 159900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842486650",
+        "title": "LPTP3 - 13\" I7/16/25",
+        "msrp_cents": 159900,
+        "extended_msrp_cents": 159900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842384604",
+        "title": "SRFC LPTP2 I5/8/128",
+        "msrp_cents": 99900,
+        "extended_msrp_cents": 99900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842170658",
+        "title": "SURFACE LAPTOP I5/8/",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 129900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 14,
+  "updated_at": "2025-09-16T08:59:22.192Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 55,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
