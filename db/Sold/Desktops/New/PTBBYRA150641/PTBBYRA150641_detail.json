@@ -1,0 +1,391 @@
+{
+  "id": 251987,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 100,
+  "auction": {
+    "auction_id": 247922,
+    "auction_starts_at": "2025-05-01T15:00:42.741Z",
+    "auction_ends_at": "2025-05-05T15:55:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:55:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 315000,
+    "new_bid_path": "/detail/PTBBYRA150641/?place_bid_form=1",
+    "number_of_bids": 16,
+    "winning_bid_amount_cents": 315000,
+    "reserve_price_cents": 75000,
+    "runner_up_bid_amount_cents": 307600,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 320000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Th*************************************",
+        "bid_amount_cents": 315000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:51:43.993Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da*********",
+        "bid_amount_cents": 307600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:51:12.050Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra**********",
+        "bid_amount_cents": 302600,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:51:11.983Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da*********",
+        "bid_amount_cents": 283800,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T11:24:47.662Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "LA**************",
+        "bid_amount_cents": 278800,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T11:24:47.611Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da*********",
+        "bid_amount_cents": 269100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T11:24:04.379Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "LA**************",
+        "bid_amount_cents": 266600,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T11:24:04.308Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da*********",
+        "bid_amount_cents": 227500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T17:34:21.179Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 224700,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T16:03:04.088Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 197500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T16:02:54.966Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 195000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T16:02:54.913Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 187500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T15:54:03.059Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 177500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T12:19:28.630Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 175000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T12:19:28.559Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 151000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:43:43.533Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 75000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:13:19.692Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er*********",
+        "bid_amount_cents": 152500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:34:10.845Z",
+        "deleted_at": "2025-05-01T19:27:03.829Z"
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 148100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:34:02.303Z",
+        "deleted_at": "2025-05-01T19:27:03.827Z"
+      },
+      {
+        "customer_name": "Er*********",
+        "bid_amount_cents": 145600,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T18:34:02.244Z",
+        "deleted_at": "2025-05-01T19:27:03.826Z"
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 137000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:33:53.236Z",
+        "deleted_at": "2025-05-01T19:27:03.824Z"
+      },
+      {
+        "customer_name": "Er*********",
+        "bid_amount_cents": 134500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T18:33:53.161Z",
+        "deleted_at": "2025-05-01T19:27:03.822Z"
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 124400,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:33:44.319Z",
+        "deleted_at": "2025-05-01T19:27:03.821Z"
+      },
+      {
+        "customer_name": "Er*********",
+        "bid_amount_cents": 123400,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T18:33:44.246Z",
+        "deleted_at": "2025-05-01T19:27:03.819Z"
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Th*************************************",
+      "bid_amount_cents": 315000,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T15:51:43.993Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-n",
+  "condition_detail": {
+    "title": "New",
+    "description": {
+      "functionality": "Fully functional.",
+      "appearance": "Never been used.",
+      "packaging": "Comes in original retail packaging, which may show wear and/or contain stickers."
+    },
+    "shop_by": "Never been used. Fully functional. Comes in original retail packaging, which may show wear and/or contain stickers.",
+    "short_description": "Never been used. Fully functional. Comes in original retail packaging, which may show wear and/or contain stickers.",
+    "code": "n",
+    "icons": {
+      "base": "/assets/conditions/icon-n-c52cb839ad2f0fff7b0007a701f782f1340e6388a46452afb4b10db970a8bbf3.png",
+      "double": "/assets/conditions/icon-n@2x-233245d60ffc437d5a30fb87f346a1f1fbf35197298f56b4e2ce61d03d50abd9.png",
+      "triple": "/assets/conditions/icon-n@3x-c6c68078ce64284ec9d60eaba6a1d2f37c2ed94f391ef7ba470a88a16aae531b.png"
+    }
+  },
+  "created_at": "2025-05-01T15:00:42.413Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 749995,
+  "first_activated_at": "2025-05-01T15:00:42.406Z",
+  "flags": [],
+  "initial_asking_price_cents": 0,
+  "last_activated_at": "2025-05-01T15:00:42.406Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "194252123386",
+      "title": "24\" iMac - M1 - 8C GPU - 256gb - Yellow",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 749995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [
+        {
+          "two_fifty": null
+        }
+      ],
+      "brand": "Apple",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptbbyra150641/desktops.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "New"
+    ],
+    "category": [
+      "Desktops"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Desktops&condition%5B%5D=New&lot_size%5B%5D=Pallet",
+  "name": "PTBBYRA150641",
+  "path": "/detail/ptbbyra150641/desktops",
+  "percent_off_msrp": "100%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://optoro-techliquidators.s3.amazonaws.com/production/storage_location_photos/tps_id_1/PTBBYRA150641/full.jpg",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://optoro-techliquidators.s3.amazonaws.com/production/storage_location_photos/tps_id_1/PTBBYRA150641/full.jpg"
+    ],
+    "two_fifty": [
+      "https://optoro-techliquidators.s3.amazonaws.com/production/storage_location_photos/tps_id_1/PTBBYRA150641/250x250.jpg"
+    ],
+    "thumb": [
+      "https://optoro-techliquidators.s3.amazonaws.com/production/storage_location_photos/tps_id_1/PTBBYRA150641/100x100.jpg"
+    ]
+  },
+  "total_starred_lots": 16,
+  "total_watchers": 8,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Desktops - Orig. Retail $7,500",
+  "short_title": "Desktops",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total_cents": 749995,
+        "total": "$7,500"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total": "5"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total_cents": 749995,
+        "total": "$7,500"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total": "5"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "194252123386",
+        "title": "24\" iMac - M1 - 8C GPU - 256gb - Yellow",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 749995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [
+          {
+            "two_fifty": null
+          }
+        ],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "194252123386",
+        "title": "24\" iMac - M1 - 8C GPU - 256gb - Yellow",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 749995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [
+          {
+            "two_fifty": null
+          }
+        ],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 5,
+  "updated_at": "2025-05-05T16:23:03.673Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 6,
+    "city": "Findlay",
+    "name": "Findlay, OH",
+    "state": "OH",
+    "zip": "45840",
+    "created_at": "2022-04-20T21:38:43.650Z",
+    "updated_at": "2022-04-20T21:40:07.672Z"
+  },
+  "weight": 170,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
