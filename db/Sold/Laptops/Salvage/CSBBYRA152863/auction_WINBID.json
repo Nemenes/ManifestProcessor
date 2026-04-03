@@ -1,0 +1,48 @@
+{
+  "auction_id": 305687,
+  "auction_starts_at": "2026-01-15T22:00:53.352Z",
+  "auction_ends_at": "2026-01-20T22:24:11.377Z",
+  "auction_payment_due_at": "2026-01-22T22:20:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 278800,
+  "new_bid_path": "/detail/CSBBYRA152863/?place_bid_form=1",
+  "number_of_bids": 3,
+  "winning_bid_amount_cents": 278800,
+  "reserve_price_cents": 268800,
+  "runner_up_bid_amount_cents": 273800,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 3000,
+  "current_minimum_bid_cents": 283800,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Ir**************",
+      "bid_amount_cents": 278800,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T22:22:00.543Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ir**************",
+      "bid_amount_cents": 273800,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T22:19:11.402Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "xu****",
+      "bid_amount_cents": 268800,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T22:17:56.801Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Ir**************",
+    "bid_amount_cents": 278800,
+    "bid_type": "user_bid",
+    "created_at": "2026-01-20T22:22:00.543Z",
+    "deleted_at": null
+  }
+}
