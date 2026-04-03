@@ -1,0 +1,2495 @@
+{
+  "id": 309586,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 925675,
+  "auction": {
+    "auction_id": 305453,
+    "auction_starts_at": "2026-01-15T16:01:16.884Z",
+    "auction_ends_at": "2026-01-20T16:20:00.000Z",
+    "auction_payment_due_at": "2026-01-22T16:20:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 1170000,
+    "new_bid_path": "/detail/PTRF32757/?place_bid_form=1",
+    "number_of_bids": 24,
+    "winning_bid_amount_cents": 1170000,
+    "reserve_price_cents": 75044,
+    "runner_up_bid_amount_cents": 1160000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 1180000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 1170000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T16:15:10.967Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 1160000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:14:33.696Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 1150000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T16:14:33.684Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 1140000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:02:03.066Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 1122000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T15:49:55.135Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 1112000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T15:47:57.903Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PY******",
+        "bid_amount_cents": 1110000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T15:47:57.886Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 1020000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T15:46:41.500Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PY******",
+        "bid_amount_cents": 1010000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T15:46:41.482Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 920000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T15:46:23.883Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PY******",
+        "bid_amount_cents": 910000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T15:46:23.865Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 810000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T15:24:39.490Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 671600,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T13:58:10.315Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PE*********",
+        "bid_amount_cents": 315000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T12:53:05.995Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "PY******",
+        "bid_amount_cents": 305000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T06:26:28.466Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 252500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-19T00:19:48.031Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Em***************",
+        "bid_amount_cents": 250000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-19T00:19:48.017Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 205000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T22:46:40.474Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 202500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-17T22:46:40.457Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 108700,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-16T23:22:43.166Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ni*******",
+        "bid_amount_cents": 82500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-16T22:26:13.046Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 78700,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-16T22:26:01.847Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ni*******",
+        "bid_amount_cents": 77700,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-16T22:26:01.812Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 75044,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-15T17:10:57.693Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ad***********",
+      "bid_amount_cents": 1170000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T16:15:10.967Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-cs",
+  "condition_detail": {
+    "title": "Used & Working",
+    "description": {
+      "functionality": "Main component has passed basic functionality tests which include: Wi-Fi, Bluetooth, camera (front and default), video, USB, battery charge, screens, buttons, microphones and speakers. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "cs",
+    "icons": {
+      "base": "/assets/conditions/icon-cs-1bb575cb98fe5c34c960cf19e441ed01e9bbaebac74f296ce36498f702d7dda5.png",
+      "double": "/assets/conditions/icon-cs@2x-5e37eeb5b244ae41ba59f8b3cff23a432db2f6a3d66528fe2434c226168017bf.png",
+      "triple": "/assets/conditions/icon-cs@3x-f84cf49a16fa9512cff5f3461c5c6f85735764aa1c4dbaac47b3889618231333.png"
+    }
+  },
+  "created_at": "2026-01-15T16:01:16.515Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 3752128,
+  "first_activated_at": "2026-01-15T16:01:16.478Z",
+  "flags": [],
+  "initial_asking_price_cents": 1281211,
+  "last_activated_at": "2026-01-15T16:01:16.478Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "190199064553",
+      "title": "IPAD MINI WIFI 256GB",
+      "msrp_cents": 39900,
+      "extended_msrp_cents": 39900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199062238",
+      "title": "IPAD MINI WIFI 64GB ",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199063976",
+      "title": "IPAD MINI WIFI 256GB",
+      "msrp_cents": 54999,
+      "extended_msrp_cents": 54999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199062818",
+      "title": "IPAD MINI WIFI 64GB ",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199189621",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 42999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199250284",
+      "title": "UNV 10.2-INCH IPAD W",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400059856090",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 65998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063417942",
+      "title": "VZW 10.2-INCH IPAD W",
+      "msrp_cents": 45999,
+      "extended_msrp_cents": 45999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199807075",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 164995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199807358",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 32999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199778696",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 74999,
+      "extended_msrp_cents": 74999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199778139",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 239996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199807914",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 85998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199808195",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 42999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199778412",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 59999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199778979",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 52999,
+      "extended_msrp_cents": 52999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400059856120",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 98997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400052015029",
+      "title": "IPAD WI-FI 128GB - S",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 85998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400052014008",
+      "title": "IPAD WI-FI 32GB - GO",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 32999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400059856168",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 42999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199791756",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 199998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252185353",
+      "title": "11 IPAD PRO WIFI 128",
+      "msrp_cents": 79999,
+      "extended_msrp_cents": 79999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063586150",
+      "title": "GSRF 10.5\" IPAD AIR",
+      "msrp_cents": 52999,
+      "extended_msrp_cents": 52999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063406557",
+      "title": "ATT 10.2-INCH IPAD W",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252515921",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 230993,
+      "quantity": 7,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252515655",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 527984,
+      "quantity": 16,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252527962",
+      "title": "IPAD MINI WI-FI 64GB",
+      "msrp_cents": 49999,
+      "extended_msrp_cents": 49999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400063586266",
+      "title": "GSRF IPAD MINI WIFI",
+      "msrp_cents": 49999,
+      "extended_msrp_cents": 49999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252522851",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 45999,
+      "extended_msrp_cents": 91998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252516461",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 47999,
+      "extended_msrp_cents": 95998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252522875",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252522912",
+      "title": "10.2-INCH IPAD WI-FI",
+      "msrp_cents": 60999,
+      "extended_msrp_cents": 121998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252796757",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 74999,
+      "extended_msrp_cents": 74999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252795132",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 59999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252795408",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 59999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252820094",
+      "title": "10.9-INCH IPAD AIR W",
+      "msrp_cents": 74999,
+      "extended_msrp_cents": 74999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253388258",
+      "title": "IPAD 10TH GEN  WI-FI",
+      "msrp_cents": 44900,
+      "extended_msrp_cents": 179600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253387442",
+      "title": "IPAD 10TH GEN  WI-FI",
+      "msrp_cents": 44900,
+      "extended_msrp_cents": 44900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253389873",
+      "title": "IPAD 10TH GEN  WI-FI",
+      "msrp_cents": 59900,
+      "extended_msrp_cents": 59900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949729423",
+      "title": "IPAD MINI A17 WI-FI ",
+      "msrp_cents": 49900,
+      "extended_msrp_cents": 49900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrf32757/tablets-apple.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Used & Working"
+    ],
+    "category": [
+      "Tablets"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Tablets&condition%5B%5D=Used+%26+Working&lot_size%5B%5D=Pallet",
+  "name": "PTRF32757",
+  "path": "/detail/ptrf32757/tablets-apple",
+  "percent_off_msrp": "75%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1326276/photo/bulq_full/FRONTVIEW-1768412470247.jpg20260114-23438-1pp6cq2?1768412504",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326276/photo/bulq_full/FRONTVIEW-1768412470247.jpg20260114-23438-1pp6cq2?1768412504",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326277/photo/bulq_full/SEALEDVIEW-1768412470247.jpg20260114-24202-w1dtme?1768412505"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326276/photo/thumb/FRONTVIEW-1768412470247.jpg20260114-23438-1pp6cq2?1768412504",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326277/photo/thumb/SEALEDVIEW-1768412470247.jpg20260114-24202-w1dtme?1768412505"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326276/photo/two_fifty/FRONTVIEW-1768412470247.jpg20260114-23438-1pp6cq2?1768412504",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326277/photo/two_fifty/SEALEDVIEW-1768412470247.jpg20260114-24202-w1dtme?1768412505"
+    ]
+  },
+  "total_starred_lots": 9,
+  "total_watchers": 8,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Tablets - Apple - Orig. Retail $37,521",
+  "short_title": "Tablets - Apple",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total_cents": 3752128,
+        "total": "$37,521"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total": "80"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total_cents": 3752128,
+        "total": "$37,521"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total": "80"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "194252515655",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 527984,
+        "quantity": 16,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778139",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 239996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252515921",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 230993,
+        "quantity": 7,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199791756",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253388258",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 179600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199807075",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 164995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252522912",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 60999,
+        "extended_msrp_cents": 121998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063406557",
+        "title": "ATT 10.2-INCH IPAD W",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252522875",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199250284",
+        "title": "UNV 10.2-INCH IPAD W",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400059856120",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 98997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252516461",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 47999,
+        "extended_msrp_cents": 95998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252522851",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 45999,
+        "extended_msrp_cents": 91998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199807914",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 85998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400052015029",
+        "title": "IPAD WI-FI 128GB - S",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 85998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252185353",
+        "title": "11 IPAD PRO WIFI 128",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778696",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252820094",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252796757",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400059856090",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 65998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252795408",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252795132",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778412",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253389873",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 59900,
+        "extended_msrp_cents": 59900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199063976",
+        "title": "IPAD MINI WIFI 256GB",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 54999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063586150",
+        "title": "GSRF 10.5\" IPAD AIR",
+        "msrp_cents": 52999,
+        "extended_msrp_cents": 52999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778979",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 52999,
+        "extended_msrp_cents": 52999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252527962",
+        "title": "IPAD MINI WI-FI 64GB",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063586266",
+        "title": "GSRF IPAD MINI WIFI",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949729423",
+        "title": "IPAD MINI A17 WI-FI ",
+        "msrp_cents": 49900,
+        "extended_msrp_cents": 49900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063417942",
+        "title": "VZW 10.2-INCH IPAD W",
+        "msrp_cents": 45999,
+        "extended_msrp_cents": 45999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253387442",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199808195",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400059856168",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199189621",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199062818",
+        "title": "IPAD MINI WIFI 64GB ",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199062238",
+        "title": "IPAD MINI WIFI 64GB ",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199064553",
+        "title": "IPAD MINI WIFI 256GB",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199807358",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400052014008",
+        "title": "IPAD WI-FI 32GB - GO",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "194252515655",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 527984,
+        "quantity": 16,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252515921",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 230993,
+        "quantity": 7,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199807075",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 164995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253388258",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 179600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778139",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 239996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400059856120",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 98997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400052015029",
+        "title": "IPAD WI-FI 128GB - S",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 85998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199791756",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 199998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400059856090",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 65998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252522912",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 60999,
+        "extended_msrp_cents": 121998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199807914",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 85998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252516461",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 47999,
+        "extended_msrp_cents": 95998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252522851",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 45999,
+        "extended_msrp_cents": 91998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778696",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199808195",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778412",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199778979",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 52999,
+        "extended_msrp_cents": 52999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199807358",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063417942",
+        "title": "VZW 10.2-INCH IPAD W",
+        "msrp_cents": 45999,
+        "extended_msrp_cents": 45999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199250284",
+        "title": "UNV 10.2-INCH IPAD W",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199189621",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199062818",
+        "title": "IPAD MINI WIFI 64GB ",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199063976",
+        "title": "IPAD MINI WIFI 256GB",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 54999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199062238",
+        "title": "IPAD MINI WIFI 64GB ",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199064553",
+        "title": "IPAD MINI WIFI 256GB",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400052014008",
+        "title": "IPAD WI-FI 32GB - GO",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400059856168",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252185353",
+        "title": "11 IPAD PRO WIFI 128",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063586150",
+        "title": "GSRF 10.5\" IPAD AIR",
+        "msrp_cents": 52999,
+        "extended_msrp_cents": 52999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063406557",
+        "title": "ATT 10.2-INCH IPAD W",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252527962",
+        "title": "IPAD MINI WI-FI 64GB",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400063586266",
+        "title": "GSRF IPAD MINI WIFI",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252522875",
+        "title": "10.2-INCH IPAD WI-FI",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252796757",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252795132",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252795408",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252820094",
+        "title": "10.9-INCH IPAD AIR W",
+        "msrp_cents": 74999,
+        "extended_msrp_cents": 74999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253387442",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253389873",
+        "title": "IPAD 10TH GEN  WI-FI",
+        "msrp_cents": 59900,
+        "extended_msrp_cents": 59900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949729423",
+        "title": "IPAD MINI A17 WI-FI ",
+        "msrp_cents": 49900,
+        "extended_msrp_cents": 49900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 80,
+  "updated_at": "2026-01-21T16:17:01.494Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 291,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
