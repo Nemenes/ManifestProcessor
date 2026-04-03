@@ -1,0 +1,493 @@
+{
+  "id": 278772,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 64756,
+  "auction": {
+    "auction_id": 274639,
+    "auction_starts_at": "2025-08-28T18:00:53.701Z",
+    "auction_ends_at": "2025-09-02T19:05:26.099Z",
+    "auction_payment_due_at": "2025-09-04T18:50:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 99500,
+    "new_bid_path": "/detail/PTRE01563/?place_bid_form=1",
+    "number_of_bids": 23,
+    "winning_bid_amount_cents": 99500,
+    "reserve_price_cents": 16350,
+    "runner_up_bid_amount_cents": 98500,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 100500,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ho*********",
+        "bid_amount_cents": 99500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T19:00:26.181Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ho*********",
+        "bid_amount_cents": 98500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:59:31.594Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 97500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T18:59:31.522Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ho*********",
+        "bid_amount_cents": 96500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:58:31.022Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**************",
+        "bid_amount_cents": 95500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T18:56:31.928Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**************",
+        "bid_amount_cents": 94000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:54:49.064Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ho*********",
+        "bid_amount_cents": 92500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:54:33.579Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 91500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T18:53:48.161Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**************",
+        "bid_amount_cents": 90500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T18:52:34.310Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ho*********",
+        "bid_amount_cents": 88500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:52:25.983Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 86500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:50:47.092Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**************",
+        "bid_amount_cents": 85500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T18:50:18.322Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 84500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T18:50:18.255Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**************",
+        "bid_amount_cents": 83500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:48:50.139Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 82500,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T18:48:50.014Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**************",
+        "bid_amount_cents": 81000,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:47:53.526Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 78777,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T18:47:07.837Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 77777,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-29T20:48:44.039Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 77700,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-29T20:48:43.990Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 50500,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T21:26:02.075Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Qu**************",
+        "bid_amount_cents": 50000,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-28T21:26:02.015Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 25250,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T21:09:46.346Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 16350,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T18:49:35.057Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ho*********",
+      "bid_amount_cents": 99500,
+      "bid_type": "user_bid",
+      "created_at": "2025-09-02T19:00:26.181Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-08-28T18:00:53.379Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 163495,
+  "first_activated_at": "2025-08-28T18:00:53.372Z",
+  "flags": [],
+  "initial_asking_price_cents": 89627,
+  "last_activated_at": "2025-08-28T18:00:53.372Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "889523028629",
+      "title": "GEFORCE RTX 3060 GAM",
+      "msrp_cents": 35499,
+      "extended_msrp_cents": 35499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523050682",
+      "title": "GV-N5060AERO OC-8GD",
+      "msrp_cents": 34999,
+      "extended_msrp_cents": 34999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523050156",
+      "title": "GV-N5060WF2OC-8GD",
+      "msrp_cents": 30999,
+      "extended_msrp_cents": 92997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre01563/graphics-cards-gigabyte.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Graphics Cards"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Graphics+Cards&condition%5B%5D=Like+New&lot_size%5B%5D=Pallet",
+  "name": "PTRE01563",
+  "path": "/detail/ptre01563/graphics-cards-gigabyte",
+  "percent_off_msrp": "60%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1304923/photo/bulq_full/FRONTVIEW-1756388919783.jpg20250828-126232-1afozwj?1756389274",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304923/photo/bulq_full/FRONTVIEW-1756388919783.jpg20250828-126232-1afozwj?1756389274",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304924/photo/bulq_full/TOPVIEW-1756388919783.jpg20250828-1214-iqcv0?1756389273",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304925/photo/bulq_full/SEALEDVIEW-1756388919783.jpg20250828-121377-uygmxb?1756389275"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304923/photo/thumb/FRONTVIEW-1756388919783.jpg20250828-126232-1afozwj?1756389274",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304924/photo/thumb/TOPVIEW-1756388919783.jpg20250828-1214-iqcv0?1756389273",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304925/photo/thumb/SEALEDVIEW-1756388919783.jpg20250828-121377-uygmxb?1756389275"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304923/photo/two_fifty/FRONTVIEW-1756388919783.jpg20250828-126232-1afozwj?1756389274",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304924/photo/two_fifty/TOPVIEW-1756388919783.jpg20250828-1214-iqcv0?1756389273",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304925/photo/two_fifty/SEALEDVIEW-1756388919783.jpg20250828-121377-uygmxb?1756389275"
+    ]
+  },
+  "total_starred_lots": 11,
+  "total_watchers": 6,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Graphics Cards - GIGABYTE - Orig. Retail $1,635",
+  "short_title": "Graphics Cards - GIGABYTE",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "GIGABYTE",
+        "percent": "100.0",
+        "total_cents": 163495,
+        "total": "$1,635"
+      }
+    ],
+    "qty": [
+      {
+        "name": "GIGABYTE",
+        "percent": "100.0",
+        "total": "5"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Graphics Cards",
+        "percent": "100.0",
+        "total_cents": 163495,
+        "total": "$1,635"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Graphics Cards",
+        "percent": "100.0",
+        "total": "5"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "889523050156",
+        "title": "GV-N5060WF2OC-8GD",
+        "msrp_cents": 30999,
+        "extended_msrp_cents": 92997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523028629",
+        "title": "GEFORCE RTX 3060 GAM",
+        "msrp_cents": 35499,
+        "extended_msrp_cents": 35499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523050682",
+        "title": "GV-N5060AERO OC-8GD",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "889523050156",
+        "title": "GV-N5060WF2OC-8GD",
+        "msrp_cents": 30999,
+        "extended_msrp_cents": 92997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523050682",
+        "title": "GV-N5060AERO OC-8GD",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523028629",
+        "title": "GEFORCE RTX 3060 GAM",
+        "msrp_cents": 35499,
+        "extended_msrp_cents": 35499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 5,
+  "updated_at": "2025-09-04T05:05:21.733Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 10,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
