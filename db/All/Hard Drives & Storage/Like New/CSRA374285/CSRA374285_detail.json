@@ -1,0 +1,607 @@
+{
+  "id": 278652,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 106700,
+  "auction": {
+    "auction_id": 274519,
+    "auction_starts_at": "2025-08-28T15:01:02.427Z",
+    "auction_ends_at": "2025-09-02T15:45:00.000Z",
+    "auction_payment_due_at": "2025-09-04T15:45:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 191300,
+    "new_bid_path": "/detail/CSRA374285/?place_bid_form=1",
+    "number_of_bids": 17,
+    "winning_bid_amount_cents": 191300,
+    "reserve_price_cents": 27450,
+    "runner_up_bid_amount_cents": 182500,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 193800,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ja*************",
+        "bid_amount_cents": 191300,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T15:41:11.826Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 182500,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T15:24:35.711Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ro*************",
+        "bid_amount_cents": 169100,
+        "bid_type": "system_bid",
+        "created_at": "2025-09-02T07:03:58.541Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 166600,
+        "bid_type": "user_bid",
+        "created_at": "2025-09-02T07:03:58.470Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ro*************",
+        "bid_amount_cents": 152500,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-30T04:14:06.560Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Am********",
+        "bid_amount_cents": 150000,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-30T00:05:55.410Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Am********",
+        "bid_amount_cents": 137500,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-29T15:54:03.500Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Il**********",
+        "bid_amount_cents": 132500,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-29T15:53:49.047Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Am********",
+        "bid_amount_cents": 130000,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-29T15:53:48.989Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Il**********",
+        "bid_amount_cents": 122500,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-29T03:25:15.204Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja*********",
+        "bid_amount_cents": 120000,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-29T03:24:53.014Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja*********",
+        "bid_amount_cents": 88700,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T22:43:17.098Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 81100,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T21:20:16.336Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 80100,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-28T21:20:16.265Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 76000,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T21:08:49.791Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 60400,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T20:56:05.461Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Co*************",
+        "bid_amount_cents": 27450,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-28T16:34:15.200Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ja*************",
+      "bid_amount_cents": 191300,
+      "bid_type": "system_bid",
+      "created_at": "2025-09-02T15:41:11.826Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-08-28T15:01:02.099Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 548986,
+  "first_activated_at": "2025-08-28T15:01:02.093Z",
+  "flags": [],
+  "initial_asking_price_cents": 147681,
+  "last_activated_at": "2025-08-28T15:01:02.093Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "887276431987",
+      "title": "870 EVO-SERIES MZ-77",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 6999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276904917",
+      "title": "SAMSUNG 9100 1TB PRO",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276904894",
+      "title": "SAMSUNG 9100 4TB PRO",
+      "msrp_cents": 54999,
+      "extended_msrp_cents": 274995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276904948",
+      "title": "SAMSUNG 9100 2TB HEA",
+      "msrp_cents": 31999,
+      "extended_msrp_cents": 159995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276904931",
+      "title": "SAMSUNG 9100 4TB HEA",
+      "msrp_cents": 56999,
+      "extended_msrp_cents": 56999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400066358914",
+      "title": "GSRF SAMSUNG 9100 2T",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra374285/hard-drives-storage-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Hard Drives & Storage"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Hard+Drives+%26+Storage&condition%5B%5D=Like+New&lot_size%5B%5D=Case",
+  "name": "CSRA374285",
+  "path": "/detail/csra374285/hard-drives-storage-samsung",
+  "percent_off_msrp": "81%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1304829/photo/bulq_full/CASEGUIDEVIEW-1756318572213.jpg20250827-81535-1pja2r0?1756318594",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304829/photo/bulq_full/CASEGUIDEVIEW-1756318572213.jpg20250827-81535-1pja2r0?1756318594"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304829/photo/thumb/CASEGUIDEVIEW-1756318572213.jpg20250827-81535-1pja2r0?1756318594"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1304829/photo/two_fifty/CASEGUIDEVIEW-1756318572213.jpg20250827-81535-1pja2r0?1756318594"
+    ]
+  },
+  "total_starred_lots": 14,
+  "total_watchers": 10,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Hard Drives & Storage - Samsung - Orig. Retail $5,490",
+  "short_title": "Hard Drives & Storage - Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total_cents": 548986,
+        "total": "$5,490"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total": "14"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total_cents": 548986,
+        "total": "$5,490"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total": "14"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "887276904894",
+        "title": "SAMSUNG 9100 4TB PRO",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 274995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904948",
+        "title": "SAMSUNG 9100 2TB HEA",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 159995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904931",
+        "title": "SAMSUNG 9100 4TB HEA",
+        "msrp_cents": 56999,
+        "extended_msrp_cents": 56999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400066358914",
+        "title": "GSRF SAMSUNG 9100 2T",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904917",
+        "title": "SAMSUNG 9100 1TB PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276431987",
+        "title": "870 EVO-SERIES MZ-77",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "887276904948",
+        "title": "SAMSUNG 9100 2TB HEA",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 159995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904894",
+        "title": "SAMSUNG 9100 4TB PRO",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 274995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400066358914",
+        "title": "GSRF SAMSUNG 9100 2T",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904931",
+        "title": "SAMSUNG 9100 4TB HEA",
+        "msrp_cents": 56999,
+        "extended_msrp_cents": 56999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904917",
+        "title": "SAMSUNG 9100 1TB PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276431987",
+        "title": "870 EVO-SERIES MZ-77",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 14,
+  "updated_at": "2025-09-02T16:00:26.072Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 3,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
