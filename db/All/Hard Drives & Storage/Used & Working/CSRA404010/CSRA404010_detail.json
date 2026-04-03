@@ -1,0 +1,921 @@
+{
+  "id": 310262,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 53551,
+  "auction": {
+    "auction_id": 306129,
+    "auction_starts_at": "2026-01-17T16:00:31.800Z",
+    "auction_ends_at": "2026-01-22T01:13:30.334Z",
+    "auction_payment_due_at": "2026-01-26T00:45:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 172100,
+    "new_bid_path": "/detail/CSRA404010/?place_bid_form=1",
+    "number_of_bids": 31,
+    "winning_bid_amount_cents": 172100,
+    "reserve_price_cents": 18100,
+    "runner_up_bid_amount_cents": 169600,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 174600,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 172100,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T01:08:30.368Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 169600,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T01:03:32.913Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 168600,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T01:03:32.780Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 166100,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-22T00:58:48.092Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 163600,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:58:48.064Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 161100,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-22T00:58:03.032Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 158600,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:55:38.451Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 156100,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:50:48.020Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 155000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:50:47.980Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 152500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-22T00:48:40.199Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ********",
+        "bid_amount_cents": 147600,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-22T00:47:36.326Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 145100,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:44:00.646Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Si****",
+        "bid_amount_cents": 145000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:44:00.619Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 142500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-22T00:43:40.890Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Si****",
+        "bid_amount_cents": 140000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:43:40.879Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 132500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-22T00:43:17.049Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Si****",
+        "bid_amount_cents": 130000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-22T00:43:17.031Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To***********",
+        "bid_amount_cents": 117500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-22T00:39:29.998Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa************",
+        "bid_amount_cents": 113600,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T21:07:44.259Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 111100,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T21:07:35.269Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa************",
+        "bid_amount_cents": 110000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T21:07:35.254Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 107500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:03:28.081Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 105000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T16:03:28.057Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 101000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T03:46:25.932Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja*********************",
+        "bid_amount_cents": 86000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-19T20:08:06.887Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MI***********",
+        "bid_amount_cents": 70250,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-19T15:39:46.323Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "bo************",
+        "bid_amount_cents": 70000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-19T15:39:46.287Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MI***********",
+        "bid_amount_cents": 20250,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-19T14:58:52.441Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Jo****",
+        "bid_amount_cents": 20000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-19T14:58:52.413Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MI***********",
+        "bid_amount_cents": 19250,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T18:14:18.730Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Am********",
+        "bid_amount_cents": 18100,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T05:46:14.879Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "AJ********",
+      "bid_amount_cents": 172100,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-22T01:08:30.368Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-cs",
+  "condition_detail": {
+    "title": "Used & Working",
+    "description": {
+      "functionality": "Main component has passed basic functionality tests which include: Wi-Fi, Bluetooth, camera (front and default), video, USB, battery charge, screens, buttons, microphones and speakers. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "cs",
+    "icons": {
+      "base": "/assets/conditions/icon-cs-1bb575cb98fe5c34c960cf19e441ed01e9bbaebac74f296ce36498f702d7dda5.png",
+      "double": "/assets/conditions/icon-cs@2x-5e37eeb5b244ae41ba59f8b3cff23a432db2f6a3d66528fe2434c226168017bf.png",
+      "triple": "/assets/conditions/icon-cs@3x-f84cf49a16fa9512cff5f3461c5c6f85735764aa1c4dbaac47b3889618231333.png"
+    }
+  },
+  "created_at": "2026-01-17T16:00:31.501Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 361987,
+  "first_activated_at": "2026-01-17T16:00:31.494Z",
+  "flags": [],
+  "initial_asking_price_cents": 76502,
+  "last_activated_at": "2026-01-17T16:00:31.494Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "887276086071",
+      "title": "850 EVO 250GB INTERN",
+      "msrp_cents": 14999,
+      "extended_msrp_cents": 14999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276404295",
+      "title": "SAMSUNG 980 PRO SERI",
+      "msrp_cents": 8999,
+      "extended_msrp_cents": 8999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064516866",
+      "title": "GSRF  980 PRO SERIES",
+      "msrp_cents": 21999,
+      "extended_msrp_cents": 21999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276545639",
+      "title": "1TB - T7 SHIELD - BL",
+      "msrp_cents": 15999,
+      "extended_msrp_cents": 15999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276657011",
+      "title": "SAMSUNG 990 PRO SERI",
+      "msrp_cents": 28999,
+      "extended_msrp_cents": 57998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065367603",
+      "title": "GSRF 2TB T7 SHIELD -",
+      "msrp_cents": 21999,
+      "extended_msrp_cents": 21999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065669899",
+      "title": "GSRF SAMSUNG 990 PRO",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276843674",
+      "title": "990 EVO PLUS NVME GE",
+      "msrp_cents": 18499,
+      "extended_msrp_cents": 36998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276843667",
+      "title": "990 EVO PLUS NVME GE",
+      "msrp_cents": 34499,
+      "extended_msrp_cents": 68998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276904887",
+      "title": "8TB 9100 PRO INTERNA",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra404010/hard-drives-storage-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Used & Working"
+    ],
+    "category": [
+      "Hard Drives & Storage"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Hard+Drives+%26+Storage&condition%5B%5D=Used+%26+Working&lot_size%5B%5D=Case",
+  "name": "CSRA404010",
+  "path": "/detail/csra404010/hard-drives-storage-samsung",
+  "percent_off_msrp": "85%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1327143/photo/bulq_full/CASEGUIDEVIEW-1768590394122.jpg20260116-98654-105qogg?1768590409",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1327143/photo/bulq_full/CASEGUIDEVIEW-1768590394122.jpg20260116-98654-105qogg?1768590409"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1327143/photo/thumb/CASEGUIDEVIEW-1768590394122.jpg20260116-98654-105qogg?1768590409"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1327143/photo/two_fifty/CASEGUIDEVIEW-1768590394122.jpg20260116-98654-105qogg?1768590409"
+    ]
+  },
+  "total_starred_lots": 10,
+  "total_watchers": 11,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Hard Drives & Storage - Samsung - Orig. Retail $3,620",
+  "short_title": "Hard Drives & Storage - Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total_cents": 361987,
+        "total": "$3,620"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total": "13"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total_cents": 361987,
+        "total": "$3,620"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total": "13"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "887276904887",
+        "title": "8TB 9100 PRO INTERNA",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276843667",
+        "title": "990 EVO PLUS NVME GE",
+        "msrp_cents": 34499,
+        "extended_msrp_cents": 68998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276657011",
+        "title": "SAMSUNG 990 PRO SERI",
+        "msrp_cents": 28999,
+        "extended_msrp_cents": 57998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276843674",
+        "title": "990 EVO PLUS NVME GE",
+        "msrp_cents": 18499,
+        "extended_msrp_cents": 36998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065367603",
+        "title": "GSRF 2TB T7 SHIELD -",
+        "msrp_cents": 21999,
+        "extended_msrp_cents": 21999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064516866",
+        "title": "GSRF  980 PRO SERIES",
+        "msrp_cents": 21999,
+        "extended_msrp_cents": 21999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276545639",
+        "title": "1TB - T7 SHIELD - BL",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276086071",
+        "title": "850 EVO 250GB INTERN",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 14999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065669899",
+        "title": "GSRF SAMSUNG 990 PRO",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276404295",
+        "title": "SAMSUNG 980 PRO SERI",
+        "msrp_cents": 8999,
+        "extended_msrp_cents": 8999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "887276843667",
+        "title": "990 EVO PLUS NVME GE",
+        "msrp_cents": 34499,
+        "extended_msrp_cents": 68998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276843674",
+        "title": "990 EVO PLUS NVME GE",
+        "msrp_cents": 18499,
+        "extended_msrp_cents": 36998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276657011",
+        "title": "SAMSUNG 990 PRO SERI",
+        "msrp_cents": 28999,
+        "extended_msrp_cents": 57998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276904887",
+        "title": "8TB 9100 PRO INTERNA",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065669899",
+        "title": "GSRF SAMSUNG 990 PRO",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065367603",
+        "title": "GSRF 2TB T7 SHIELD -",
+        "msrp_cents": 21999,
+        "extended_msrp_cents": 21999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276545639",
+        "title": "1TB - T7 SHIELD - BL",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064516866",
+        "title": "GSRF  980 PRO SERIES",
+        "msrp_cents": 21999,
+        "extended_msrp_cents": 21999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276404295",
+        "title": "SAMSUNG 980 PRO SERI",
+        "msrp_cents": 8999,
+        "extended_msrp_cents": 8999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276086071",
+        "title": "850 EVO 250GB INTERN",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 14999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 13,
+  "updated_at": "2026-01-26T00:10:14.944Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 3,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
