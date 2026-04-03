@@ -1,0 +1,76 @@
+{
+  "auction_id": 247949,
+  "auction_starts_at": "2025-05-01T15:00:55.977Z",
+  "auction_ends_at": "2025-05-05T15:40:00.000Z",
+  "auction_payment_due_at": "2025-05-07T15:40:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 4700,
+  "new_bid_path": "/detail/CSRA306400/?place_bid_form=1",
+  "number_of_bids": 7,
+  "winning_bid_amount_cents": 4700,
+  "reserve_price_cents": 1775,
+  "runner_up_bid_amount_cents": 4600,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 3000,
+  "current_minimum_bid_cents": 4800,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Os**********",
+      "bid_amount_cents": 4700,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T02:47:50.161Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ch***************",
+      "bid_amount_cents": 4600,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T02:47:50.091Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Os**********",
+      "bid_amount_cents": 3450,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T02:47:37.426Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ch***************",
+      "bid_amount_cents": 3400,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T02:47:37.355Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Os**********",
+      "bid_amount_cents": 2050,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T01:27:01.703Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Br*************",
+      "bid_amount_cents": 2000,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-02T00:54:12.942Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Br*************",
+      "bid_amount_cents": 1775,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-01T16:42:03.390Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Os**********",
+    "bid_amount_cents": 4700,
+    "bid_type": "system_bid",
+    "created_at": "2025-05-05T02:47:50.161Z",
+    "deleted_at": null
+  }
+}
