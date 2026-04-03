@@ -1,0 +1,951 @@
+{
+  "id": 252037,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 187621,
+  "auction": {
+    "auction_id": 247972,
+    "auction_starts_at": "2025-05-01T15:01:07.288Z",
+    "auction_ends_at": "2025-05-05T15:20:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:20:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 229500,
+    "new_bid_path": "/detail/PTRE93543/?place_bid_form=1",
+    "number_of_bids": 19,
+    "winning_bid_amount_cents": 229500,
+    "reserve_price_cents": 20580,
+    "runner_up_bid_amount_cents": 227000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 232000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 229500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:11:43.626Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da**********",
+        "bid_amount_cents": 227000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:11:43.554Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 222500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:46:25.757Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sh***********",
+        "bid_amount_cents": 203500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:14:15.352Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da**********",
+        "bid_amount_cents": 201000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T03:24:51.174Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da*********",
+        "bid_amount_cents": 163600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T17:32:29.729Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 132500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T16:55:57.564Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 130000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T16:55:57.513Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 122500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T13:16:34.452Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 112100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T22:16:23.607Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 111100,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-03T22:16:23.535Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 76700,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T22:16:15.771Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 75700,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-03T22:16:15.706Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 52500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T22:13:35.193Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**********",
+        "bid_amount_cents": 51500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T22:13:35.123Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 50500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T02:57:38.300Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Be**********",
+        "bid_amount_cents": 31250,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T00:10:59.305Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 31000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T00:10:59.241Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Be**********",
+        "bid_amount_cents": 20580,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T16:21:59.796Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ad***********",
+      "bid_amount_cents": 229500,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T15:11:43.626Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-n",
+  "condition_detail": {
+    "title": "New",
+    "description": {
+      "functionality": "Fully functional.",
+      "appearance": "Never been used.",
+      "packaging": "Comes in original retail packaging, which may show wear and/or contain stickers."
+    },
+    "shop_by": "Never been used. Fully functional. Comes in original retail packaging, which may show wear and/or contain stickers.",
+    "short_description": "Never been used. Fully functional. Comes in original retail packaging, which may show wear and/or contain stickers.",
+    "code": "n",
+    "icons": {
+      "base": "/assets/conditions/icon-n-c52cb839ad2f0fff7b0007a701f782f1340e6388a46452afb4b10db970a8bbf3.png",
+      "double": "/assets/conditions/icon-n@2x-233245d60ffc437d5a30fb87f346a1f1fbf35197298f56b4e2ce61d03d50abd9.png",
+      "triple": "/assets/conditions/icon-n@3x-c6c68078ce64284ec9d60eaba6a1d2f37c2ed94f391ef7ba470a88a16aae531b.png"
+    }
+  },
+  "created_at": "2025-05-01T15:01:06.963Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1028964,
+  "first_activated_at": "2025-05-01T15:01:06.957Z",
+  "flags": [],
+  "initial_asking_price_cents": 259684,
+  "last_activated_at": "2025-05-01T15:01:06.957Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "887276347509",
+      "title": "TAB A 8.0 (2019) - B",
+      "msrp_cents": 14999,
+      "extended_msrp_cents": 14999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276438740",
+      "title": "TAB A7 GRAY 32GB",
+      "msrp_cents": 22999,
+      "extended_msrp_cents": 45998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276538297",
+      "title": "SAMSUNG TAB A7 LITE",
+      "msrp_cents": 15999,
+      "extended_msrp_cents": 255984,
+      "quantity": 16,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276590752",
+      "title": "SAMSUNG TAB S7 FE 64",
+      "msrp_cents": 52999,
+      "extended_msrp_cents": 52999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276607399",
+      "title": "SAMUSNG - TAB A8 32G",
+      "msrp_cents": 22999,
+      "extended_msrp_cents": 137994,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276607351",
+      "title": "SAMUSNG - TAB A8 128",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 32999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276607405",
+      "title": "SAMUSNG - TAB A8 32G",
+      "msrp_cents": 22999,
+      "extended_msrp_cents": 22999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276634876",
+      "title": "SAMSUNG TAB S8 ULTRA",
+      "msrp_cents": 109999,
+      "extended_msrp_cents": 219998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276635514",
+      "title": "SAMSUNG TAB S8 128GB",
+      "msrp_cents": 69999,
+      "extended_msrp_cents": 69999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276661209",
+      "title": "TAB S6 LITE - 64GB -",
+      "msrp_cents": 34999,
+      "extended_msrp_cents": 104997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276661179",
+      "title": "TAB S6 LITE - 128GB",
+      "msrp_cents": 42999,
+      "extended_msrp_cents": 42999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276796253",
+      "title": "SAMSUNG TAB A9+ 128G",
+      "msrp_cents": 26999,
+      "extended_msrp_cents": 26999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre93543/tablets-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "New"
+    ],
+    "category": [
+      "Tablets"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Tablets&condition%5B%5D=New&lot_size%5B%5D=Pallet",
+  "name": "PTRE93543",
+  "path": "/detail/ptre93543/tablets-samsung",
+  "percent_off_msrp": "82%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287655/photo/bulq_full/TOPVIEW-1746030903880.jpg20250430-11772-8uvjbg?1746031019",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287655/photo/bulq_full/TOPVIEW-1746030903880.jpg20250430-11772-8uvjbg?1746031019",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287656/photo/bulq_full/SEALEDVIEW-1746030903881.jpg20250430-15669-17b8zl?1746031022",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287657/photo/bulq_full/FRONTVIEW-1746030903881.jpg20250430-14356-1judcmc?1746031021"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287655/photo/thumb/TOPVIEW-1746030903880.jpg20250430-11772-8uvjbg?1746031019",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287656/photo/thumb/SEALEDVIEW-1746030903881.jpg20250430-15669-17b8zl?1746031022",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287657/photo/thumb/FRONTVIEW-1746030903881.jpg20250430-14356-1judcmc?1746031021"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287655/photo/two_fifty/TOPVIEW-1746030903880.jpg20250430-11772-8uvjbg?1746031019",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287656/photo/two_fifty/SEALEDVIEW-1746030903881.jpg20250430-15669-17b8zl?1746031022",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287657/photo/two_fifty/FRONTVIEW-1746030903881.jpg20250430-14356-1judcmc?1746031021"
+    ]
+  },
+  "total_starred_lots": 10,
+  "total_watchers": 9,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Tablets - Samsung - Orig. Retail $10,290",
+  "short_title": "Tablets - Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total_cents": 1028964,
+        "total": "$10,290"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total": "36"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total_cents": 1028964,
+        "total": "$10,290"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total": "36"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "887276538297",
+        "title": "SAMSUNG TAB A7 LITE",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 255984,
+        "quantity": 16,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276634876",
+        "title": "SAMSUNG TAB S8 ULTRA",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 219998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276607399",
+        "title": "SAMUSNG - TAB A8 32G",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 137994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276661209",
+        "title": "TAB S6 LITE - 64GB -",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 104997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276635514",
+        "title": "SAMSUNG TAB S8 128GB",
+        "msrp_cents": 69999,
+        "extended_msrp_cents": 69999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276590752",
+        "title": "SAMSUNG TAB S7 FE 64",
+        "msrp_cents": 52999,
+        "extended_msrp_cents": 52999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276438740",
+        "title": "TAB A7 GRAY 32GB",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 45998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276661179",
+        "title": "TAB S6 LITE - 128GB",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276607351",
+        "title": "SAMUSNG - TAB A8 128",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276796253",
+        "title": "SAMSUNG TAB A9+ 128G",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276607405",
+        "title": "SAMUSNG - TAB A8 32G",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 22999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276347509",
+        "title": "TAB A 8.0 (2019) - B",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 14999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "887276538297",
+        "title": "SAMSUNG TAB A7 LITE",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 255984,
+        "quantity": 16,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276607399",
+        "title": "SAMUSNG - TAB A8 32G",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 137994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276661209",
+        "title": "TAB S6 LITE - 64GB -",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 104997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276634876",
+        "title": "SAMSUNG TAB S8 ULTRA",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 219998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276438740",
+        "title": "TAB A7 GRAY 32GB",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 45998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276796253",
+        "title": "SAMSUNG TAB A9+ 128G",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276661179",
+        "title": "TAB S6 LITE - 128GB",
+        "msrp_cents": 42999,
+        "extended_msrp_cents": 42999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276635514",
+        "title": "SAMSUNG TAB S8 128GB",
+        "msrp_cents": 69999,
+        "extended_msrp_cents": 69999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276607405",
+        "title": "SAMUSNG - TAB A8 32G",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 22999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276607351",
+        "title": "SAMUSNG - TAB A8 128",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276590752",
+        "title": "SAMSUNG TAB S7 FE 64",
+        "msrp_cents": 52999,
+        "extended_msrp_cents": 52999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276347509",
+        "title": "TAB A 8.0 (2019) - B",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 14999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 36,
+  "updated_at": "2025-05-06T09:05:54.054Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 91,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
