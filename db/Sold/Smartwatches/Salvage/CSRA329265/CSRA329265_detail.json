@@ -1,0 +1,1105 @@
+{
+  "id": 252017,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 175956,
+  "auction": {
+    "auction_id": 247952,
+    "auction_starts_at": "2025-05-01T15:00:57.342Z",
+    "auction_ends_at": "2025-05-05T15:40:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:40:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 152500,
+    "new_bid_path": "/detail/CSRA329265/?place_bid_form=1",
+    "number_of_bids": 9,
+    "winning_bid_amount_cents": 152500,
+    "reserve_price_cents": 71820,
+    "runner_up_bid_amount_cents": 148100,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 155000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Mi*********",
+        "bid_amount_cents": 152500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:04:29.892Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Am*************",
+        "bid_amount_cents": 148100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:47:24.757Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mi*********",
+        "bid_amount_cents": 117500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:47:13.898Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Am*************",
+        "bid_amount_cents": 115000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T14:47:13.821Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mi*********",
+        "bid_amount_cents": 110000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:26:14.166Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 101300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T12:03:06.029Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 88900,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T04:50:41.231Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch***************",
+        "bid_amount_cents": 78300,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T02:54:23.182Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 71820,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T22:22:58.485Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Mi*********",
+      "bid_amount_cents": 152500,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T15:04:29.892Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-xs",
+  "condition_detail": {
+    "title": "Salvage",
+    "description": {
+      "functionality": "Not functional and usually can only be used for parts. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "xs",
+    "icons": {
+      "base": "/assets/conditions/icon-xs-ec8db5f0e19c5ff54b2a26c8f447b31dea7536cfb6a86f25e56261b0bb3d0b91.png",
+      "double": "/assets/conditions/icon-xs@2x-6b6dd13aa5ee2b9e89bb682612b844140fe36d6d9ef66bd9bcef15699a8371ad.png",
+      "triple": "/assets/conditions/icon-xs@3x-7aa92449b1c28233c7c22a98c227f2f106c7812064e284398707262f1f32156c.png"
+    }
+  },
+  "created_at": "2025-05-01T15:00:56.929Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 763191,
+  "first_activated_at": "2025-05-01T15:00:56.922Z",
+  "flags": [],
+  "initial_asking_price_cents": 243538,
+  "last_activated_at": "2025-05-01T15:00:56.922Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "193575001616",
+      "title": "NEST WIFI (3 PACK) -",
+      "msrp_cents": 34900,
+      "extended_msrp_cents": 69800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Google",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199883956",
+      "title": "APPLE WATCH S6 BLUE",
+      "msrp_cents": 42900,
+      "extended_msrp_cents": 42900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "194253215035",
+      "title": "AW S8 GPS 45MM MD AL",
+      "msrp_cents": 42900,
+      "extended_msrp_cents": 42900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "400065053506",
+      "title": "GSRF SURFACE PRO X 1",
+      "msrp_cents": 89999,
+      "extended_msrp_cents": 89999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065194209",
+      "title": "GSRF AW NIKE S6 SG 4",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 32999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "193575031415",
+      "title": "NEST WIFI PRO MESH R",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 79998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Google",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065615513",
+      "title": "GSRF AW S8 GPS 41MM",
+      "msrp_cents": 39900,
+      "extended_msrp_cents": 39900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "196803634099",
+      "title": "YOGA 7I 16\" I7 16GB/",
+      "msrp_cents": 116999,
+      "extended_msrp_cents": 116999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065684915",
+      "title": "GSRF AW ULTRA LTE 49",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "400065684878",
+      "title": "GSRF AW ULTRA LTE 49",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "196388355815",
+      "title": "SRFC PRO KYBRD W PEN",
+      "msrp_cents": 17999,
+      "extended_msrp_cents": 17999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065684748",
+      "title": "GSRF AW ULTRA LTE 49",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "195949561269",
+      "title": "UNV AW 10 46 JB AL B",
+      "msrp_cents": 44900,
+      "extended_msrp_cents": 44900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "195949643101",
+      "title": "APPLE WATCH SE 40 ST",
+      "msrp_cents": 24900,
+      "extended_msrp_cents": 24900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "195949560910",
+      "title": "APPLE WATCH 10 42 RG",
+      "msrp_cents": 39900,
+      "extended_msrp_cents": 39900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra329265/smartwatches-routers-networking-laptops-apple-google-microsoft.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Salvage"
+    ],
+    "category": [
+      "Smartwatches",
+      "Routers & Networking",
+      "Laptops"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Smartwatches&category%5B%5D=Routers+%26+Networking&category%5B%5D=Laptops&condition%5B%5D=Salvage&lot_size%5B%5D=Case",
+  "name": "CSRA329265",
+  "path": "/detail/csra329265/smartwatches-routers-networking-laptops-apple-google-microsoft",
+  "percent_off_msrp": "77%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287746/photo/bulq_full/CASEGUIDEVIEW-1746050638425.jpg20250430-36176-wjafb1?1746050703",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287746/photo/bulq_full/CASEGUIDEVIEW-1746050638425.jpg20250430-36176-wjafb1?1746050703"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287746/photo/thumb/CASEGUIDEVIEW-1746050638425.jpg20250430-36176-wjafb1?1746050703"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287746/photo/two_fifty/CASEGUIDEVIEW-1746050638425.jpg20250430-36176-wjafb1?1746050703"
+    ]
+  },
+  "total_starred_lots": 5,
+  "total_watchers": 5,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Smartwatches, Routers & Networking, Laptops - Apple, Google, Microsoft - Orig. Retail $7,632",
+  "short_title": "Smartwatches, Routers & Networking, Laptops - Apple, Google, Microsoft",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "50.891061346373319391869138918043",
+        "total_cents": 388396,
+        "total": "$3,884"
+      },
+      {
+        "name": "Google",
+        "percent": "19.627852005592309133624479324311",
+        "total_cents": 149798,
+        "total": "$1,498"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "15.330238433105212194588248551149",
+        "total_cents": 116999,
+        "total": "$1,170"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "14.150848214929159279918133206497",
+        "total_cents": 107998,
+        "total": "$1,080"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "58.823529411764705882352941176471",
+        "total": "10"
+      },
+      {
+        "name": "Google",
+        "percent": "23.529411764705882352941176470588",
+        "total": "4"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "11.764705882352941176470588235294",
+        "total": "2"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "5.8823529411764705882352941176471",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Smartwatches",
+        "percent": "50.891061346373319391869138918043",
+        "total_cents": 388396,
+        "total": "$3,884"
+      },
+      {
+        "name": "Laptops",
+        "percent": "27.122699298078724722906847696055",
+        "total_cents": 206998,
+        "total": "$2,070"
+      },
+      {
+        "name": "Routers & Networking",
+        "percent": "19.627852005592309133624479324311",
+        "total_cents": 149798,
+        "total": "$1,498"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "2.3583873499556467515995340615914",
+        "total_cents": 17999,
+        "total": "$180"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Smartwatches",
+        "percent": "58.823529411764705882352941176471",
+        "total": "10"
+      },
+      {
+        "name": "Routers & Networking",
+        "percent": "23.529411764705882352941176470588",
+        "total": "4"
+      },
+      {
+        "name": "Laptops",
+        "percent": "11.764705882352941176470588235294",
+        "total": "2"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "5.8823529411764705882352941176471",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "196803634099",
+        "title": "YOGA 7I 16\" I7 16GB/",
+        "msrp_cents": 116999,
+        "extended_msrp_cents": 116999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065053506",
+        "title": "GSRF SURFACE PRO X 1",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575031415",
+        "title": "NEST WIFI PRO MESH R",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 79998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575001616",
+        "title": "NEST WIFI (3 PACK) -",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 69800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949561269",
+        "title": "UNV AW 10 46 JB AL B",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "194253215035",
+        "title": "AW S8 GPS 45MM MD AL",
+        "msrp_cents": 42900,
+        "extended_msrp_cents": 42900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "190199883956",
+        "title": "APPLE WATCH S6 BLUE",
+        "msrp_cents": 42900,
+        "extended_msrp_cents": 42900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065684748",
+        "title": "GSRF AW ULTRA LTE 49",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065684878",
+        "title": "GSRF AW ULTRA LTE 49",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065684915",
+        "title": "GSRF AW ULTRA LTE 49",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "195949560910",
+        "title": "APPLE WATCH 10 42 RG",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065615513",
+        "title": "GSRF AW S8 GPS 41MM",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065194209",
+        "title": "GSRF AW NIKE S6 SG 4",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "195949643101",
+        "title": "APPLE WATCH SE 40 ST",
+        "msrp_cents": 24900,
+        "extended_msrp_cents": 24900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "196388355815",
+        "title": "SRFC PRO KYBRD W PEN",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 17999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "193575031415",
+        "title": "NEST WIFI PRO MESH R",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 79998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575001616",
+        "title": "NEST WIFI (3 PACK) -",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 69800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949560910",
+        "title": "APPLE WATCH 10 42 RG",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "195949643101",
+        "title": "APPLE WATCH SE 40 ST",
+        "msrp_cents": 24900,
+        "extended_msrp_cents": 24900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "195949561269",
+        "title": "UNV AW 10 46 JB AL B",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065684748",
+        "title": "GSRF AW ULTRA LTE 49",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "196388355815",
+        "title": "SRFC PRO KYBRD W PEN",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 17999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065684878",
+        "title": "GSRF AW ULTRA LTE 49",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065684915",
+        "title": "GSRF AW ULTRA LTE 49",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "196803634099",
+        "title": "YOGA 7I 16\" I7 16GB/",
+        "msrp_cents": 116999,
+        "extended_msrp_cents": 116999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065615513",
+        "title": "GSRF AW S8 GPS 41MM",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065194209",
+        "title": "GSRF AW NIKE S6 SG 4",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065053506",
+        "title": "GSRF SURFACE PRO X 1",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253215035",
+        "title": "AW S8 GPS 45MM MD AL",
+        "msrp_cents": 42900,
+        "extended_msrp_cents": 42900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "190199883956",
+        "title": "APPLE WATCH S6 BLUE",
+        "msrp_cents": 42900,
+        "extended_msrp_cents": 42900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 17,
+  "updated_at": "2025-05-06T12:08:50.573Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 29,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
