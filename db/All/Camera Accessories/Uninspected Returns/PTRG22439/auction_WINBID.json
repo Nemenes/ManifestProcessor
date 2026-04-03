@@ -1,0 +1,146 @@
+{
+  "auction_id": 305417,
+  "auction_starts_at": "2026-01-15T16:01:01.368Z",
+  "auction_ends_at": "2026-01-20T16:20:00.045Z",
+  "auction_payment_due_at": "2026-01-22T16:10:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 53200,
+  "new_bid_path": "/detail/PTRG22439/?place_bid_form=1",
+  "number_of_bids": 17,
+  "winning_bid_amount_cents": 53200,
+  "reserve_price_cents": 93272,
+  "runner_up_bid_amount_cents": 52200,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 20000,
+  "current_minimum_bid_cents": 54200,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Ho*********",
+      "bid_amount_cents": 53200,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T16:15:00.123Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "An**********",
+      "bid_amount_cents": 52200,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T16:11:35.597Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ho*********",
+      "bid_amount_cents": 51500,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T16:11:35.566Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "An**********",
+      "bid_amount_cents": 50500,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T16:08:02.861Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "PE*******",
+      "bid_amount_cents": 45500,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T16:08:01.585Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ho*********",
+      "bid_amount_cents": 45000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T16:08:01.426Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "PE*******",
+      "bid_amount_cents": 43800,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T16:07:53.988Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "An**********",
+      "bid_amount_cents": 43300,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T16:07:53.971Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "PE*******",
+      "bid_amount_cents": 32700,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T16:06:00.618Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ja*********",
+      "bid_amount_cents": 32200,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T16:06:00.569Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "PE*******",
+      "bid_amount_cents": 27300,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T15:31:18.444Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Pe*******",
+      "bid_amount_cents": 25250,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T15:31:11.320Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "PE*******",
+      "bid_amount_cents": 25000,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T15:31:11.304Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Pe*******",
+      "bid_amount_cents": 24050,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T15:30:49.368Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "PE*******",
+      "bid_amount_cents": 23800,
+      "bid_type": "user_bid",
+      "created_at": "2026-01-20T15:30:49.345Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Pe*******",
+      "bid_amount_cents": 23550,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T15:23:50.415Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ja*********",
+      "bid_amount_cents": 21000,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T00:33:49.297Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Ho*********",
+    "bid_amount_cents": 53200,
+    "bid_type": "user_bid",
+    "created_at": "2026-01-20T16:15:00.123Z",
+    "deleted_at": null
+  }
+}
