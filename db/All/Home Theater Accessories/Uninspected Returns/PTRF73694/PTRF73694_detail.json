@@ -1,0 +1,2057 @@
+{
+  "id": 323866,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 126246,
+  "auction": {
+    "auction_id": 319733,
+    "auction_starts_at": "2026-03-26T15:00:43.713Z",
+    "auction_ends_at": "2026-03-30T15:05:00.000Z",
+    "auction_payment_due_at": "2026-04-01T15:05:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 28773,
+    "new_bid_path": "/detail/PTRF73694/?place_bid_form=1",
+    "number_of_bids": 1,
+    "winning_bid_amount_cents": 28773,
+    "reserve_price_cents": 28773,
+    "runner_up_bid_amount_cents": null,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 29273,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Du*******",
+        "bid_amount_cents": 28773,
+        "bid_type": "system_bid",
+        "created_at": "2026-03-30T14:33:19.794Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Du*******",
+      "bid_amount_cents": 28773,
+      "bid_type": "system_bid",
+      "created_at": "2026-03-30T14:33:19.794Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-03-26T15:00:43.494Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 582787,
+  "first_activated_at": "2026-03-26T15:00:43.480Z",
+  "flags": [],
+  "initial_asking_price_cents": 180352,
+  "last_activated_at": "2026-03-26T15:00:43.480Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "842776110060",
+      "title": "GOOGLE NEST HUB MAX",
+      "msrp_cents": 22900,
+      "extended_msrp_cents": 22900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Google",
+      "category": {
+        "name": "Home Monitoring & Automation",
+        "bulq_id": 213,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "649532621330",
+      "title": "450VA UPS",
+      "msrp_cents": 4499,
+      "extended_msrp_cents": 4499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "CyberPower",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603264344",
+      "title": "RF LARGE TILT MOUNT",
+      "msrp_cents": 12999,
+      "extended_msrp_cents": 25998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Rocketfish",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "878269004479",
+      "title": "WALL MOUNT FOR SONOS",
+      "msrp_cents": 5900,
+      "extended_msrp_cents": 5900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sonos",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "649532621347",
+      "title": "650VA UPS",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 6999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "CyberPower",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "649532612536",
+      "title": "1000VA 530W AVR 12 O",
+      "msrp_cents": 10999,
+      "extended_msrp_cents": 10999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "CyberPower",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603271021",
+      "title": "NS REPLACEMENT REMOT",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 6998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603271038",
+      "title": "NS REPLACEMENT REMOT",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 3499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603271007",
+      "title": "NS REPLACEMENT REMOT",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 17495,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603271014",
+      "title": "NS REPLACEMENT REMOT",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 3499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603271045",
+      "title": "NS REPLACEMENT REMOT",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 3499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603280498",
+      "title": "RF ADVANCED SOUNDBAR",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 19996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Rocketfish",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603276057",
+      "title": "BBE LARGE FULL-MOTIO",
+      "msrp_cents": 18999,
+      "extended_msrp_cents": 56997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Best Buy essentials",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603276071",
+      "title": "BBE LARGE FIXED MOUN",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 11996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Best Buy essentials",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603276033",
+      "title": "BBE SMALL TILT MOUNT",
+      "msrp_cents": 1499,
+      "extended_msrp_cents": 2998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Best Buy essentials",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603281914",
+      "title": "BBE CRADLE STYLE SOU",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 2999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Best Buy essentials",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603285592",
+      "title": "NS 3-DEVICE UNIVERSA",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 17994,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603285615",
+      "title": "NS 8-DEVICE UNIVERSA",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 3999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603288517",
+      "title": "RF MEDIUM FULL-MOTIO",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Rocketfish",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "793795538499",
+      "title": "SANUS IN-WALL CABLEC",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 7999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sanus",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "793795538451",
+      "title": "SANUS IN-WALL CABLEC",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sanus",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "793795538468",
+      "title": "SANUS ON-WALL CABLE",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 5998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sanus",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "793795536228",
+      "title": "SANUS IN-WALL 17\" TV",
+      "msrp_cents": 7999,
+      "extended_msrp_cents": 23997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sanus",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "649532933624",
+      "title": "1500VA/900W AVR LCD",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 39998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "CyberPower",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603298707",
+      "title": "NS SATELLITE SPEAKER",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 9998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603304170",
+      "title": "RF LARGE FULL-MOTION",
+      "msrp_cents": 17999,
+      "extended_msrp_cents": 53997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Rocketfish",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "745883856466",
+      "title": "BELKIN CONNECT - SUR",
+      "msrp_cents": 2799,
+      "extended_msrp_cents": 5598,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603307348",
+      "title": "BBE LARGE TILT MOUNT",
+      "msrp_cents": 3999,
+      "extended_msrp_cents": 3999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Best Buy essentials",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603314674",
+      "title": "NS UNIVERSAL TV FEET",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 24995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603312854",
+      "title": "RF XL EXTENDED TILT",
+      "msrp_cents": 14999,
+      "extended_msrp_cents": 29998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Rocketfish",
+      "category": {
+        "name": "Home Theater Accessories",
+        "bulq_id": 219,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "600603314049",
+      "title": "6 OUTLET SURGE PROTE",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 41986,
+      "quantity": 14,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603314025",
+      "title": "6 OUTLET WALL TAP SU",
+      "msrp_cents": 1499,
+      "extended_msrp_cents": 38974,
+      "quantity": 26,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603314032",
+      "title": "6' 10-OUTLET SURGE P",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 41988,
+      "quantity": 12,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrf73694/computer-accessories-home-theater-accessories-home-monitoring-automation-insignia-rocketfish-best-buy-essentials.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "Computer Accessories",
+      "Home Theater Accessories",
+      "Home Monitoring & Automation"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Computer+Accessories&category%5B%5D=Home+Theater+Accessories&category%5B%5D=Home+Monitoring+%26+Automation&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRF73694",
+  "path": "/detail/ptrf73694/computer-accessories-home-theater-accessories-home-monitoring-automation-insignia-rocketfish-best-buy-essentials",
+  "percent_off_msrp": "78%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1331474/photo/bulq_full/SEALEDVIEW-1770923970311.jpg20260212-181339-tkbais?1770924262",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1331474/photo/bulq_full/SEALEDVIEW-1770923970311.jpg20260212-181339-tkbais?1770924262",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1331475/photo/bulq_full/FRONTVIEW-1770923970311.jpg20260212-185558-17wnkxr?1770924262"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1331474/photo/thumb/SEALEDVIEW-1770923970311.jpg20260212-181339-tkbais?1770924262",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1331475/photo/thumb/FRONTVIEW-1770923970311.jpg20260212-185558-17wnkxr?1770924262"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1331474/photo/two_fifty/SEALEDVIEW-1770923970311.jpg20260212-181339-tkbais?1770924262",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1331475/photo/two_fifty/FRONTVIEW-1770923970311.jpg20260212-185558-17wnkxr?1770924262"
+    ]
+  },
+  "total_starred_lots": 1,
+  "total_watchers": 1,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Computer Accessories, Home Theater Accessories, Home Monitoring & Automation - Insignia, Rocketfish, Best Buy essentials - Orig. Retail $5,828",
+  "short_title": "Computer Accessories, Home Theater Accessories, Home Monitoring & Automation - Insignia, Rocketfish, Best Buy essentials",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Insignia",
+        "percent": "36.878653779168032231329799738155",
+        "total_cents": 214924,
+        "total": "$2,149"
+      },
+      {
+        "name": "Rocketfish",
+        "percent": "24.706796822852946273681465097883",
+        "total_cents": 143988,
+        "total": "$1,440"
+      },
+      {
+        "name": "Best Buy essentials",
+        "percent": "13.553665404341551887739431387454",
+        "total_cents": 78989,
+        "total": "$790"
+      },
+      {
+        "name": "CyberPower",
+        "percent": "10.723471868795975201917681760231",
+        "total_cents": 62495,
+        "total": "$625"
+      },
+      {
+        "name": "Sanus",
+        "percent": "8.2350841731198533941216945470644",
+        "total_cents": 47993,
+        "total": "$480"
+      },
+      {
+        "name": "Google",
+        "percent": "3.9293944442823879050150398001328",
+        "total_cents": 22900,
+        "total": "$229"
+      },
+      {
+        "name": "Sonos",
+        "percent": "1.0123767345531043074056216078945",
+        "total_cents": 5900,
+        "total": "$59"
+      },
+      {
+        "name": "Belkin",
+        "percent": "0.9605567728861487987892660611853",
+        "total_cents": 5598,
+        "total": "$56"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Insignia",
+        "percent": "66.086956521739130434782608695652",
+        "total": "76"
+      },
+      {
+        "name": "Rocketfish",
+        "percent": "10.434782608695652173913043478261",
+        "total": "12"
+      },
+      {
+        "name": "Best Buy essentials",
+        "percent": "9.5652173913043478260869565217391",
+        "total": "11"
+      },
+      {
+        "name": "Sanus",
+        "percent": "6.0869565217391304347826086956522",
+        "total": "7"
+      },
+      {
+        "name": "CyberPower",
+        "percent": "4.3478260869565217391304347826087",
+        "total": "5"
+      },
+      {
+        "name": "Belkin",
+        "percent": "1.7391304347826086956521739130435",
+        "total": "2"
+      },
+      {
+        "name": "Google",
+        "percent": "0.86956521739130434782608695652174",
+        "total": "1"
+      },
+      {
+        "name": "Sonos",
+        "percent": "0.86956521739130434782608695652174",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Home Theater Accessories",
+        "percent": "63.290018480165137520226086031432",
+        "total_cents": 368846,
+        "total": "$3,688"
+      },
+      {
+        "name": "Computer Accessories",
+        "percent": "32.780587075552474574758874168435",
+        "total_cents": 191041,
+        "total": "$1,910"
+      },
+      {
+        "name": "Home Monitoring & Automation",
+        "percent": "3.9293944442823879050150398001328",
+        "total_cents": 22900,
+        "total": "$229"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Computer Accessories",
+        "percent": "51.304347826086956521739130434783",
+        "total": "59"
+      },
+      {
+        "name": "Home Theater Accessories",
+        "percent": "47.826086956521739130434782608696",
+        "total": "55"
+      },
+      {
+        "name": "Home Monitoring & Automation",
+        "percent": "0.86956521739130434782608695652174",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "600603276057",
+        "title": "BBE LARGE FULL-MOTIO",
+        "msrp_cents": 18999,
+        "extended_msrp_cents": 56997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603304170",
+        "title": "RF LARGE FULL-MOTION",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 53997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603314032",
+        "title": "6' 10-OUTLET SURGE P",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 41988,
+        "quantity": 12,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603314049",
+        "title": "6 OUTLET SURGE PROTE",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 41986,
+        "quantity": 14,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "649532933624",
+        "title": "1500VA/900W AVR LCD",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 39998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603314025",
+        "title": "6 OUTLET WALL TAP SU",
+        "msrp_cents": 1499,
+        "extended_msrp_cents": 38974,
+        "quantity": 26,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603312854",
+        "title": "RF XL EXTENDED TILT",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 29998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603264344",
+        "title": "RF LARGE TILT MOUNT",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 25998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603314674",
+        "title": "NS UNIVERSAL TV FEET",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 24995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "793795536228",
+        "title": "SANUS IN-WALL 17\" TV",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 23997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "842776110060",
+        "title": "GOOGLE NEST HUB MAX",
+        "msrp_cents": 22900,
+        "extended_msrp_cents": 22900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Home Monitoring & Automation",
+          "bulq_id": 213,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603280498",
+        "title": "RF ADVANCED SOUNDBAR",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 19996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603285592",
+        "title": "NS 3-DEVICE UNIVERSA",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 17994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271007",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 17495,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603288517",
+        "title": "RF MEDIUM FULL-MOTIO",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603276071",
+        "title": "BBE LARGE FIXED MOUN",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 11996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "649532612536",
+        "title": "1000VA 530W AVR 12 O",
+        "msrp_cents": 10999,
+        "extended_msrp_cents": 10999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "793795538451",
+        "title": "SANUS IN-WALL CABLEC",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603298707",
+        "title": "NS SATELLITE SPEAKER",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "793795538499",
+        "title": "SANUS IN-WALL CABLEC",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "649532621347",
+        "title": "650VA UPS",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603271021",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 6998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "793795538468",
+        "title": "SANUS ON-WALL CABLE",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 5998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "878269004479",
+        "title": "WALL MOUNT FOR SONOS",
+        "msrp_cents": 5900,
+        "extended_msrp_cents": 5900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sonos",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "745883856466",
+        "title": "BELKIN CONNECT - SUR",
+        "msrp_cents": 2799,
+        "extended_msrp_cents": 5598,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "649532621330",
+        "title": "450VA UPS",
+        "msrp_cents": 4499,
+        "extended_msrp_cents": 4499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603285615",
+        "title": "NS 8-DEVICE UNIVERSA",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603307348",
+        "title": "BBE LARGE TILT MOUNT",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271045",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271014",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271038",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603281914",
+        "title": "BBE CRADLE STYLE SOU",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603276033",
+        "title": "BBE SMALL TILT MOUNT",
+        "msrp_cents": 1499,
+        "extended_msrp_cents": 2998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "600603314025",
+        "title": "6 OUTLET WALL TAP SU",
+        "msrp_cents": 1499,
+        "extended_msrp_cents": 38974,
+        "quantity": 26,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603314049",
+        "title": "6 OUTLET SURGE PROTE",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 41986,
+        "quantity": 14,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603314032",
+        "title": "6' 10-OUTLET SURGE P",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 41988,
+        "quantity": 12,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603285592",
+        "title": "NS 3-DEVICE UNIVERSA",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 17994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603314674",
+        "title": "NS UNIVERSAL TV FEET",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 24995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271007",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 17495,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603280498",
+        "title": "RF ADVANCED SOUNDBAR",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 19996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603276071",
+        "title": "BBE LARGE FIXED MOUN",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 11996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603304170",
+        "title": "RF LARGE FULL-MOTION",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 53997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "793795536228",
+        "title": "SANUS IN-WALL 17\" TV",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 23997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603276057",
+        "title": "BBE LARGE FULL-MOTIO",
+        "msrp_cents": 18999,
+        "extended_msrp_cents": 56997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603264344",
+        "title": "RF LARGE TILT MOUNT",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 25998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271021",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 6998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603276033",
+        "title": "BBE SMALL TILT MOUNT",
+        "msrp_cents": 1499,
+        "extended_msrp_cents": 2998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603312854",
+        "title": "RF XL EXTENDED TILT",
+        "msrp_cents": 14999,
+        "extended_msrp_cents": 29998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "793795538468",
+        "title": "SANUS ON-WALL CABLE",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 5998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "649532933624",
+        "title": "1500VA/900W AVR LCD",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 39998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883856466",
+        "title": "BELKIN CONNECT - SUR",
+        "msrp_cents": 2799,
+        "extended_msrp_cents": 5598,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603298707",
+        "title": "NS SATELLITE SPEAKER",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 9998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "842776110060",
+        "title": "GOOGLE NEST HUB MAX",
+        "msrp_cents": 22900,
+        "extended_msrp_cents": 22900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Home Monitoring & Automation",
+          "bulq_id": 213,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "649532621330",
+        "title": "450VA UPS",
+        "msrp_cents": 4499,
+        "extended_msrp_cents": 4499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603307348",
+        "title": "BBE LARGE TILT MOUNT",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "878269004479",
+        "title": "WALL MOUNT FOR SONOS",
+        "msrp_cents": 5900,
+        "extended_msrp_cents": 5900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sonos",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "649532621347",
+        "title": "650VA UPS",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "649532612536",
+        "title": "1000VA 530W AVR 12 O",
+        "msrp_cents": 10999,
+        "extended_msrp_cents": 10999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "CyberPower",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603271038",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271014",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603271045",
+        "title": "NS REPLACEMENT REMOT",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "793795538451",
+        "title": "SANUS IN-WALL CABLEC",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "793795538499",
+        "title": "SANUS IN-WALL CABLEC",
+        "msrp_cents": 7999,
+        "extended_msrp_cents": 7999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sanus",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603281914",
+        "title": "BBE CRADLE STYLE SOU",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 2999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Best Buy essentials",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603288517",
+        "title": "RF MEDIUM FULL-MOTIO",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Rocketfish",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "600603285615",
+        "title": "NS 8-DEVICE UNIVERSA",
+        "msrp_cents": 3999,
+        "extended_msrp_cents": 3999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Home Theater Accessories",
+          "bulq_id": 219,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 115,
+  "updated_at": "2026-03-31T14:24:05.424Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 536,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
