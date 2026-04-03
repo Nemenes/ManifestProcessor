@@ -1,0 +1,267 @@
+{
+  "id": 252014,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 42610,
+  "auction": {
+    "auction_id": 247949,
+    "auction_starts_at": "2025-05-01T15:00:55.977Z",
+    "auction_ends_at": "2025-05-05T15:40:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:40:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 4700,
+    "new_bid_path": "/detail/CSRA306400/?place_bid_form=1",
+    "number_of_bids": 7,
+    "winning_bid_amount_cents": 4700,
+    "reserve_price_cents": 1775,
+    "runner_up_bid_amount_cents": 4600,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 4800,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 4700,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T02:47:50.161Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch***************",
+        "bid_amount_cents": 4600,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T02:47:50.091Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 3450,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T02:47:37.426Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch***************",
+        "bid_amount_cents": 3400,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T02:47:37.355Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Os**********",
+        "bid_amount_cents": 2050,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T01:27:01.703Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 2000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T00:54:12.942Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 1775,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T16:42:03.390Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Os**********",
+      "bid_amount_cents": 4700,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T02:47:50.161Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-xs",
+  "condition_detail": {
+    "title": "Salvage",
+    "description": {
+      "functionality": "Not functional and usually can only be used for parts. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "xs",
+    "icons": {
+      "base": "/assets/conditions/icon-xs-ec8db5f0e19c5ff54b2a26c8f447b31dea7536cfb6a86f25e56261b0bb3d0b91.png",
+      "double": "/assets/conditions/icon-xs@2x-6b6dd13aa5ee2b9e89bb682612b844140fe36d6d9ef66bd9bcef15699a8371ad.png",
+      "triple": "/assets/conditions/icon-xs@3x-7aa92449b1c28233c7c22a98c227f2f106c7812064e284398707262f1f32156c.png"
+    }
+  },
+  "created_at": "2025-05-01T15:00:55.640Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 35499,
+  "first_activated_at": "2025-05-01T15:00:55.629Z",
+  "flags": [],
+  "initial_asking_price_cents": 50130,
+  "last_activated_at": "2025-05-01T15:00:55.629Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "887276750309",
+      "title": "SAMSUNG 990 PRO HEAT",
+      "msrp_cents": 35499,
+      "extended_msrp_cents": 35499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra306400/hard-drives-storage-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Salvage"
+    ],
+    "category": [
+      "Hard Drives & Storage"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Hard+Drives+%26+Storage&condition%5B%5D=Salvage&lot_size%5B%5D=Case",
+  "name": "CSRA306400",
+  "path": "/detail/csra306400/hard-drives-storage-samsung",
+  "percent_off_msrp": "-20%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287653/photo/bulq_full/CASEGUIDEVIEW-1746030810700.jpg20250430-14090-2sgjhm?1746030858",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287653/photo/bulq_full/CASEGUIDEVIEW-1746030810700.jpg20250430-14090-2sgjhm?1746030858"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287653/photo/thumb/CASEGUIDEVIEW-1746030810700.jpg20250430-14090-2sgjhm?1746030858"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287653/photo/two_fifty/CASEGUIDEVIEW-1746030810700.jpg20250430-14090-2sgjhm?1746030858"
+    ]
+  },
+  "total_starred_lots": 1,
+  "total_watchers": 3,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Hard Drives & Storage - Samsung - Orig. Retail $355",
+  "short_title": "Hard Drives & Storage - Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total_cents": 35499,
+        "total": "$355"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Samsung",
+        "percent": "100.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total_cents": 35499,
+        "total": "$355"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "100.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "887276750309",
+        "title": "SAMSUNG 990 PRO HEAT",
+        "msrp_cents": 35499,
+        "extended_msrp_cents": 35499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "887276750309",
+        "title": "SAMSUNG 990 PRO HEAT",
+        "msrp_cents": 35499,
+        "extended_msrp_cents": 35499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 1,
+  "updated_at": "2025-05-05T23:17:45.479Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 2,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
