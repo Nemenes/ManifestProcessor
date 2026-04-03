@@ -1,0 +1,735 @@
+{
+  "id": 278605,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 295551,
+  "auction": {
+    "auction_id": 274472,
+    "auction_starts_at": "2025-08-28T15:00:40.925Z",
+    "auction_ends_at": "2025-09-02T15:45:00.000Z",
+    "auction_payment_due_at": "2025-09-04T15:45:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 385000,
+    "new_bid_path": "/detail/PTRE97150/?place_bid_form=1",
+    "number_of_bids": 7,
+    "winning_bid_amount_cents": 385000,
+    "reserve_price_cents": 137300,
+    "runner_up_bid_amount_cents": 380000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 390000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ch*********",
+        "bid_amount_cents": 385000,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-31T18:01:53.942Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Be*********",
+        "bid_amount_cents": 380000,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-31T18:01:53.889Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch*********",
+        "bid_amount_cents": 302500,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-31T18:01:47.578Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Be*********",
+        "bid_amount_cents": 300000,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-31T18:01:47.513Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch*********",
+        "bid_amount_cents": 231300,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-29T18:46:43.112Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja***********",
+        "bid_amount_cents": 228800,
+        "bid_type": "user_bid",
+        "created_at": "2025-08-29T18:46:43.038Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch*********",
+        "bid_amount_cents": 137300,
+        "bid_type": "system_bid",
+        "created_at": "2025-08-29T17:34:33.952Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ch*********",
+      "bid_amount_cents": 385000,
+      "bid_type": "system_bid",
+      "created_at": "2025-08-31T18:01:53.942Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-08-28T15:00:40.554Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1372990,
+  "first_activated_at": "2025-08-28T15:00:40.544Z",
+  "flags": [],
+  "initial_asking_price_cents": 422216,
+  "last_activated_at": "2025-08-28T15:00:40.544Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "884116363620",
+      "title": "DELL - DT - GAL - I5",
+      "msrp_cents": 67999,
+      "extended_msrp_cents": 67999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116164319",
+      "title": "INSPIRON 2350",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116392323",
+      "title": "DELL R7 - 6700 XT",
+      "msrp_cents": 219999,
+      "extended_msrp_cents": 219999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Alienware",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116393368",
+      "title": "DELL - DT - SEAL  -",
+      "msrp_cents": 49999,
+      "extended_msrp_cents": 49999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116394655",
+      "title": "DELL - AIO - AEGIS -",
+      "msrp_cents": 79999,
+      "extended_msrp_cents": 79999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116393757",
+      "title": "DELL - R7 - 6800XT",
+      "msrp_cents": 219999,
+      "extended_msrp_cents": 219999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Alienware",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197192852132",
+      "title": "HP - R7 - 3070",
+      "msrp_cents": 164999,
+      "extended_msrp_cents": 164999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HP OMEN",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116429258",
+      "title": "DELL - I7K - 4080",
+      "msrp_cents": 289999,
+      "extended_msrp_cents": 289999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Alienware",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400060793056",
+      "title": "LENOVO THINKCENTRE M",
+      "msrp_cents": 89999,
+      "extended_msrp_cents": 179998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre97150/desktops-dell-alienware-lenovo.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Desktops"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Desktops&condition%5B%5D=Like+New&lot_size%5B%5D=Pallet",
+  "name": "PTRE97150",
+  "path": "/detail/ptre97150/desktops-dell-alienware-lenovo",
+  "percent_off_msrp": "78%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1303208/photo/bulq_full/FRONTVIEW-1755206945595.jpg20250814-91014-1y74caa?1755207204",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1303208/photo/bulq_full/FRONTVIEW-1755206945595.jpg20250814-91014-1y74caa?1755207204",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1303209/photo/bulq_full/SEALEDVIEW-1755206945595.jpg20250814-93212-dlwx3w?1755207206"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1303208/photo/thumb/FRONTVIEW-1755206945595.jpg20250814-91014-1y74caa?1755207204",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1303209/photo/thumb/SEALEDVIEW-1755206945595.jpg20250814-93212-dlwx3w?1755207206"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1303208/photo/two_fifty/FRONTVIEW-1755206945595.jpg20250814-91014-1y74caa?1755207204",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1303209/photo/two_fifty/SEALEDVIEW-1755206945595.jpg20250814-93212-dlwx3w?1755207206"
+    ]
+  },
+  "total_starred_lots": 14,
+  "total_watchers": 3,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Desktops - Dell, Alienware, Lenovo - Orig. Retail $13,730",
+  "short_title": "Desktops - Dell, Alienware, Lenovo",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Alienware",
+        "percent": "53.168413462588948207925767849729",
+        "total_cents": 729997,
+        "total": "$7,300"
+      },
+      {
+        "name": "Dell",
+        "percent": "21.704163905053933386259186155762",
+        "total_cents": 297996,
+        "total": "$2,980"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "13.109927967428750391481365487003",
+        "total_cents": 179998,
+        "total": "$1,800"
+      },
+      {
+        "name": "HP OMEN",
+        "percent": "12.017494664928368014333680507506",
+        "total_cents": 164999,
+        "total": "$1,650"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Dell",
+        "percent": "40.0",
+        "total": "4"
+      },
+      {
+        "name": "Alienware",
+        "percent": "30.0",
+        "total": "3"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "20.0",
+        "total": "2"
+      },
+      {
+        "name": "HP OMEN",
+        "percent": "10.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total_cents": 1372990,
+        "total": "$13,730"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total": "10"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "884116429258",
+        "title": "DELL - I7K - 4080",
+        "msrp_cents": 289999,
+        "extended_msrp_cents": 289999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116393757",
+        "title": "DELL - R7 - 6800XT",
+        "msrp_cents": 219999,
+        "extended_msrp_cents": 219999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116392323",
+        "title": "DELL R7 - 6700 XT",
+        "msrp_cents": 219999,
+        "extended_msrp_cents": 219999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400060793056",
+        "title": "LENOVO THINKCENTRE M",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 179998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197192852132",
+        "title": "HP - R7 - 3070",
+        "msrp_cents": 164999,
+        "extended_msrp_cents": 164999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP OMEN",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116164319",
+        "title": "INSPIRON 2350",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116394655",
+        "title": "DELL - AIO - AEGIS -",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116363620",
+        "title": "DELL - DT - GAL - I5",
+        "msrp_cents": 67999,
+        "extended_msrp_cents": 67999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116393368",
+        "title": "DELL - DT - SEAL  -",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "400060793056",
+        "title": "LENOVO THINKCENTRE M",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 179998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116429258",
+        "title": "DELL - I7K - 4080",
+        "msrp_cents": 289999,
+        "extended_msrp_cents": 289999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197192852132",
+        "title": "HP - R7 - 3070",
+        "msrp_cents": 164999,
+        "extended_msrp_cents": 164999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP OMEN",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116393757",
+        "title": "DELL - R7 - 6800XT",
+        "msrp_cents": 219999,
+        "extended_msrp_cents": 219999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116394655",
+        "title": "DELL - AIO - AEGIS -",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116393368",
+        "title": "DELL - DT - SEAL  -",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116392323",
+        "title": "DELL R7 - 6700 XT",
+        "msrp_cents": 219999,
+        "extended_msrp_cents": 219999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116164319",
+        "title": "INSPIRON 2350",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116363620",
+        "title": "DELL - DT - GAL - I5",
+        "msrp_cents": 67999,
+        "extended_msrp_cents": 67999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 10,
+  "updated_at": "2025-09-02T15:52:46.436Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 256,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
