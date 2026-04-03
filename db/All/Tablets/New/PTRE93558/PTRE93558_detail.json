@@ -1,0 +1,874 @@
+{
+  "id": 252023,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 194778,
+  "auction": {
+    "auction_id": 247958,
+    "auction_starts_at": "2025-05-01T15:01:00.060Z",
+    "auction_ends_at": "2025-05-05T15:18:04.968Z",
+    "auction_payment_due_at": "2025-05-07T15:10:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 385000,
+    "new_bid_path": "/detail/PTRE93558/?place_bid_form=1",
+    "number_of_bids": 28,
+    "winning_bid_amount_cents": 385000,
+    "reserve_price_cents": 20980,
+    "runner_up_bid_amount_cents": 380000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 390000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 385000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:14:37.598Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 380000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:13:05.054Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 370600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:08:24.433Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "As********",
+        "bid_amount_cents": 365000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:07:28.380Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 356500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:02:32.959Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "As********",
+        "bid_amount_cents": 351500,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:00:28.241Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 320000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:44:47.260Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sh***********",
+        "bid_amount_cents": 285000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T13:47:36.066Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "De****************",
+        "bid_amount_cents": 275000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T07:28:37.189Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sh***********",
+        "bid_amount_cents": 262500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T07:28:25.444Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "De****************",
+        "bid_amount_cents": 260000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T07:28:25.376Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sh***********",
+        "bid_amount_cents": 232500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T03:21:48.314Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da**********",
+        "bid_amount_cents": 230000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T03:21:48.227Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sh***********",
+        "bid_amount_cents": 212500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T17:54:21.385Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da*********",
+        "bid_amount_cents": 210000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T17:54:21.316Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sh***********",
+        "bid_amount_cents": 202500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T17:53:32.853Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 200000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T17:35:52.006Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 182500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T17:35:43.955Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Da*********",
+        "bid_amount_cents": 180000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T17:35:43.899Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 162500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T16:55:47.095Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ad***********",
+        "bid_amount_cents": 160000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T16:55:47.034Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "OL***************",
+        "bid_amount_cents": 152500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T21:02:27.652Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Bi**********",
+        "bid_amount_cents": 150000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-03T21:02:17.462Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Bi**********",
+        "bid_amount_cents": 101100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T02:06:01.613Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 50500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T22:12:58.537Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**********",
+        "bid_amount_cents": 50000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T22:12:58.477Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 31750,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T15:47:24.176Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "To******",
+        "bid_amount_cents": 20980,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T16:12:49.148Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ad***********",
+      "bid_amount_cents": 385000,
+      "bid_type": "user_bid",
+      "created_at": "2025-05-05T15:14:37.598Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-n",
+  "condition_detail": {
+    "title": "New",
+    "description": {
+      "functionality": "Fully functional.",
+      "appearance": "Never been used.",
+      "packaging": "Comes in original retail packaging, which may show wear and/or contain stickers."
+    },
+    "shop_by": "Never been used. Fully functional. Comes in original retail packaging, which may show wear and/or contain stickers.",
+    "short_description": "Never been used. Fully functional. Comes in original retail packaging, which may show wear and/or contain stickers.",
+    "code": "n",
+    "icons": {
+      "base": "/assets/conditions/icon-n-c52cb839ad2f0fff7b0007a701f782f1340e6388a46452afb4b10db970a8bbf3.png",
+      "double": "/assets/conditions/icon-n@2x-233245d60ffc437d5a30fb87f346a1f1fbf35197298f56b4e2ce61d03d50abd9.png",
+      "triple": "/assets/conditions/icon-n@3x-c6c68078ce64284ec9d60eaba6a1d2f37c2ed94f391ef7ba470a88a16aae531b.png"
+    }
+  },
+  "created_at": "2025-05-01T15:00:59.703Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1048968,
+  "first_activated_at": "2025-05-01T15:00:59.698Z",
+  "flags": [],
+  "initial_asking_price_cents": 269588,
+  "last_activated_at": "2025-05-01T15:00:59.698Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "193638289104",
+      "title": "LENOVO TAB M8 ZA5G -",
+      "msrp_cents": 10999,
+      "extended_msrp_cents": 10999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "698769390953",
+      "title": "APPLE IPAD 7 32 SPAC",
+      "msrp_cents": 36999,
+      "extended_msrp_cents": 36999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196378893846",
+      "title": "LENOVO TAB M10 PLUS",
+      "msrp_cents": 18999,
+      "extended_msrp_cents": 94995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196801871274",
+      "title": "LENOVO TAB P11 (2ND",
+      "msrp_cents": 26999,
+      "extended_msrp_cents": 539980,
+      "quantity": 20,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "685645381396",
+      "title": "IPAD8-128-GY-WIFI-RF",
+      "msrp_cents": 45599,
+      "extended_msrp_cents": 45599,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064612308",
+      "title": "PRE-OWNED - IPAD AIR",
+      "msrp_cents": 64999,
+      "extended_msrp_cents": 64999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064711551",
+      "title": "APPLE - IPAD PRO - W",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "685645420033",
+      "title": "IPADPRO311-256-GY-UL",
+      "msrp_cents": 99599,
+      "extended_msrp_cents": 99599,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196388291168",
+      "title": "SURFACE PRO 11 PLS/1",
+      "msrp_cents": 115799,
+      "extended_msrp_cents": 115799,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre93558/tablets-lenovo-apple-microsoft.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "New"
+    ],
+    "category": [
+      "Tablets"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Tablets&condition%5B%5D=New&lot_size%5B%5D=Pallet",
+  "name": "PTRE93558",
+  "path": "/detail/ptre93558/tablets-lenovo-apple-microsoft",
+  "percent_off_msrp": "81%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287650/photo/bulq_full/TOPVIEW-1746030693543.jpg20250430-15171-1q7tz55?1746030740",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287650/photo/bulq_full/TOPVIEW-1746030693543.jpg20250430-15171-1q7tz55?1746030740",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287651/photo/bulq_full/FRONTVIEW-1746030693543.jpg20250430-13836-14ib024?1746030741",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287652/photo/bulq_full/SEALEDVIEW-1746030693543.jpg20250430-11436-1xtdqm8?1746030743"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287650/photo/thumb/TOPVIEW-1746030693543.jpg20250430-15171-1q7tz55?1746030740",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287651/photo/thumb/FRONTVIEW-1746030693543.jpg20250430-13836-14ib024?1746030741",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287652/photo/thumb/SEALEDVIEW-1746030693543.jpg20250430-11436-1xtdqm8?1746030743"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287650/photo/two_fifty/TOPVIEW-1746030693543.jpg20250430-15171-1q7tz55?1746030740",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287651/photo/two_fifty/FRONTVIEW-1746030693543.jpg20250430-13836-14ib024?1746030741",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287652/photo/two_fifty/SEALEDVIEW-1746030693543.jpg20250430-11436-1xtdqm8?1746030743"
+    ]
+  },
+  "total_starred_lots": 15,
+  "total_watchers": 11,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Tablets - Lenovo, Apple, Microsoft - Orig. Retail $10,490",
+  "short_title": "Tablets - Lenovo, Apple, Microsoft",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Lenovo",
+        "percent": "61.581859503817084982573348281358",
+        "total_cents": 645974,
+        "total": "$6,460"
+      },
+      {
+        "name": "Apple",
+        "percent": "27.378814225028790201417011767756",
+        "total_cents": 287195,
+        "total": "$2,872"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "11.039326271154124816009639950885",
+        "total_cents": 115799,
+        "total": "$1,158"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Lenovo",
+        "percent": "81.25",
+        "total": "26"
+      },
+      {
+        "name": "Apple",
+        "percent": "15.625",
+        "total": "5"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "3.125",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total_cents": 1048968,
+        "total": "$10,490"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total": "32"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "196801871274",
+        "title": "LENOVO TAB P11 (2ND",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 539980,
+        "quantity": 20,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388291168",
+        "title": "SURFACE PRO 11 PLS/1",
+        "msrp_cents": 115799,
+        "extended_msrp_cents": 115799,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "685645420033",
+        "title": "IPADPRO311-256-GY-UL",
+        "msrp_cents": 99599,
+        "extended_msrp_cents": 99599,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196378893846",
+        "title": "LENOVO TAB M10 PLUS",
+        "msrp_cents": 18999,
+        "extended_msrp_cents": 94995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064612308",
+        "title": "PRE-OWNED - IPAD AIR",
+        "msrp_cents": 64999,
+        "extended_msrp_cents": 64999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "685645381396",
+        "title": "IPAD8-128-GY-WIFI-RF",
+        "msrp_cents": 45599,
+        "extended_msrp_cents": 45599,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064711551",
+        "title": "APPLE - IPAD PRO - W",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "698769390953",
+        "title": "APPLE IPAD 7 32 SPAC",
+        "msrp_cents": 36999,
+        "extended_msrp_cents": 36999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193638289104",
+        "title": "LENOVO TAB M8 ZA5G -",
+        "msrp_cents": 10999,
+        "extended_msrp_cents": 10999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "196801871274",
+        "title": "LENOVO TAB P11 (2ND",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 539980,
+        "quantity": 20,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196378893846",
+        "title": "LENOVO TAB M10 PLUS",
+        "msrp_cents": 18999,
+        "extended_msrp_cents": 94995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196388291168",
+        "title": "SURFACE PRO 11 PLS/1",
+        "msrp_cents": 115799,
+        "extended_msrp_cents": 115799,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "685645420033",
+        "title": "IPADPRO311-256-GY-UL",
+        "msrp_cents": 99599,
+        "extended_msrp_cents": 99599,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064711551",
+        "title": "APPLE - IPAD PRO - W",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064612308",
+        "title": "PRE-OWNED - IPAD AIR",
+        "msrp_cents": 64999,
+        "extended_msrp_cents": 64999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "685645381396",
+        "title": "IPAD8-128-GY-WIFI-RF",
+        "msrp_cents": 45599,
+        "extended_msrp_cents": 45599,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "698769390953",
+        "title": "APPLE IPAD 7 32 SPAC",
+        "msrp_cents": 36999,
+        "extended_msrp_cents": 36999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193638289104",
+        "title": "LENOVO TAB M8 ZA5G -",
+        "msrp_cents": 10999,
+        "extended_msrp_cents": 10999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 32,
+  "updated_at": "2025-05-06T09:05:46.169Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 89,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
