@@ -1,0 +1,996 @@
+{
+  "id": 324688,
+  "active_auction": true,
+  "active_sale": false,
+  "asking_price_cents": 260707,
+  "auction": {
+    "auction_id": 320555,
+    "auction_starts_at": "2026-04-01T15:00:27.103Z",
+    "auction_ends_at": "2026-04-03T15:50:00.000Z",
+    "auction_payment_due_at": "2026-04-07T15:50:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 59702,
+    "new_bid_path": "/detail/PTRF71611/?place_bid_form=1",
+    "number_of_bids": 1,
+    "winning_bid_amount_cents": 59702,
+    "reserve_price_cents": 59702,
+    "runner_up_bid_amount_cents": null,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 60702,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 59702,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-01T19:31:28.934Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Sa*************",
+      "bid_amount_cents": 59702,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-01T19:31:28.934Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-04-01T15:00:26.761Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 833887,
+  "first_activated_at": "2026-04-01T15:00:26.747Z",
+  "flags": [],
+  "initial_asking_price_cents": 260707,
+  "last_activated_at": "2026-04-01T15:00:26.747Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "719192641983",
+      "title": "27\" ULTRAGEAR IPS 1M",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "LG",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116369974",
+      "title": "DELL 27\" GAMING MONI",
+      "msrp_cents": 49999,
+      "extended_msrp_cents": 49999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195174032251",
+      "title": "34\" ULTRAWIDE FHD MO",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 32999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "LG",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276712208",
+      "title": "34\" QD-OLED,WQHD,100",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 149999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "843276104719",
+      "title": "NORTH CHARCOAL BLACK",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Fractal Design",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105995482",
+      "title": "TUF GAMING B650E-PLU",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6975337033196",
+      "title": "BAMBU LAB P1S COMBO",
+      "msrp_cents": 84900,
+      "extended_msrp_cents": 84900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "706531817062",
+      "title": "CFS MULTI-COLOR PRIN",
+      "msrp_cents": 31999,
+      "extended_msrp_cents": 31999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Creality",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195892101826",
+      "title": "LEGION GO HUB",
+      "msrp_cents": 6499,
+      "extended_msrp_cents": 6499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "706531816713",
+      "title": "K1C 3D PRINTER",
+      "msrp_cents": 57999,
+      "extended_msrp_cents": 57999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Creality",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840390377517",
+      "title": "GLASS+ DEFENSE ASUS",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 3499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ZAGG",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "198549020600",
+      "title": "K2 PLUS 3D PRINTER A",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 299998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Creality",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "198549020648",
+      "title": "CREALITY HI 3D PRINT",
+      "msrp_cents": 51999,
+      "extended_msrp_cents": 51999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Creality",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrf71611/printers-scanners-monitors-computer-accessories-creality-lg-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "Printers & Scanners",
+      "Monitors",
+      "PC Gaming Accessories"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Printers+%26+Scanners&category%5B%5D=Monitors&category%5B%5D=PC+Gaming+Accessories&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRF71611",
+  "path": "/detail/ptrf71611/printers-scanners-monitors-computer-accessories-creality-lg-samsung",
+  "percent_off_msrp": "69%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1337323/photo/bulq_full/SEALEDVIEW-1774994678179.jpg20260331-107551-1qdx0sz?1774995049",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1337323/photo/bulq_full/SEALEDVIEW-1774994678179.jpg20260331-107551-1qdx0sz?1774995049"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1337323/photo/thumb/SEALEDVIEW-1774994678179.jpg20260331-107551-1qdx0sz?1774995049"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1337323/photo/two_fifty/SEALEDVIEW-1774994678179.jpg20260331-107551-1qdx0sz?1774995049"
+    ]
+  },
+  "total_starred_lots": 5,
+  "total_watchers": 6,
+  "payment_status": null,
+  "status": "active",
+  "title": "Printers & Scanners, Monitors, Computer Accessories - Creality, LG, Samsung - Orig. Retail $8,339",
+  "short_title": "Printers & Scanners, Monitors, Computer Accessories - Creality, LG, Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Creality",
+        "percent": "53.004184020137020963272002081817",
+        "total_cents": 441995,
+        "total": "$4,420"
+      },
+      {
+        "name": "Samsung",
+        "percent": "17.987928820091930921096023801786",
+        "total_cents": 149999,
+        "total": "$1,500"
+      },
+      {
+        "name": "Bambu Lab",
+        "percent": "10.18123558707594674098528937374",
+        "total_cents": 84900,
+        "total": "$849"
+      },
+      {
+        "name": "LG",
+        "percent": "7.5547406303252119291942433447218",
+        "total_cents": 62998,
+        "total": "$630"
+      },
+      {
+        "name": "Dell",
+        "percent": "5.9958963264806862320674144098661",
+        "total_cents": 49999,
+        "total": "$500"
+      },
+      {
+        "name": "ASUS",
+        "percent": "2.3982865783973128253588315922901",
+        "total_cents": 19999,
+        "total": "$200"
+      },
+      {
+        "name": "Fractal Design",
+        "percent": "1.6787646287806381440171150287749",
+        "total_cents": 13999,
+        "total": "$140"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "0.77936219175979479233996932438088",
+        "total_cents": 6499,
+        "total": "$65"
+      },
+      {
+        "name": "ZAGG",
+        "percent": "0.41960121695145745166911104262328",
+        "total_cents": 3499,
+        "total": "$35"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Creality",
+        "percent": "35.714285714285714285714285714286",
+        "total": "5"
+      },
+      {
+        "name": "LG",
+        "percent": "14.285714285714285714285714285714",
+        "total": "2"
+      },
+      {
+        "name": "Dell",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "Samsung",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "Fractal Design",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "ASUS",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "Bambu Lab",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      },
+      {
+        "name": "ZAGG",
+        "percent": "7.1428571428571428571428571428571",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Printers & Scanners",
+        "percent": "63.185419607212967704257291455557",
+        "total_cents": 526895,
+        "total": "$5,269"
+      },
+      {
+        "name": "Monitors",
+        "percent": "31.538565776897829082357681556374",
+        "total_cents": 262996,
+        "total": "$2,630"
+      },
+      {
+        "name": "Computer Accessories",
+        "percent": "4.077051207177950969375946621065",
+        "total_cents": 33998,
+        "total": "$340"
+      },
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "1.1989634087112522440090803670042",
+        "total_cents": 9998,
+        "total": "$100"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Printers & Scanners",
+        "percent": "42.857142857142857142857142857143",
+        "total": "6"
+      },
+      {
+        "name": "Monitors",
+        "percent": "28.571428571428571428571428571429",
+        "total": "4"
+      },
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "14.285714285714285714285714285714",
+        "total": "2"
+      },
+      {
+        "name": "Computer Accessories",
+        "percent": "14.285714285714285714285714285714",
+        "total": "2"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "198549020600",
+        "title": "K2 PLUS 3D PRINTER A",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 299998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276712208",
+        "title": "34\" QD-OLED,WQHD,100",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 84900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "706531816713",
+        "title": "K1C 3D PRINTER",
+        "msrp_cents": 57999,
+        "extended_msrp_cents": 57999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "198549020648",
+        "title": "CREALITY HI 3D PRINT",
+        "msrp_cents": 51999,
+        "extended_msrp_cents": 51999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116369974",
+        "title": "DELL 27\" GAMING MONI",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174032251",
+        "title": "34\" ULTRAWIDE FHD MO",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "706531817062",
+        "title": "CFS MULTI-COLOR PRIN",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 31999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "719192641983",
+        "title": "27\" ULTRAGEAR IPS 1M",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105995482",
+        "title": "TUF GAMING B650E-PLU",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "843276104719",
+        "title": "NORTH CHARCOAL BLACK",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Fractal Design",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892101826",
+        "title": "LEGION GO HUB",
+        "msrp_cents": 6499,
+        "extended_msrp_cents": 6499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840390377517",
+        "title": "GLASS+ DEFENSE ASUS",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ZAGG",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "198549020600",
+        "title": "K2 PLUS 3D PRINTER A",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 299998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "198549020648",
+        "title": "CREALITY HI 3D PRINT",
+        "msrp_cents": 51999,
+        "extended_msrp_cents": 51999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840390377517",
+        "title": "GLASS+ DEFENSE ASUS",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ZAGG",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "706531816713",
+        "title": "K1C 3D PRINTER",
+        "msrp_cents": 57999,
+        "extended_msrp_cents": 57999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892101826",
+        "title": "LEGION GO HUB",
+        "msrp_cents": 6499,
+        "extended_msrp_cents": 6499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "706531817062",
+        "title": "CFS MULTI-COLOR PRIN",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 31999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Creality",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 84900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105995482",
+        "title": "TUF GAMING B650E-PLU",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "843276104719",
+        "title": "NORTH CHARCOAL BLACK",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Fractal Design",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276712208",
+        "title": "34\" QD-OLED,WQHD,100",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174032251",
+        "title": "34\" ULTRAWIDE FHD MO",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116369974",
+        "title": "DELL 27\" GAMING MONI",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "719192641983",
+        "title": "27\" ULTRAGEAR IPS 1M",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 14,
+  "updated_at": "2026-04-01T15:00:26.856Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 372,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
