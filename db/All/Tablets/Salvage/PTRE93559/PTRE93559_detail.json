@@ -1,0 +1,945 @@
+{
+  "id": 252001,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 97005,
+  "auction": {
+    "auction_id": 247936,
+    "auction_starts_at": "2025-05-01T15:00:50.468Z",
+    "auction_ends_at": "2025-05-05T15:45:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:45:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 33500,
+    "new_bid_path": "/detail/PTRE93559/?place_bid_form=1",
+    "number_of_bids": 15,
+    "winning_bid_amount_cents": 33500,
+    "reserve_price_cents": 9398,
+    "runner_up_bid_amount_cents": 33000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 34000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 33500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:42:36.330Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ab****************************",
+        "bid_amount_cents": 33000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:42:36.270Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 27250,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:42:22.836Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ab****************************",
+        "bid_amount_cents": 27000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:42:22.752Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 23550,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:42:10.772Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 23300,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:42:10.709Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 22450,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:40:57.802Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 22200,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:40:44.564Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "JQ************",
+        "bid_amount_cents": 17950,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:40:11.351Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 15850,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T14:35:42.401Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 15600,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T14:35:42.341Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 12400,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T13:24:24.194Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 12300,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T13:24:24.113Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ra***************",
+        "bid_amount_cents": 9600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-03T22:24:56.683Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ty**********",
+        "bid_amount_cents": 9398,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T20:56:21.367Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ra***************",
+      "bid_amount_cents": 33500,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T15:42:36.330Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-xs",
+  "condition_detail": {
+    "title": "Salvage",
+    "description": {
+      "functionality": "Not functional and usually can only be used for parts. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "xs",
+    "icons": {
+      "base": "/assets/conditions/icon-xs-ec8db5f0e19c5ff54b2a26c8f447b31dea7536cfb6a86f25e56261b0bb3d0b91.png",
+      "double": "/assets/conditions/icon-xs@2x-6b6dd13aa5ee2b9e89bb682612b844140fe36d6d9ef66bd9bcef15699a8371ad.png",
+      "triple": "/assets/conditions/icon-xs@3x-7aa92449b1c28233c7c22a98c227f2f106c7812064e284398707262f1f32156c.png"
+    }
+  },
+  "created_at": "2025-05-01T15:00:50.197Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 469884,
+  "first_activated_at": "2025-05-01T15:00:50.191Z",
+  "flags": [],
+  "initial_asking_price_cents": 134263,
+  "last_activated_at": "2025-05-01T15:00:50.191Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "887276410401",
+      "title": "GALAXY TAB S6 LITE 6",
+      "msrp_cents": 34999,
+      "extended_msrp_cents": 34999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "694610016850",
+      "title": "PRE OWNED APPLE IPAD",
+      "msrp_cents": 30999,
+      "extended_msrp_cents": 61998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276538297",
+      "title": "SAMSUNG TAB A7 LITE",
+      "msrp_cents": 15999,
+      "extended_msrp_cents": 31998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276547053",
+      "title": "SAMSUNG TAB A7 LITE",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "698769403905",
+      "title": "APPLE IPAD 7 32 SILV",
+      "msrp_cents": 36999,
+      "extended_msrp_cents": 36999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276607399",
+      "title": "SAMUSNG - TAB A8 32G",
+      "msrp_cents": 22999,
+      "extended_msrp_cents": 91996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276661209",
+      "title": "TAB S6 LITE - 64GB -",
+      "msrp_cents": 34999,
+      "extended_msrp_cents": 34999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253385790",
+      "title": "IPAD WI-FI 64GB BLUE",
+      "msrp_cents": 44900,
+      "extended_msrp_cents": 44900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196801871274",
+      "title": "LENOVO TAB P11 (2ND",
+      "msrp_cents": 26999,
+      "extended_msrp_cents": 26999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276783994",
+      "title": "SAMSUNG TAB S9 FE 12",
+      "msrp_cents": 44999,
+      "extended_msrp_cents": 44999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276796246",
+      "title": "SAMSUNG TAB A9+ 64GB",
+      "msrp_cents": 21999,
+      "extended_msrp_cents": 21999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197532686649",
+      "title": "LENOVO TAB M11 - ZAD",
+      "msrp_cents": 17999,
+      "extended_msrp_cents": 17999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Tablets",
+        "bulq_id": 100,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre93559/tablets-samsung-apple-lenovo.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Salvage"
+    ],
+    "category": [
+      "Tablets"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Tablets&condition%5B%5D=Salvage&lot_size%5B%5D=Pallet",
+  "name": "PTRE93559",
+  "path": "/detail/ptre93559/tablets-samsung-apple-lenovo",
+  "percent_off_msrp": "79%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287696/photo/bulq_full/TOPVIEW-1746037403650.jpg20250430-27060-l9ssdl?1746037427",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287696/photo/bulq_full/TOPVIEW-1746037403650.jpg20250430-27060-l9ssdl?1746037427",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287697/photo/bulq_full/FRONTVIEW-1746037403650.jpg20250430-22161-1wfmup6?1746037428",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287698/photo/bulq_full/SEALEDVIEW-1746037403650.jpg20250430-25343-xg6e23?1746037429"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287696/photo/thumb/TOPVIEW-1746037403650.jpg20250430-27060-l9ssdl?1746037427",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287697/photo/thumb/FRONTVIEW-1746037403650.jpg20250430-22161-1wfmup6?1746037428",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287698/photo/thumb/SEALEDVIEW-1746037403650.jpg20250430-25343-xg6e23?1746037429"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287696/photo/two_fifty/TOPVIEW-1746037403650.jpg20250430-27060-l9ssdl?1746037427",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287697/photo/two_fifty/FRONTVIEW-1746037403650.jpg20250430-22161-1wfmup6?1746037428",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287698/photo/two_fifty/SEALEDVIEW-1746037403650.jpg20250430-25343-xg6e23?1746037429"
+    ]
+  },
+  "total_starred_lots": 2,
+  "total_watchers": 4,
+  "payment_status": "payment_partially_refunded",
+  "status": "sold",
+  "title": "Tablets - Samsung, Apple, Lenovo - Orig. Retail $4,699",
+  "short_title": "Tablets - Samsung, Apple, Lenovo",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Samsung",
+        "percent": "59.799652680235973133794723804173",
+        "total_cents": 280989,
+        "total": "$2,810"
+      },
+      {
+        "name": "Apple",
+        "percent": "30.623941228047773493032322871177",
+        "total_cents": 143897,
+        "total": "$1,439"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "9.5764060917162533731729533246503",
+        "total_cents": 44998,
+        "total": "$450"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Samsung",
+        "percent": "64.705882352941176470588235294118",
+        "total": "11"
+      },
+      {
+        "name": "Apple",
+        "percent": "23.529411764705882352941176470588",
+        "total": "4"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "11.764705882352941176470588235294",
+        "total": "2"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total_cents": 469884,
+        "total": "$4,699"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Tablets",
+        "percent": "100.0",
+        "total": "17"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "887276607399",
+        "title": "SAMUSNG - TAB A8 32G",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 91996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "694610016850",
+        "title": "PRE OWNED APPLE IPAD",
+        "msrp_cents": 30999,
+        "extended_msrp_cents": 61998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276783994",
+        "title": "SAMSUNG TAB S9 FE 12",
+        "msrp_cents": 44999,
+        "extended_msrp_cents": 44999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253385790",
+        "title": "IPAD WI-FI 64GB BLUE",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "698769403905",
+        "title": "APPLE IPAD 7 32 SILV",
+        "msrp_cents": 36999,
+        "extended_msrp_cents": 36999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276661209",
+        "title": "TAB S6 LITE - 64GB -",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276410401",
+        "title": "GALAXY TAB S6 LITE 6",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276538297",
+        "title": "SAMSUNG TAB A7 LITE",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 31998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196801871274",
+        "title": "LENOVO TAB P11 (2ND",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276796246",
+        "title": "SAMSUNG TAB A9+ 64GB",
+        "msrp_cents": 21999,
+        "extended_msrp_cents": 21999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276547053",
+        "title": "SAMSUNG TAB A7 LITE",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197532686649",
+        "title": "LENOVO TAB M11 - ZAD",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 17999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "887276607399",
+        "title": "SAMUSNG - TAB A8 32G",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 91996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276538297",
+        "title": "SAMSUNG TAB A7 LITE",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 31998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "694610016850",
+        "title": "PRE OWNED APPLE IPAD",
+        "msrp_cents": 30999,
+        "extended_msrp_cents": 61998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197532686649",
+        "title": "LENOVO TAB M11 - ZAD",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 17999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276796246",
+        "title": "SAMSUNG TAB A9+ 64GB",
+        "msrp_cents": 21999,
+        "extended_msrp_cents": 21999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276783994",
+        "title": "SAMSUNG TAB S9 FE 12",
+        "msrp_cents": 44999,
+        "extended_msrp_cents": 44999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196801871274",
+        "title": "LENOVO TAB P11 (2ND",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253385790",
+        "title": "IPAD WI-FI 64GB BLUE",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276661209",
+        "title": "TAB S6 LITE - 64GB -",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "698769403905",
+        "title": "APPLE IPAD 7 32 SILV",
+        "msrp_cents": 36999,
+        "extended_msrp_cents": 36999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276547053",
+        "title": "SAMSUNG TAB A7 LITE",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276410401",
+        "title": "GALAXY TAB S6 LITE 6",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablets",
+          "bulq_id": 100,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 17,
+  "updated_at": "2025-05-07T05:40:09.934Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 23,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
