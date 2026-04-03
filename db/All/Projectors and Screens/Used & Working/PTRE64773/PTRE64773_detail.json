@@ -1,0 +1,305 @@
+{
+  "id": 255241,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 15539,
+  "auction": {
+    "auction_id": 251176,
+    "auction_starts_at": "2025-05-14T15:00:44.563Z",
+    "auction_ends_at": "2025-05-16T15:05:00.000Z",
+    "auction_payment_due_at": "2025-05-20T15:05:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 3700,
+    "new_bid_path": "/detail/PTRE64773/?place_bid_form=1",
+    "number_of_bids": 1,
+    "winning_bid_amount_cents": 3700,
+    "reserve_price_cents": 3700,
+    "runner_up_bid_amount_cents": null,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 3800,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Kh*************",
+        "bid_amount_cents": 3700,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-16T14:16:24.725Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Kh*************",
+      "bid_amount_cents": 3700,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-16T14:16:24.725Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-cs",
+  "condition_detail": {
+    "title": "Used & Working",
+    "description": {
+      "functionality": "Main component has passed basic functionality tests which include: Wi-Fi, Bluetooth, camera (front and default), video, USB, battery charge, screens, buttons, microphones and speakers. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "cs",
+    "icons": {
+      "base": "/assets/conditions/icon-cs-1bb575cb98fe5c34c960cf19e441ed01e9bbaebac74f296ce36498f702d7dda5.png",
+      "double": "/assets/conditions/icon-cs@2x-5e37eeb5b244ae41ba59f8b3cff23a432db2f6a3d66528fe2434c226168017bf.png",
+      "triple": "/assets/conditions/icon-cs@3x-f84cf49a16fa9512cff5f3461c5c6f85735764aa1c4dbaac47b3889618231333.png"
+    }
+  },
+  "created_at": "2025-05-14T15:00:44.178Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 73998,
+  "first_activated_at": "2025-05-14T15:00:44.172Z",
+  "flags": [],
+  "initial_asking_price_cents": 22200,
+  "last_activated_at": "2025-05-20T14:32:50.002Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "796435812508",
+      "title": "OPTOMA HD142X",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 59999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Optoma",
+      "category": {
+        "name": "Projectors and Screens",
+        "bulq_id": 114,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "719192625952",
+      "title": "LG 24LM520S-WU LED H",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "LG",
+      "category": {
+        "name": "TVs",
+        "bulq_id": 225,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre64773/projectors-and-screens-tvs-optoma-lg.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Used & Working"
+    ],
+    "category": [
+      "TVs",
+      "Projectors and Screens"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=TVs&category%5B%5D=Projectors+and+Screens&condition%5B%5D=Used+%26+Working&lot_size%5B%5D=Pallet",
+  "name": "PTRE64773",
+  "path": "/detail/ptre64773/projectors-and-screens-tvs-optoma-lg",
+  "percent_off_msrp": "79%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287784/photo/bulq_full/FRONTVIEW-1746058838251.jpg20250501-38459-1cofhjn?1746059019",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287784/photo/bulq_full/FRONTVIEW-1746058838251.jpg20250501-38459-1cofhjn?1746059019",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287785/photo/bulq_full/SEALEDVIEW-1746058838251.jpg20250501-41891-115draz?1746059021"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287784/photo/thumb/FRONTVIEW-1746058838251.jpg20250501-38459-1cofhjn?1746059019",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287785/photo/thumb/SEALEDVIEW-1746058838251.jpg20250501-41891-115draz?1746059021"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287784/photo/two_fifty/FRONTVIEW-1746058838251.jpg20250501-38459-1cofhjn?1746059019",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287785/photo/two_fifty/SEALEDVIEW-1746058838251.jpg20250501-41891-115draz?1746059021"
+    ]
+  },
+  "total_starred_lots": 2,
+  "total_watchers": 1,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Projectors and Screens, TVs - Optoma, LG - Orig. Retail $740",
+  "short_title": "Projectors and Screens, TVs - Optoma, LG",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Optoma",
+        "percent": "81.081921133003594691748425633125",
+        "total_cents": 59999,
+        "total": "$600"
+      },
+      {
+        "name": "LG",
+        "percent": "18.918078866996405308251574366875",
+        "total_cents": 13999,
+        "total": "$140"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Optoma",
+        "percent": "50.0",
+        "total": "1"
+      },
+      {
+        "name": "LG",
+        "percent": "50.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Projectors and Screens",
+        "percent": "81.081921133003594691748425633125",
+        "total_cents": 59999,
+        "total": "$600"
+      },
+      {
+        "name": "TVs",
+        "percent": "18.918078866996405308251574366875",
+        "total_cents": 13999,
+        "total": "$140"
+      }
+    ],
+    "qty": [
+      {
+        "name": "TVs",
+        "percent": "50.0",
+        "total": "1"
+      },
+      {
+        "name": "Projectors and Screens",
+        "percent": "50.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "796435812508",
+        "title": "OPTOMA HD142X",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Optoma",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "719192625952",
+        "title": "LG 24LM520S-WU LED H",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "TVs",
+          "bulq_id": 225,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "719192625952",
+        "title": "LG 24LM520S-WU LED H",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "TVs",
+          "bulq_id": 225,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "796435812508",
+        "title": "OPTOMA HD142X",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 59999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Optoma",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 2,
+  "updated_at": "2025-05-20T14:35:13.057Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 52,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
