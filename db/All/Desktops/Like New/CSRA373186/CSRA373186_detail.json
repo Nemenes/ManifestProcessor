@@ -1,0 +1,407 @@
+{
+  "id": 309587,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 31527,
+  "auction": {
+    "auction_id": 305454,
+    "auction_starts_at": "2026-01-15T16:01:17.267Z",
+    "auction_ends_at": "2026-01-20T17:00:00.000Z",
+    "auction_payment_due_at": "2026-01-22T17:00:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 76000,
+    "new_bid_path": "/detail/CSRA373186/?place_bid_form=1",
+    "number_of_bids": 27,
+    "winning_bid_amount_cents": 76000,
+    "reserve_price_cents": 12990,
+    "runner_up_bid_amount_cents": 66000,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 77000,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ke********",
+        "bid_amount_cents": 76000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:37:00.864Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ*******",
+        "bid_amount_cents": 66000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-19T01:04:28.096Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ju*********************",
+        "bid_amount_cents": 65000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-19T01:04:05.822Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ju*********************",
+        "bid_amount_cents": 61000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-19T01:03:57.107Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ*******",
+        "bid_amount_cents": 60000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-19T01:03:57.085Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ju*********************",
+        "bid_amount_cents": 58500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T23:08:33.234Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 54000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T23:08:24.126Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ju*********************",
+        "bid_amount_cents": 53000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-18T23:08:24.104Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 50500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T07:02:59.122Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ*******",
+        "bid_amount_cents": 48850,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T07:02:52.204Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 48600,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-18T07:02:52.188Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ*******",
+        "bid_amount_cents": 23550,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T05:23:10.668Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ig***********",
+        "bid_amount_cents": 23300,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-18T05:23:10.635Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "AJ*******",
+        "bid_amount_cents": 20250,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T20:53:49.013Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ch***************",
+        "bid_amount_cents": 19100,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T15:22:24.087Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Me**************",
+        "bid_amount_cents": 18250,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T02:35:11.854Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 17550,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T02:34:57.078Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Me**************",
+        "bid_amount_cents": 17300,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-17T02:34:57.055Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 17000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T02:34:46.836Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Me**************",
+        "bid_amount_cents": 16750,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-17T02:34:46.820Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 16250,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T02:34:31.237Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Me**************",
+        "bid_amount_cents": 16000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-17T02:34:31.202Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 15750,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-16T15:42:25.501Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 15500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-16T15:42:25.483Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 13750,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-15T23:10:39.232Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 13500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-15T23:10:39.209Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 12990,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-15T16:38:34.885Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ke********",
+      "bid_amount_cents": 76000,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T16:37:00.864Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2026-01-15T16:01:16.990Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 129900,
+  "first_activated_at": "2026-01-15T16:01:16.985Z",
+  "flags": [],
+  "initial_asking_price_cents": 43637,
+  "last_activated_at": "2026-01-15T16:01:16.985Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "195949363214",
+      "title": "IMAC 24\"GRN/8C CPU/8",
+      "msrp_cents": 129900,
+      "extended_msrp_cents": 129900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra373186/desktops-apple.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Desktops"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Desktops&condition%5B%5D=Like+New&lot_size%5B%5D=Case",
+  "name": "CSRA373186",
+  "path": "/detail/csra373186/desktops-apple",
+  "percent_off_msrp": "76%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1325364/photo/bulq_full/CASEGUIDEVIEW-1768229081424.jpg20260112-50595-1uvlbny?1768229093",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325364/photo/bulq_full/CASEGUIDEVIEW-1768229081424.jpg20260112-50595-1uvlbny?1768229093"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325364/photo/thumb/CASEGUIDEVIEW-1768229081424.jpg20260112-50595-1uvlbny?1768229093"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325364/photo/two_fifty/CASEGUIDEVIEW-1768229081424.jpg20260112-50595-1uvlbny?1768229093"
+    ]
+  },
+  "total_starred_lots": 9,
+  "total_watchers": 10,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Desktops - Apple - Orig. Retail $1,299",
+  "short_title": "Desktops - Apple",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total_cents": 129900,
+        "total": "$1,299"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total_cents": 129900,
+        "total": "$1,299"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "195949363214",
+        "title": "IMAC 24\"GRN/8C CPU/8",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 129900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "195949363214",
+        "title": "IMAC 24\"GRN/8C CPU/8",
+        "msrp_cents": 129900,
+        "extended_msrp_cents": 129900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 1,
+  "updated_at": "2026-01-20T20:20:59.810Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 20,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
