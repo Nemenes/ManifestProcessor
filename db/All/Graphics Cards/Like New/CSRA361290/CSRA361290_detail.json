@@ -1,0 +1,449 @@
+{
+  "id": 252041,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 89292,
+  "auction": {
+    "auction_id": 247976,
+    "auction_starts_at": "2025-05-01T15:01:08.903Z",
+    "auction_ends_at": "2025-05-05T15:20:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:20:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 295100,
+    "new_bid_path": "/detail/CSRA361290/?place_bid_form=1",
+    "number_of_bids": 16,
+    "winning_bid_amount_cents": 295100,
+    "reserve_price_cents": 39700,
+    "runner_up_bid_amount_cents": 290100,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 300100,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Fi***********",
+        "bid_amount_cents": 295100,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:15:11.648Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja************",
+        "bid_amount_cents": 290100,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T13:31:49.496Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Na****",
+        "bid_amount_cents": 290000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T13:31:49.431Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja************",
+        "bid_amount_cents": 285000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T12:54:48.033Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pr****************",
+        "bid_amount_cents": 280000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T17:22:33.057Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 275000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T16:03:10.360Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja**********",
+        "bid_amount_cents": 255000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T15:48:55.698Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 250000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T15:47:39.269Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 247500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T15:47:30.047Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja**********",
+        "bid_amount_cents": 245000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T15:47:29.987Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 242500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T04:33:29.573Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pa************",
+        "bid_amount_cents": 240000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T04:33:29.504Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 100500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:20:39.322Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 40700,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T17:58:23.812Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Br*************",
+        "bid_amount_cents": 40200,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T17:58:23.753Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sc**********",
+        "bid_amount_cents": 39700,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T15:43:59.873Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Fi***********",
+      "bid_amount_cents": 295100,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T15:15:11.648Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-05-01T15:01:08.606Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 396997,
+  "first_activated_at": "2025-05-01T15:01:08.602Z",
+  "flags": [],
+  "initial_asking_price_cents": 105049,
+  "last_activated_at": "2025-05-01T15:01:08.602Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "889523047521",
+      "title": "GV-N5080GAMING OC-16",
+      "msrp_cents": 153999,
+      "extended_msrp_cents": 153999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523048061",
+      "title": "GV-N5080AORUS M-16GD",
+      "msrp_cents": 162999,
+      "extended_msrp_cents": 162999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105870406",
+      "title": "PRIME-RTX5070-O12G",
+      "msrp_cents": 79999,
+      "extended_msrp_cents": 79999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Graphics Cards",
+        "bulq_id": 111,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra361290/graphics-cards-gigabyte-asus.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Graphics Cards"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Graphics+Cards&condition%5B%5D=Like+New&lot_size%5B%5D=Case",
+  "name": "CSRA361290",
+  "path": "/detail/csra361290/graphics-cards-gigabyte-asus",
+  "percent_off_msrp": "78%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287764/photo/bulq_full/CASEGUIDEVIEW-1746053952609.jpg20250430-40469-120ke0f?1746054856",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287764/photo/bulq_full/CASEGUIDEVIEW-1746053952609.jpg20250430-40469-120ke0f?1746054856"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287764/photo/thumb/CASEGUIDEVIEW-1746053952609.jpg20250430-40469-120ke0f?1746054856"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287764/photo/two_fifty/CASEGUIDEVIEW-1746053952609.jpg20250430-40469-120ke0f?1746054856"
+    ]
+  },
+  "total_starred_lots": 14,
+  "total_watchers": 9,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Graphics Cards - GIGABYTE, ASUS - Orig. Retail $3,970",
+  "short_title": "Graphics Cards - GIGABYTE, ASUS",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "GIGABYTE",
+        "percent": "79.84896611309405360745799086643",
+        "total_cents": 316998,
+        "total": "$3,170"
+      },
+      {
+        "name": "ASUS",
+        "percent": "20.15103388690594639254200913357",
+        "total_cents": 79999,
+        "total": "$800"
+      }
+    ],
+    "qty": [
+      {
+        "name": "GIGABYTE",
+        "percent": "66.666666666666666666666666666667",
+        "total": "2"
+      },
+      {
+        "name": "ASUS",
+        "percent": "33.333333333333333333333333333333",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Graphics Cards",
+        "percent": "100.0",
+        "total_cents": 396997,
+        "total": "$3,970"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Graphics Cards",
+        "percent": "100.0",
+        "total": "3"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "889523048061",
+        "title": "GV-N5080AORUS M-16GD",
+        "msrp_cents": 162999,
+        "extended_msrp_cents": 162999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523047521",
+        "title": "GV-N5080GAMING OC-16",
+        "msrp_cents": 153999,
+        "extended_msrp_cents": 153999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105870406",
+        "title": "PRIME-RTX5070-O12G",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "197105870406",
+        "title": "PRIME-RTX5070-O12G",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523048061",
+        "title": "GV-N5080AORUS M-16GD",
+        "msrp_cents": 162999,
+        "extended_msrp_cents": 162999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523047521",
+        "title": "GV-N5080GAMING OC-16",
+        "msrp_cents": 153999,
+        "extended_msrp_cents": 153999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Graphics Cards",
+          "bulq_id": 111,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 3,
+  "updated_at": "2025-05-05T15:50:54.053Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 18,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
