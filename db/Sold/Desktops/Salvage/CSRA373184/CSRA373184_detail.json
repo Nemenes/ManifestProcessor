@@ -1,0 +1,353 @@
+{
+  "id": 309564,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 35035,
+  "auction": {
+    "auction_id": 305431,
+    "auction_starts_at": "2026-01-15T16:01:07.808Z",
+    "auction_ends_at": "2026-01-20T16:55:00.000Z",
+    "auction_payment_due_at": "2026-01-22T16:55:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 66600,
+    "new_bid_path": "/detail/CSRA373184/?place_bid_form=1",
+    "number_of_bids": 10,
+    "winning_bid_amount_cents": 66600,
+    "reserve_price_cents": 25500,
+    "runner_up_bid_amount_cents": 63100,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 67600,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ja************",
+        "bid_amount_cents": 66600,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:52:55.844Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 63100,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:52:49.725Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja************",
+        "bid_amount_cents": 62100,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T16:52:49.678Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 58100,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T16:52:43.430Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja************",
+        "bid_amount_cents": 57100,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T16:52:43.412Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 56000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T09:55:43.484Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mi*************",
+        "bid_amount_cents": 51700,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T09:55:33.835Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 51200,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T09:55:33.825Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Mi*************",
+        "bid_amount_cents": 39200,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-19T17:45:01.476Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Re***************",
+        "bid_amount_cents": 25500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-18T07:01:44.017Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ja************",
+      "bid_amount_cents": 66600,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-20T16:52:55.844Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-xs",
+  "condition_detail": {
+    "title": "Salvage",
+    "description": {
+      "functionality": "Not functional and usually can only be used for parts. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Not functional and usually can only be used for parts. Items contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "xs",
+    "icons": {
+      "base": "/assets/conditions/icon-xs-ec8db5f0e19c5ff54b2a26c8f447b31dea7536cfb6a86f25e56261b0bb3d0b91.png",
+      "double": "/assets/conditions/icon-xs@2x-6b6dd13aa5ee2b9e89bb682612b844140fe36d6d9ef66bd9bcef15699a8371ad.png",
+      "triple": "/assets/conditions/icon-xs@3x-7aa92449b1c28233c7c22a98c227f2f106c7812064e284398707262f1f32156c.png"
+    }
+  },
+  "created_at": "2026-01-15T16:01:07.547Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 254998,
+  "first_activated_at": "2026-01-15T16:01:07.542Z",
+  "flags": [],
+  "initial_asking_price_cents": 48492,
+  "last_activated_at": "2026-01-15T16:01:07.542Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "198990180427",
+      "title": "HP-AIO OSX-CP-32-U7-",
+      "msrp_cents": 169999,
+      "extended_msrp_cents": 169999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HP",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196803538526",
+      "title": "LENOVO - DT - IC MIN",
+      "msrp_cents": 84999,
+      "extended_msrp_cents": 84999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra373184/desktops-lenovo-hp.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Salvage"
+    ],
+    "category": [
+      "Desktops"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Desktops&condition%5B%5D=Salvage&lot_size%5B%5D=Case",
+  "name": "CSRA373184",
+  "path": "/detail/csra373184/desktops-lenovo-hp",
+  "percent_off_msrp": "86%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1325353/photo/bulq_full/CASEGUIDEVIEW-1768227562636.jpg20260112-47974-lj47a3?1768227628",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325353/photo/bulq_full/CASEGUIDEVIEW-1768227562636.jpg20260112-47974-lj47a3?1768227628"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325353/photo/thumb/CASEGUIDEVIEW-1768227562636.jpg20260112-47974-lj47a3?1768227628"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1325353/photo/two_fifty/CASEGUIDEVIEW-1768227562636.jpg20260112-47974-lj47a3?1768227628"
+    ]
+  },
+  "total_starred_lots": 4,
+  "total_watchers": 3,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Desktops - Lenovo, HP - Orig. Retail $2,550",
+  "short_title": "Desktops - Lenovo, HP",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "HP",
+        "percent": "66.666797386646169773880579455525",
+        "total_cents": 169999,
+        "total": "$1,700"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "33.333202613353830226119420544475",
+        "total_cents": 84999,
+        "total": "$850"
+      }
+    ],
+    "qty": [
+      {
+        "name": "HP",
+        "percent": "50.0",
+        "total": "1"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "50.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total_cents": 254998,
+        "total": "$2,550"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Desktops",
+        "percent": "100.0",
+        "total": "2"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "198990180427",
+        "title": "HP-AIO OSX-CP-32-U7-",
+        "msrp_cents": 169999,
+        "extended_msrp_cents": 169999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196803538526",
+        "title": "LENOVO - DT - IC MIN",
+        "msrp_cents": 84999,
+        "extended_msrp_cents": 84999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "196803538526",
+        "title": "LENOVO - DT - IC MIN",
+        "msrp_cents": 84999,
+        "extended_msrp_cents": 84999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "198990180427",
+        "title": "HP-AIO OSX-CP-32-U7-",
+        "msrp_cents": 169999,
+        "extended_msrp_cents": 169999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 2,
+  "updated_at": "2026-01-20T16:55:14.761Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 29,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
