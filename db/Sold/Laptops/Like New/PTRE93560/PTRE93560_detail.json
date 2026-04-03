@@ -1,0 +1,1793 @@
+{
+  "id": 252055,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 1203456,
+  "auction": {
+    "auction_id": 247990,
+    "auction_starts_at": "2025-05-01T15:01:15.028Z",
+    "auction_ends_at": "2025-05-05T15:15:00.000Z",
+    "auction_payment_due_at": "2025-05-07T15:15:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 1460699,
+    "new_bid_path": "/detail/PTRE93560/?place_bid_form=1",
+    "number_of_bids": 23,
+    "winning_bid_amount_cents": 1460699,
+    "reserve_price_cents": 414288,
+    "runner_up_bid_amount_cents": 1439900,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 1470699,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ye*************",
+        "bid_amount_cents": 1460699,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:08:23.604Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1439900,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-05T15:08:14.055Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ye*************",
+        "bid_amount_cents": 1429900,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-05T15:08:13.997Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1395000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T01:45:56.964Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 1369600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T01:44:47.948Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1359600,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T01:44:37.042Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 1355000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T01:44:36.970Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1325000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-04T01:44:27.561Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 1315000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-04T01:44:27.486Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1285000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T20:36:51.558Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 1265600,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T14:38:31.451Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1245000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-02T14:38:20.236Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 1235000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-02T14:38:20.182Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1209900,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T20:48:43.361Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ph********",
+        "bid_amount_cents": 1060699,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T20:48:32.263Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 1050699,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T20:48:32.193Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ph********",
+        "bid_amount_cents": 909699,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T20:47:53.364Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "La**********",
+        "bid_amount_cents": 585000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:59:30.719Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er***********",
+        "bid_amount_cents": 565500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T19:41:26.354Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 555000,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:04:45.881Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ma**************",
+        "bid_amount_cents": 550000,
+        "bid_type": "user_bid",
+        "created_at": "2025-05-01T18:04:45.757Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 454900,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T17:49:19.639Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ye*************",
+        "bid_amount_cents": 414288,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T15:48:45.351Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Er*********",
+        "bid_amount_cents": 565500,
+        "bid_type": "system_bid",
+        "created_at": "2025-05-01T18:31:17.396Z",
+        "deleted_at": "2025-05-01T19:27:03.862Z"
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ye*************",
+      "bid_amount_cents": 1460699,
+      "bid_type": "system_bid",
+      "created_at": "2025-05-05T15:08:23.604Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-rab",
+  "condition_detail": {
+    "title": "Like New",
+    "description": {
+      "functionality": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included.",
+      "appearance": "Will show signs of light use.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "short_description": "Fully functional. Will show signs of light use. Accessories, cords, remotes/controllers, removable components, chargers, and manuals may not be included. Original packaging is not guaranteed.",
+    "code": "rab",
+    "icons": {
+      "base": "/assets/conditions/icon-rab-4b8e77fea95c9c07accfc399520542dc8bb2e415c40fb75f4684e24255022721.png",
+      "double": "/assets/conditions/icon-rab@2x-c30602d13b85c68631cba5adc6b20aff0a00097339cb0e4db1c20e7118e0bb18.png",
+      "triple": "/assets/conditions/icon-rab@3x-5a84d5f46a8408e5e61758586444ba49f7bcccbd6445ca6e57be06962bcc0b62.png"
+    }
+  },
+  "created_at": "2025-05-01T15:01:14.752Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 5178579,
+  "first_activated_at": "2025-05-01T15:01:14.742Z",
+  "flags": [],
+  "initial_asking_price_cents": 1665683,
+  "last_activated_at": "2025-05-01T15:01:14.742Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "190198677273",
+      "title": "MBP 15.4 SL/2.2GHZ/1",
+      "msrp_cents": 239999,
+      "extended_msrp_cents": 479998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190198705440",
+      "title": "MBA 13.3 SG/1.6GHZ/8",
+      "msrp_cents": 119999,
+      "extended_msrp_cents": 119999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199522107",
+      "title": "MBP 13.3 SG/1.4GHZ Q",
+      "msrp_cents": 144999,
+      "extended_msrp_cents": 144999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252048955",
+      "title": "MBA 13.3 M1 8C/7C GP",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252049013",
+      "title": "MBA 13.3 M1 8C/7C GP",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252048986",
+      "title": "MBA 13.3 M1 8C/7C GP",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252166857",
+      "title": "MBP 13.3 SLV/8C CPU/",
+      "msrp_cents": 129999,
+      "extended_msrp_cents": 129999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252547298",
+      "title": "MBP 16.2 SL/16C GPU/",
+      "msrp_cents": 249900,
+      "extended_msrp_cents": 249900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064899150",
+      "title": "GSRF MBP 13.3 SG/2.0",
+      "msrp_cents": 179999,
+      "extended_msrp_cents": 179999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065154494",
+      "title": "GSRF MBP 13.3 SG/2.3",
+      "msrp_cents": 199999,
+      "extended_msrp_cents": 199999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064896159",
+      "title": "GSRF 16\" MACBOOK PRO",
+      "msrp_cents": 109999,
+      "extended_msrp_cents": 109999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064896173",
+      "title": "GSRF 16\" MACBOOK PRO",
+      "msrp_cents": 129999,
+      "extended_msrp_cents": 259998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194253083238",
+      "title": "MBA 13.6 M2 8C/10C G",
+      "msrp_cents": 109900,
+      "extended_msrp_cents": 109900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064901303",
+      "title": "GSRF MBA 13.3 SPACE",
+      "msrp_cents": 94999,
+      "extended_msrp_cents": 94999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065301942",
+      "title": "GSRF MB AIR 13.3/1.8",
+      "msrp_cents": 99900,
+      "extended_msrp_cents": 599400,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065302024",
+      "title": "GSRF MBP 13.3 SILVER",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 149999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065302000",
+      "title": "GSRF MBP 13.3 SPACE",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 299998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065301980",
+      "title": "GSRF MB AIR 13.3/1.8",
+      "msrp_cents": 119900,
+      "extended_msrp_cents": 239800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065301997",
+      "title": "GSRF MBP 13.3 SG/3.1",
+      "msrp_cents": 179999,
+      "extended_msrp_cents": 179999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065442812",
+      "title": "GSRF MBP 13.3 SL/2.3",
+      "msrp_cents": 199999,
+      "extended_msrp_cents": 199999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065502264",
+      "title": "GSRF MBA 13.6\" 8GB/2",
+      "msrp_cents": 100000,
+      "extended_msrp_cents": 100000,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065442300",
+      "title": "GSRF MBP 16.2 SG/16C",
+      "msrp_cents": 100000,
+      "extended_msrp_cents": 100000,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065302185",
+      "title": "GSRF MB 12.0 GOLD/1.",
+      "msrp_cents": 129999,
+      "extended_msrp_cents": 259998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065346158",
+      "title": "MBP 14 M3 PRO 11C/14",
+      "msrp_cents": 199900,
+      "extended_msrp_cents": 199900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949126055",
+      "title": "MBA 13.6 M3 8C/8C GP",
+      "msrp_cents": 109900,
+      "extended_msrp_cents": 109900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065681198",
+      "title": "GSRF MBP 16 SL/12C/1",
+      "msrp_cents": 249900,
+      "extended_msrp_cents": 249900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065987405",
+      "title": "GSRF MBA 13.6 M3 8C/",
+      "msrp_cents": 109900,
+      "extended_msrp_cents": 109900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptre93560/laptops-apple.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Like New"
+    ],
+    "category": [
+      "Laptops"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Laptops&condition%5B%5D=Like+New&lot_size%5B%5D=Pallet",
+  "name": "PTRE93560",
+  "path": "/detail/ptre93560/laptops-apple",
+  "percent_off_msrp": "77%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1287770/photo/bulq_full/FRONTVIEW-1746055591906.jpg20250430-40831-17xc1md?1746055810",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287770/photo/bulq_full/FRONTVIEW-1746055591906.jpg20250430-40831-17xc1md?1746055810",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287771/photo/bulq_full/SEALEDVIEW-1746055591906.jpg20250430-37673-1g7dpn3?1746055811"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287770/photo/thumb/FRONTVIEW-1746055591906.jpg20250430-40831-17xc1md?1746055810",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287771/photo/thumb/SEALEDVIEW-1746055591906.jpg20250430-37673-1g7dpn3?1746055811"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287770/photo/two_fifty/FRONTVIEW-1746055591906.jpg20250430-40831-17xc1md?1746055810",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1287771/photo/two_fifty/SEALEDVIEW-1746055591906.jpg20250430-37673-1g7dpn3?1746055811"
+    ]
+  },
+  "total_starred_lots": 20,
+  "total_watchers": 6,
+  "payment_status": "payment_partially_refunded",
+  "status": "sold",
+  "title": "Laptops - Apple - Orig. Retail $51,786",
+  "short_title": "Laptops - Apple",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total_cents": 5178579,
+        "total": "$51,786"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total": "37"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Laptops",
+        "percent": "100.0",
+        "total_cents": 5178579,
+        "total": "$51,786"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Laptops",
+        "percent": "100.0",
+        "total": "37"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "400065301942",
+        "title": "GSRF MB AIR 13.3/1.8",
+        "msrp_cents": 99900,
+        "extended_msrp_cents": 599400,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198677273",
+        "title": "MBP 15.4 SL/2.2GHZ/1",
+        "msrp_cents": 239999,
+        "extended_msrp_cents": 479998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065302000",
+        "title": "GSRF MBP 13.3 SPACE",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 299998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064896173",
+        "title": "GSRF 16\" MACBOOK PRO",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 259998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065302185",
+        "title": "GSRF MB 12.0 GOLD/1.",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 259998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065681198",
+        "title": "GSRF MBP 16 SL/12C/1",
+        "msrp_cents": 249900,
+        "extended_msrp_cents": 249900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252547298",
+        "title": "MBP 16.2 SL/16C GPU/",
+        "msrp_cents": 249900,
+        "extended_msrp_cents": 249900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065301980",
+        "title": "GSRF MB AIR 13.3/1.8",
+        "msrp_cents": 119900,
+        "extended_msrp_cents": 239800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065154494",
+        "title": "GSRF MBP 13.3 SG/2.3",
+        "msrp_cents": 199999,
+        "extended_msrp_cents": 199999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065442812",
+        "title": "GSRF MBP 13.3 SL/2.3",
+        "msrp_cents": 199999,
+        "extended_msrp_cents": 199999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065346158",
+        "title": "MBP 14 M3 PRO 11C/14",
+        "msrp_cents": 199900,
+        "extended_msrp_cents": 199900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065301997",
+        "title": "GSRF MBP 13.3 SG/3.1",
+        "msrp_cents": 179999,
+        "extended_msrp_cents": 179999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064899150",
+        "title": "GSRF MBP 13.3 SG/2.0",
+        "msrp_cents": 179999,
+        "extended_msrp_cents": 179999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065302024",
+        "title": "GSRF MBP 13.3 SILVER",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199522107",
+        "title": "MBP 13.3 SG/1.4GHZ Q",
+        "msrp_cents": 144999,
+        "extended_msrp_cents": 144999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252166857",
+        "title": "MBP 13.3 SLV/8C CPU/",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 129999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198705440",
+        "title": "MBA 13.3 SG/1.6GHZ/8",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064896159",
+        "title": "GSRF 16\" MACBOOK PRO",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 109999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253083238",
+        "title": "MBA 13.6 M2 8C/10C G",
+        "msrp_cents": 109900,
+        "extended_msrp_cents": 109900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949126055",
+        "title": "MBA 13.6 M3 8C/8C GP",
+        "msrp_cents": 109900,
+        "extended_msrp_cents": 109900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065987405",
+        "title": "GSRF MBA 13.6 M3 8C/",
+        "msrp_cents": 109900,
+        "extended_msrp_cents": 109900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065502264",
+        "title": "GSRF MBA 13.6\" 8GB/2",
+        "msrp_cents": 100000,
+        "extended_msrp_cents": 100000,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065442300",
+        "title": "GSRF MBP 16.2 SG/16C",
+        "msrp_cents": 100000,
+        "extended_msrp_cents": 100000,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252048986",
+        "title": "MBA 13.3 M1 8C/7C GP",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252049013",
+        "title": "MBA 13.3 M1 8C/7C GP",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252048955",
+        "title": "MBA 13.3 M1 8C/7C GP",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064901303",
+        "title": "GSRF MBA 13.3 SPACE",
+        "msrp_cents": 94999,
+        "extended_msrp_cents": 94999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "400065301942",
+        "title": "GSRF MB AIR 13.3/1.8",
+        "msrp_cents": 99900,
+        "extended_msrp_cents": 599400,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198677273",
+        "title": "MBP 15.4 SL/2.2GHZ/1",
+        "msrp_cents": 239999,
+        "extended_msrp_cents": 479998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065302185",
+        "title": "GSRF MB 12.0 GOLD/1.",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 259998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065301980",
+        "title": "GSRF MB AIR 13.3/1.8",
+        "msrp_cents": 119900,
+        "extended_msrp_cents": 239800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065302000",
+        "title": "GSRF MBP 13.3 SPACE",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 299998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064896173",
+        "title": "GSRF 16\" MACBOOK PRO",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 259998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198705440",
+        "title": "MBA 13.3 SG/1.6GHZ/8",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199522107",
+        "title": "MBP 13.3 SG/1.4GHZ Q",
+        "msrp_cents": 144999,
+        "extended_msrp_cents": 144999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252048955",
+        "title": "MBA 13.3 M1 8C/7C GP",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252049013",
+        "title": "MBA 13.3 M1 8C/7C GP",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252048986",
+        "title": "MBA 13.3 M1 8C/7C GP",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252166857",
+        "title": "MBP 13.3 SLV/8C CPU/",
+        "msrp_cents": 129999,
+        "extended_msrp_cents": 129999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252547298",
+        "title": "MBP 16.2 SL/16C GPU/",
+        "msrp_cents": 249900,
+        "extended_msrp_cents": 249900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064899150",
+        "title": "GSRF MBP 13.3 SG/2.0",
+        "msrp_cents": 179999,
+        "extended_msrp_cents": 179999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065154494",
+        "title": "GSRF MBP 13.3 SG/2.3",
+        "msrp_cents": 199999,
+        "extended_msrp_cents": 199999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064896159",
+        "title": "GSRF 16\" MACBOOK PRO",
+        "msrp_cents": 109999,
+        "extended_msrp_cents": 109999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194253083238",
+        "title": "MBA 13.6 M2 8C/10C G",
+        "msrp_cents": 109900,
+        "extended_msrp_cents": 109900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064901303",
+        "title": "GSRF MBA 13.3 SPACE",
+        "msrp_cents": 94999,
+        "extended_msrp_cents": 94999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065302024",
+        "title": "GSRF MBP 13.3 SILVER",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065301997",
+        "title": "GSRF MBP 13.3 SG/3.1",
+        "msrp_cents": 179999,
+        "extended_msrp_cents": 179999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065442812",
+        "title": "GSRF MBP 13.3 SL/2.3",
+        "msrp_cents": 199999,
+        "extended_msrp_cents": 199999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065502264",
+        "title": "GSRF MBA 13.6\" 8GB/2",
+        "msrp_cents": 100000,
+        "extended_msrp_cents": 100000,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065442300",
+        "title": "GSRF MBP 16.2 SG/16C",
+        "msrp_cents": 100000,
+        "extended_msrp_cents": 100000,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065346158",
+        "title": "MBP 14 M3 PRO 11C/14",
+        "msrp_cents": 199900,
+        "extended_msrp_cents": 199900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949126055",
+        "title": "MBA 13.6 M3 8C/8C GP",
+        "msrp_cents": 109900,
+        "extended_msrp_cents": 109900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065681198",
+        "title": "GSRF MBP 16 SL/12C/1",
+        "msrp_cents": 249900,
+        "extended_msrp_cents": 249900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065987405",
+        "title": "GSRF MBA 13.6 M3 8C/",
+        "msrp_cents": 109900,
+        "extended_msrp_cents": 109900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 37,
+  "updated_at": "2025-05-07T08:55:24.817Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 160,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
