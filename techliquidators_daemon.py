@@ -40,6 +40,9 @@ ID_LIST_JSON = ROOT / "id_list.json"
 PROCESSED_IDS_FILE = ROOT / "processed_ids.txt"
 FAILED_IDS_FILE = ROOT / "failed_ids.txt"
 MISSING_IDS_FILE = ROOT / "missing_ids.txt"
+ID_COMPLETE_FILE = Path("id_complete.txt")
+ID_COMPLETE_REPO_PATH = "id_complete.txt"
+ID_COMPLETE_CLEAN_SENTINEL = Path(".id_complete_cleanup.done")
 HISTORY_DIR = ROOT / "History_All_JSON"
 ALL_DIR = HISTORY_DIR / "All"
 LIVE_DIR = HISTORY_DIR / "Live"
@@ -452,6 +455,33 @@ def github_get_file(path: str):
     return None
 
 
+def github_upsert_file(path: str, content_bytes: bytes, message: str) -> bool:
+    token = GITHUB_TOKEN.strip()
+    repo = GITHUB_REPO.strip()
+    if not token or not repo:
+        return False
+    url = github_api_url(path)
+    headers = {
+        "Authorization": f"token {token}",
+        "Accept": "application/vnd.github+json",
+    }
+    payload = {
+        "message": message,
+        "content": base64.b64encode(content_bytes).decode(),
+    }
+    if DEFAULT_BRANCH:
+        payload["branch"] = DEFAULT_BRANCH
+    existing = github_get_file(path)
+    if existing and isinstance(existing, dict) and existing.get("sha"):
+        payload["sha"] = existing["sha"]
+    r = requests.put(url, headers=headers, json=payload, timeout=60)
+    if r.status_code in (200, 201):
+        print(f"[GITHUB] upserted {path}")
+        return True
+    print(f"[GITHUB] failed {path}: {r.status_code}")
+    return False
+
+
 def github_put_file(path: str, content_bytes: bytes, message: str) -> bool:
     token = GITHUB_TOKEN.strip()
     repo = GITHUB_REPO.strip()
@@ -477,6 +507,117 @@ def github_put_file(path: str, content_bytes: bytes, message: str) -> bool:
         return True
     print(f"[GITHUB] failed {path}: {r.status_code}")
     return False
+
+
+def update_id_complete_file(new_ids: set[str], url_lookup: dict[str, str]) -> None:
+    """
+    Merge remote/local id_complete.txt with provided IDs+URLs and push update.
+    Only lines with both ID and URL are kept.
+    """
+    if not new_ids and not url_lookup:
+        return
+    existing_remote = github_get_file(ID_COMPLETE_REPO_PATH)
+    remote_text = ""
+    if existing_remote and "content" in existing_remote:
+        try:
+            remote_text = base64.b64decode(existing_remote["content"]).decode("utf-8", errors="replace")
+        except Exception:
+            remote_text = ""
+
+    def _collect(lines: str, out: dict[str, str]) -> None:
+        for line in lines.splitlines():
+            if "|" not in line:
+                continue
+            left, right = line.split("|", 1)
+            lid = left.strip().upper()
+            url = right.strip()
+            if not lid or not url:
+                continue
+            if lid not in out or not out[lid]:
+                out[lid] = url
+
+    merged: dict[str, str] = {}
+    _collect(remote_text, merged)
+    if ID_COMPLETE_FILE.exists():
+        _collect(ID_COMPLETE_FILE.read_text(encoding="utf-8"), merged)
+    for lid in new_ids:
+        lid = lid.strip().upper()
+        if not lid:
+            continue
+        url = url_lookup.get(lid, "")
+        if not url:
+            continue
+        if lid not in merged or not merged[lid]:
+            merged[lid] = url
+
+    if not merged:
+        return
+    content = "\n".join(f"{k} | {v}" for k, v in sorted(merged.items())) + "\n"
+    if github_upsert_file(ID_COMPLETE_REPO_PATH, content.encode("utf-8"), message="update id_complete.txt"):
+        _atomic_write_text(ID_COMPLETE_FILE, content, encoding="utf-8")
+
+
+def cleanup_id_complete_once(url_lookup: dict[str, str]) -> None:
+    """
+    One-time cleanup: strip any lines that are not ID | URL.
+    Leaves a sentinel file to avoid re-running.
+    """
+    if ID_COMPLETE_CLEAN_SENTINEL.exists():
+        return
+    # Collect from remote and local, keep only valid pairs.
+    data: dict[str, str] = {}
+
+    remote = github_get_file(ID_COMPLETE_REPO_PATH)
+    sha = None
+    remote_text = ""
+    if remote and "content" in remote:
+        sha = remote.get("sha")
+        try:
+            remote_text = base64.b64decode(remote["content"]).decode("utf-8", errors="replace")
+        except Exception:
+            remote_text = ""
+
+    def _collect(text: str) -> None:
+        for line in text.splitlines():
+            if "|" not in line:
+                continue
+            left, right = line.split("|", 1)
+            lid = left.strip().upper()
+            url = right.strip()
+            if lid and url:
+                if lid not in data or not data[lid]:
+                    data[lid] = url
+
+    _collect(remote_text)
+    if ID_COMPLETE_FILE.exists():
+        _collect(ID_COMPLETE_FILE.read_text(encoding="utf-8"))
+    for lid, url in url_lookup.items():
+        if lid and url and (lid not in data or not data[lid]):
+            data[lid] = url
+
+    content = "\n".join(f"{k} | {v}" for k, v in sorted(data.items()))
+    if content:
+        content += "\n"
+        payload = {
+            "message": "one-time cleanup id_complete.txt (ID | URL only)",
+            "content": base64.b64encode(content.encode()).decode(),
+        }
+        if sha:
+            payload["sha"] = sha
+        if DEFAULT_BRANCH:
+            payload["branch"] = DEFAULT_BRANCH
+        url = github_api_url(ID_COMPLETE_REPO_PATH)
+        headers = {
+            "Authorization": f"token {GITHUB_TOKEN}",
+            "Accept": "application/vnd.github+json",
+        }
+        r = requests.put(url, headers=headers, json=payload, timeout=60)
+        if r.status_code in (200, 201):
+            _atomic_write_text(ID_COMPLETE_FILE, content, encoding="utf-8")
+            ID_COMPLETE_CLEAN_SENTINEL.write_text("done\n", encoding="utf-8")
+            print("[ID_COMPLETE] one-time cleanup applied")
+        else:
+            print(f"[ID_COMPLETE] cleanup push failed: {r.status_code}")
 
 
 def sync_db_to_github() -> None:
@@ -779,9 +920,12 @@ def run_loop(args: argparse.Namespace) -> int:
     prime_session(sess, timeout_s=args.timeout)
 
     processed_ids = load_processed_ids()
+    url_map: dict[str, str] = load_processed_map(PROCESSED_IDS_FILE)
+    cleanup_id_complete_once(url_map)
+    _append_id_set(ID_COMPLETE_FILE, processed_ids)
+    update_id_complete_file(processed_ids, url_map)
     failed_ids = _load_id_set(FAILED_IDS_FILE)
     missing_ids = _load_id_set(MISSING_IDS_FILE)
-    url_map: dict[str, str] = {}
     base_interval = args.scan_interval_s
 
     while True:
@@ -913,6 +1057,8 @@ def run_loop(args: argparse.Namespace) -> int:
 
         if processed_this_cycle:
             processed_ids |= processed_this_cycle
+            _append_id_set(ID_COMPLETE_FILE, processed_this_cycle)
+            update_id_complete_file(processed_this_cycle, url_map)
 
         print(f"\n[DETAIL] completed {total_queue} IDs")
         print("[STATE] All details fetched. Entering idle until next scan.")
