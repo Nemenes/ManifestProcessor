@@ -1,0 +1,1177 @@
+{
+  "id": 310130,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 112407,
+  "auction": {
+    "auction_id": 305997,
+    "auction_starts_at": "2026-01-16T16:41:52.924Z",
+    "auction_ends_at": "2026-01-21T16:26:47.151Z",
+    "auction_payment_due_at": "2026-01-23T16:20:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 189000,
+    "new_bid_path": "/detail/CSRA397356/?place_bid_form=1",
+    "number_of_bids": 29,
+    "winning_bid_amount_cents": 189000,
+    "reserve_price_cents": 47703,
+    "runner_up_bid_amount_cents": 186500,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 3000,
+    "current_minimum_bid_cents": 191500,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 189000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:21:47.187Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 186500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:21:47.171Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 184000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:21:17.177Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 181500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:20:17.385Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 179000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:20:04.990Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 176500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:20:04.974Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 172400,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:19:54.202Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 169900,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:19:54.192Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 155000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:18:46.795Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 152500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:17:45.619Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 150000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:17:27.477Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 142500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:17:21.839Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 140000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:17:21.822Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 132500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:17:15.953Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 130000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T16:17:15.935Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 122500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:11:43.384Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 107500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T16:04:32.469Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 100900,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T04:30:14.349Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 98500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T04:30:06.391Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 97500,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T04:30:06.376Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 87000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T04:29:49.864Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 86000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T04:29:49.853Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 76000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-21T04:29:41.287Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 75000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-21T04:29:41.268Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Sa****************",
+        "bid_amount_cents": 61000,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T23:45:22.139Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "EM********",
+        "bid_amount_cents": 56500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T20:14:34.010Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 50500,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-20T19:35:26.202Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "xu****",
+        "bid_amount_cents": 50000,
+        "bid_type": "user_bid",
+        "created_at": "2026-01-20T19:35:26.174Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Za***************",
+        "bid_amount_cents": 47703,
+        "bid_type": "system_bid",
+        "created_at": "2026-01-17T08:05:35.720Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Sa****************",
+      "bid_amount_cents": 189000,
+      "bid_type": "system_bid",
+      "created_at": "2026-01-21T16:21:47.187Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-cs",
+  "condition_detail": {
+    "title": "Used & Working",
+    "description": {
+      "functionality": "Main component has passed basic functionality tests which include: Wi-Fi, Bluetooth, camera (front and default), video, USB, battery charge, screens, buttons, microphones and speakers. Accessories, cables, remotes/controllers, removable components, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Items contain varying degrees of cosmetic wear. Main component has passed basic functionality tests. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "cs",
+    "icons": {
+      "base": "/assets/conditions/icon-cs-1bb575cb98fe5c34c960cf19e441ed01e9bbaebac74f296ce36498f702d7dda5.png",
+      "double": "/assets/conditions/icon-cs@2x-5e37eeb5b244ae41ba59f8b3cff23a432db2f6a3d66528fe2434c226168017bf.png",
+      "triple": "/assets/conditions/icon-cs@3x-f84cf49a16fa9512cff5f3461c5c6f85735764aa1c4dbaac47b3889618231333.png"
+    }
+  },
+  "created_at": "2026-01-16T16:41:52.654Z",
+  "shipping_cost_cents": 3000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 596282,
+  "first_activated_at": "2026-01-16T16:41:52.646Z",
+  "flags": [],
+  "initial_asking_price_cents": 132244,
+  "last_activated_at": "2026-01-16T16:41:52.646Z",
+  "lot_type": "case",
+  "lot_type_label": "Case",
+  "extended_lot_type_label": "Case",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "190198893277",
+      "title": "APPLE PENCIL (2ND GE",
+      "msrp_cents": 12900,
+      "extended_msrp_cents": 25800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199307001",
+      "title": "SMART KEYBRD IPAD 7T",
+      "msrp_cents": 15900,
+      "extended_msrp_cents": 15900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199599956",
+      "title": "APPLE - MAGIC KEYBOA",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 89991,
+      "quantity": 9,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199568440",
+      "title": "SMART KEYBOARD FOLIO",
+      "msrp_cents": 17900,
+      "extended_msrp_cents": 53700,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "190199600539",
+      "title": "MAGIC KEYBRD FOR 12.",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252432938",
+      "title": "APPLE - MAGIC KEYBOA",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 59994,
+      "quantity": 6,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252433539",
+      "title": "APPLE - MAGIC KEYBOA",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194252439067",
+      "title": "APPLE - MAGIC KEYBOA",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949133626",
+      "title": "APPLE PENCIL (USB-C)",
+      "msrp_cents": 7900,
+      "extended_msrp_cents": 7900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949573040",
+      "title": "APPLE PENCIL PRO",
+      "msrp_cents": 12900,
+      "extended_msrp_cents": 12900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949483165",
+      "title": "MAGIC KEYBOARD IPAD",
+      "msrp_cents": 34900,
+      "extended_msrp_cents": 34900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949484407",
+      "title": "MAGIC KEYBOARD IPAD",
+      "msrp_cents": 34900,
+      "extended_msrp_cents": 139600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195949483783",
+      "title": "MAGIC KEYBOARD IPAD",
+      "msrp_cents": 34900,
+      "extended_msrp_cents": 34900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195950262100",
+      "title": "MAGIC KEYBOARD FOR I",
+      "msrp_cents": 26900,
+      "extended_msrp_cents": 26900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195950745993",
+      "title": "IPAD AIR MAGIC KEYBO",
+      "msrp_cents": 31900,
+      "extended_msrp_cents": 63800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/csra397356/tablet-accessories-apple.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Used & Working"
+    ],
+    "category": [
+      "Tablet Accessories"
+    ],
+    "lot_size": [
+      "Case"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Tablet+Accessories&condition%5B%5D=Used+%26+Working&lot_size%5B%5D=Case",
+  "name": "CSRA397356",
+  "path": "/detail/csra397356/tablet-accessories-apple",
+  "percent_off_msrp": "81%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1326977/photo/bulq_full/CASEGUIDEVIEW-1768575869079.jpg20260116-127608-1pc7jym?1768575940",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "ground",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326977/photo/bulq_full/CASEGUIDEVIEW-1768575869079.jpg20260116-127608-1pc7jym?1768575940"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326977/photo/thumb/CASEGUIDEVIEW-1768575869079.jpg20260116-127608-1pc7jym?1768575940"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1326977/photo/two_fifty/CASEGUIDEVIEW-1768575869079.jpg20260116-127608-1pc7jym?1768575940"
+    ]
+  },
+  "total_starred_lots": 4,
+  "total_watchers": 5,
+  "payment_status": "paid",
+  "status": "sold",
+  "title": "Tablet Accessories - Apple - Orig. Retail $5,963",
+  "short_title": "Tablet Accessories - Apple",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total_cents": 596282,
+        "total": "$5,963"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Apple",
+        "percent": "100.0",
+        "total": "35"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Tablet Accessories",
+        "percent": "100.0",
+        "total_cents": 596282,
+        "total": "$5,963"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Tablet Accessories",
+        "percent": "100.0",
+        "total": "35"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "195949484407",
+        "title": "MAGIC KEYBOARD IPAD",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 139600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199599956",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 89991,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950745993",
+        "title": "IPAD AIR MAGIC KEYBO",
+        "msrp_cents": 31900,
+        "extended_msrp_cents": 63800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252432938",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 59994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199568440",
+        "title": "SMART KEYBOARD FOLIO",
+        "msrp_cents": 17900,
+        "extended_msrp_cents": 53700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949483783",
+        "title": "MAGIC KEYBOARD IPAD",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 34900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949483165",
+        "title": "MAGIC KEYBOARD IPAD",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 34900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950262100",
+        "title": "MAGIC KEYBOARD FOR I",
+        "msrp_cents": 26900,
+        "extended_msrp_cents": 26900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198893277",
+        "title": "APPLE PENCIL (2ND GE",
+        "msrp_cents": 12900,
+        "extended_msrp_cents": 25800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199307001",
+        "title": "SMART KEYBRD IPAD 7T",
+        "msrp_cents": 15900,
+        "extended_msrp_cents": 15900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949573040",
+        "title": "APPLE PENCIL PRO",
+        "msrp_cents": 12900,
+        "extended_msrp_cents": 12900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252439067",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252433539",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199600539",
+        "title": "MAGIC KEYBRD FOR 12.",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949133626",
+        "title": "APPLE PENCIL (USB-C)",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "190199599956",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 89991,
+        "quantity": 9,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252432938",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 59994,
+        "quantity": 6,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949484407",
+        "title": "MAGIC KEYBOARD IPAD",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 139600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199568440",
+        "title": "SMART KEYBOARD FOLIO",
+        "msrp_cents": 17900,
+        "extended_msrp_cents": 53700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950745993",
+        "title": "IPAD AIR MAGIC KEYBO",
+        "msrp_cents": 31900,
+        "extended_msrp_cents": 63800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190198893277",
+        "title": "APPLE PENCIL (2ND GE",
+        "msrp_cents": 12900,
+        "extended_msrp_cents": 25800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195950262100",
+        "title": "MAGIC KEYBOARD FOR I",
+        "msrp_cents": 26900,
+        "extended_msrp_cents": 26900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949483783",
+        "title": "MAGIC KEYBOARD IPAD",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 34900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949483165",
+        "title": "MAGIC KEYBOARD IPAD",
+        "msrp_cents": 34900,
+        "extended_msrp_cents": 34900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949573040",
+        "title": "APPLE PENCIL PRO",
+        "msrp_cents": 12900,
+        "extended_msrp_cents": 12900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195949133626",
+        "title": "APPLE PENCIL (USB-C)",
+        "msrp_cents": 7900,
+        "extended_msrp_cents": 7900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252439067",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194252433539",
+        "title": "APPLE - MAGIC KEYBOA",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199600539",
+        "title": "MAGIC KEYBRD FOR 12.",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "190199307001",
+        "title": "SMART KEYBRD IPAD 7T",
+        "msrp_cents": 15900,
+        "extended_msrp_cents": 15900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 35,
+  "updated_at": "2026-01-21T17:50:45.994Z",
+  "use_calculated_shipping": false,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 46,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
