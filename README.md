@@ -1,19 +1,10 @@
-RUN techliquidators_live_logger.py FIRST
--grabs latest live page data
--runs on loop
--keeps old IDs to let it generate a history of listings
+this only grabs uninspected items
 
-(3/30 THIS GRABS ONLY UNINSPECTED ITEMS)
+can be expanded to multiple sites
 
-RUN grab_all_id_jsons_from_api.py SECOND
--make sure the wayback_listings.txt is in the Older folder
--makes a main ID file in main directory
--roughly categorizes jsons
--old&live jsons in Older/All/_master
--its not frozen, let it run till completion
+the daemon just needs to run on only one pc as it basically hosts this repo and updates the db
 
-You wont need it but there is the chrome extension to scrape all wayback IDs by hand, incase theres new snapshots.
+TODO:
+calculator.py that takes the table of contents file for the db and uses it to generate as many details about each item and pallet ultimately generating a sorted json with these details for the next step
 
-for the most part, the only wayback data we need is in the wayback_listings.txt (uninspected items)
-
-we wont need to scrape wayback after we have the live logger just running 24/7 on something
+leaderboard.py\vps_login_auth.code for temporary interactive ui for the leaderboard to load onto vps, the daemon and calculator (which will eventually merge) is all you need backend wise
