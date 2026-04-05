@@ -1,0 +1,55 @@
+{
+  "auction_id": 321135,
+  "auction_starts_at": "2026-04-03T15:01:48.409Z",
+  "auction_ends_at": "2026-04-07T15:50:00.000Z",
+  "auction_payment_due_at": "2026-04-09T15:50:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 76000,
+  "new_bid_path": "/detail/PTRF92014/?place_bid_form=1",
+  "number_of_bids": 4,
+  "winning_bid_amount_cents": 76000,
+  "reserve_price_cents": 66608,
+  "runner_up_bid_amount_cents": 71100,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 20000,
+  "current_minimum_bid_cents": 77000,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "MU****************",
+      "bid_amount_cents": 76000,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-05T02:51:30.513Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ky*********",
+      "bid_amount_cents": 71100,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-05T02:51:22.717Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "MU****************",
+      "bid_amount_cents": 70100,
+      "bid_type": "user_bid",
+      "created_at": "2026-04-05T02:51:22.698Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ky*********",
+      "bid_amount_cents": 66608,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-04T17:09:29.895Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "MU****************",
+    "bid_amount_cents": 76000,
+    "bid_type": "system_bid",
+    "created_at": "2026-04-05T02:51:30.513Z",
+    "deleted_at": null
+  }
+}
