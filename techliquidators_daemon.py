@@ -43,6 +43,10 @@ MISSING_IDS_FILE = ROOT / "missing_ids.txt"
 ID_COMPLETE_FILE = Path("id_complete.txt")
 ID_COMPLETE_REPO_PATH = "id_complete.txt"
 ID_COMPLETE_CLEAN_SENTINEL = Path(".id_complete_cleanup.done")
+DB_TOC_DIR = Path("db_toc")
+DB_TOC_REPO_DIR = "db_toc"
+DB_TOC_SNAPSHOT_FILE = Path("db_toc.json")
+DB_TOC_SNAPSHOT_REPO_PATH = "db_toc.json"
 HISTORY_DIR = ROOT / "History_All_JSON"
 ALL_DIR = HISTORY_DIR / "All"
 LIVE_DIR = HISTORY_DIR / "Live"
@@ -90,8 +94,12 @@ class RequestState:
 
 SESSION_STATE = RequestState(deque())
 last_db_sync_time = 0.0
+last_db_tree_fetch = 0.0
+github_db_tree_cache: set[str] | None = None
 last_archive_date = None
 changed_files: set[Path] = set()
+db_toc_seen_ids: set[str] = set()
+db_toc_dirty_files: set[Path] = set()
 
 
 @dataclass(frozen=True)
@@ -482,6 +490,413 @@ def github_upsert_file(path: str, content_bytes: bytes, message: str) -> bool:
     return False
 
 
+def fetch_github_db_tree() -> set[str]:
+    """
+    Return set of repo-relative file paths that already exist under the db/ folder on GitHub.
+    Cached briefly to avoid hammering the API.
+    """
+    global last_db_tree_fetch, github_db_tree_cache
+    now = time.time()
+    if github_db_tree_cache is not None and now - last_db_tree_fetch < 300:
+        return github_db_tree_cache
+
+    repo = GITHUB_REPO.strip()
+    token = GITHUB_TOKEN.strip()
+    if not repo or not token:
+        return set()
+    branch = DEFAULT_BRANCH or "main"
+    url = f"https://api.github.com/repos/{repo}/git/trees/{branch}"
+    params = {"recursive": "1"}
+    headers = {
+        "Authorization": f"token {token}",
+        "Accept": "application/vnd.github+json",
+    }
+    r = requests.get(url, headers=headers, params=params, timeout=60)
+    try:
+        if r.status_code != 200:
+            return set()
+        data = r.json()
+        tree = data.get("tree", []) if isinstance(data, dict) else []
+        paths: set[str] = set()
+        for entry in tree:
+            if not isinstance(entry, dict):
+                continue
+            if entry.get("type") != "blob":
+                continue
+            path = entry.get("path", "")
+            if isinstance(path, str) and path.startswith(f"{GITHUB_DB_PATH}/"):
+                paths.add(path)
+        github_db_tree_cache = paths
+        last_db_tree_fetch = now
+        return paths
+    finally:
+        r.close()
+
+
+def _utc_date_str() -> str:
+    return datetime.utcnow().date().isoformat()
+
+
+def _get_numeric(d: Any, *keys: str) -> int | float | None:
+    cur = d
+    for k in keys:
+        if not isinstance(cur, dict):
+            return None
+        cur = cur.get(k)
+    if isinstance(cur, bool):
+        return None
+    if isinstance(cur, (int, float)) and cur == cur:  # NaN-safe
+        return cur
+    return None
+
+
+def _get_db_toc_target_path() -> Path:
+    """
+    Append-only JSONL. Rolls over if today's file gets too large for GitHub contents API.
+    """
+    DB_TOC_DIR.mkdir(parents=True, exist_ok=True)
+    base = DB_TOC_DIR / f"{_utc_date_str()}.jsonl"
+    if not base.exists():
+        return base
+    try:
+        if base.stat().st_size < 800_000:
+            return base
+    except Exception:
+        return base
+
+    part = 2
+    while True:
+        candidate = DB_TOC_DIR / f"{_utc_date_str()}_part{part}.jsonl"
+        if not candidate.exists():
+            return candidate
+        try:
+            if candidate.stat().st_size < 800_000:
+                return candidate
+        except Exception:
+            return candidate
+        part += 1
+
+
+def _load_db_toc_seen_ids_for_today() -> None:
+    """
+    Best-effort: avoids duplicate entries on restart by reading today's local JSONL file(s).
+    """
+    global db_toc_seen_ids
+    if db_toc_seen_ids:
+        return
+    if not DB_TOC_DIR.exists():
+        return
+    today = _utc_date_str()
+    for p in sorted(DB_TOC_DIR.glob(f"{today}*.jsonl")):
+        try:
+            for line in p.read_text(encoding="utf-8", errors="replace").splitlines():
+                try:
+                    obj = json.loads(line)
+                except Exception:
+                    continue
+                if isinstance(obj, dict) and obj.get("type") == "listing":
+                    lid = obj.get("id")
+                    if isinstance(lid, str) and lid.strip():
+                        db_toc_seen_ids.add(lid.strip().upper())
+        except Exception:
+            continue
+
+
+def build_db_toc_record(
+    *,
+    listing_id: str,
+    detail: dict[str, Any],
+    base_dir: Path,
+    live_dir: Path | None,
+    sold_dir: Path | None,
+) -> dict[str, Any]:
+    category = extract_category(detail)
+    condition = extract_condition(detail)
+    active = detail.get("active_auction")
+
+    files: list[str] = []
+    for root_dir in [base_dir, live_dir, sold_dir]:
+        if not root_dir or not root_dir.exists():
+            continue
+        for f in sorted(root_dir.glob("*.json")):
+            try:
+                rel = f.relative_to(HISTORY_DIR)
+            except Exception:
+                continue
+            files.append(f"{GITHUB_DB_PATH}/{rel.as_posix()}")
+
+    auction = detail.get("auction") if isinstance(detail.get("auction"), dict) else {}
+    metrics: dict[str, Any] = {}
+    for key_path, out_key in [
+        (("winning_bid_amount_cents",), "winning_bid_amount_cents"),
+        (("current_bid_amount_cents",), "current_bid_amount_cents"),
+        (("msrp_amount_cents",), "msrp_amount_cents"),
+        (("total_item_count",), "total_item_count"),
+        (("quantity",), "quantity"),
+    ]:
+        val = _get_numeric(auction, *key_path)
+        if val is not None:
+            metrics[out_key] = val
+    # A few common fields sometimes live on the top-level detail payload.
+    for key_path, out_key in [
+        (("quantity",), "quantity"),
+        (("msrp_amount_cents",), "msrp_amount_cents"),
+        (("msrp_amount",), "msrp_amount"),
+    ]:
+        if out_key in metrics:
+            continue
+        val = _get_numeric(detail, *key_path)
+        if val is not None:
+            metrics[out_key] = val
+
+    rec: dict[str, Any] = {
+        "type": "listing",
+        "ts": _now_utc_iso(),
+        "id": listing_id.strip().upper(),
+        "category": category,
+        "condition": condition,
+        "active_auction": active if isinstance(active, bool) else None,
+        "files": files,
+    }
+    if metrics:
+        rec["metrics"] = metrics
+    return rec
+
+
+def append_db_toc_records(records: list[dict[str, Any]]) -> None:
+    global db_toc_dirty_files
+    if not records:
+        return
+    _load_db_toc_seen_ids_for_today()
+
+    out_path = _get_db_toc_target_path()
+    lines: list[str] = []
+    for rec in records:
+        lid = rec.get("id")
+        if isinstance(lid, str) and lid.strip():
+            lid_norm = lid.strip().upper()
+            if lid_norm in db_toc_seen_ids:
+                continue
+            db_toc_seen_ids.add(lid_norm)
+        lines.append(json.dumps(rec, separators=(",", ":"), ensure_ascii=True))
+
+    if not lines:
+        return
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with out_path.open("a", encoding="utf-8", newline="\n") as f:
+        for line in lines:
+            f.write(line + "\n")
+    db_toc_dirty_files.add(out_path)
+
+
+def sync_db_toc_to_github() -> None:
+    global db_toc_dirty_files
+    if not db_toc_dirty_files:
+        return
+    token = GITHUB_TOKEN.strip()
+    repo = GITHUB_REPO.strip()
+    if not token or not repo:
+        return
+
+    for p in sorted(db_toc_dirty_files):
+        if not p.exists():
+            continue
+        if p.resolve() == DB_TOC_SNAPSHOT_FILE.resolve():
+            repo_path = DB_TOC_SNAPSHOT_REPO_PATH
+        elif p.parent.resolve() == DB_TOC_DIR.resolve():
+            repo_path = f"{DB_TOC_REPO_DIR}/{p.name}"
+        else:
+            # Fallback: keep unknown artifacts in db_toc/
+            repo_path = f"{DB_TOC_REPO_DIR}/{p.name}"
+        try:
+            data = p.read_bytes()
+        except Exception as e:
+            print(f"[DB_TOC] skip {p}: {e}")
+            continue
+        if github_upsert_file(repo_path, data, message=f"db_toc {p.name}"):
+            print(f"[DB_TOC] synced {p.name}")
+    db_toc_dirty_files.clear()
+
+
+def _parse_dt_maybe(s: Any) -> datetime | None:
+    if not isinstance(s, str) or not s.strip():
+        return None
+    s = s.strip()
+    # Handle common "Z" suffix.
+    if s.endswith("Z") and "+" not in s and "-" not in s[-6:]:
+        s = s[:-1] + "+00:00"
+    try:
+        return datetime.fromisoformat(s)
+    except Exception:
+        return None
+
+
+def _extract_auction_ends_at(detail: dict[str, Any]) -> str | None:
+    auction = detail.get("auction") if isinstance(detail.get("auction"), dict) else {}
+    for k in ("auction_ends_at", "auction_end_at", "ends_at", "end_at"):
+        v = auction.get(k)
+        if isinstance(v, str) and v.strip():
+            return v.strip()
+    # Sometimes it's nested or top-level depending on API version.
+    for k in ("auction_ends_at", "auction_end_at", "ends_at", "end_at"):
+        v = detail.get(k)
+        if isinstance(v, str) and v.strip():
+            return v.strip()
+    return None
+
+
+def generate_db_toc_snapshot() -> None:
+    """
+    Create a JSON TOC snapshot of the local History_All_JSON DB.
+
+    Output is prettified and deduped:
+      - `states` contains sorted ID lists for All/Live/Sold
+      - `listings` contains one canonical record per ID (paths + auction_ends_at)\n
+    """
+    global db_toc_dirty_files
+
+    state_roots: dict[str, Path] = {
+        "All": ALL_DIR,
+        "Live": LIVE_DIR,
+        "Sold": SOLD_DIR,
+    }
+
+    # Canonical per-ID record (deduped across All/Live/Sold).
+    listings: dict[str, dict[str, Any]] = {}
+    state_ids: dict[str, set[str]] = {"All": set(), "Live": set(), "Sold": set()}
+
+    for state, root in state_roots.items():
+        if not root.exists():
+            continue
+        for detail_path in root.rglob("*_detail.json"):
+            try:
+                rel = detail_path.relative_to(HISTORY_DIR)
+            except Exception:
+                continue
+            parts = rel.as_posix().split("/")
+            if len(parts) < 5:
+                continue
+            # <State>/<Category>/<Condition>/<ID>/<ID>_detail.json
+            lid = parts[3].strip().upper()
+            if not lid:
+                continue
+            category = parts[1]
+            condition = parts[2]
+
+            try:
+                detail = json.loads(detail_path.read_text(encoding="utf-8"))
+            except Exception:
+                detail = {}
+
+            auction_ends_at = _extract_auction_ends_at(detail) if isinstance(detail, dict) else None
+            state_ids[state].add(lid)
+
+            rec = listings.get(lid)
+            # Prefer the All record as canonical; otherwise keep the newest mtime.
+            prefer = False
+            if rec is None:
+                prefer = True
+            elif rec.get("_canonical_state") != "All" and state == "All":
+                prefer = True
+            else:
+                try:
+                    prev_mtime = float(rec.get("_detail_mtime", 0.0))
+                except Exception:
+                    prev_mtime = 0.0
+                try:
+                    cur_mtime = detail_path.stat().st_mtime
+                except Exception:
+                    cur_mtime = 0.0
+                if cur_mtime >= prev_mtime:
+                    prefer = True
+
+            if prefer:
+                prev_paths: dict[str, str] = {}
+                if isinstance(rec, dict):
+                    maybe_paths = rec.get("paths")
+                    if isinstance(maybe_paths, dict):
+                        prev_paths = {k: v for k, v in maybe_paths.items() if isinstance(k, str) and isinstance(v, str)}
+                listings[lid] = {
+                    "id": lid,
+                    "category": category,
+                    "condition": condition,
+                    "auction_ends_at": auction_ends_at,
+                    "active_auction": detail.get("active_auction") if isinstance(detail, dict) else None,
+                    "paths": prev_paths,
+                    "_canonical_state": state,
+                    "_detail_mtime": getattr(detail_path.stat(), "st_mtime", 0.0),
+                }
+                rec = listings[lid]
+
+            # Track per-state directory path for this ID.
+            if isinstance(rec, dict):
+                paths = rec.setdefault("paths", {})
+                if isinstance(paths, dict) and state not in paths:
+                    paths[state] = f"{state}/{category}/{condition}/{lid}"
+
+    # Sort state ID lists by auction_ends_at (None last).
+    def sort_key(lid: str) -> tuple[int, datetime | None, str]:
+        rec = listings.get(lid, {})
+        ends = rec.get("auction_ends_at") if isinstance(rec, dict) else None
+        dt = _parse_dt_maybe(ends)
+        return (1 if dt is None else 0, dt, lid)
+
+    states_sorted: dict[str, list[str]] = {}
+    for state in ("All", "Live", "Sold"):
+        ids_sorted = sorted(state_ids[state], key=sort_key)
+        states_sorted[state] = ids_sorted
+
+    # Remove internal fields from listings for output readability.
+    def _dt_sort_value(dt: datetime) -> float:
+        try:
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(timezone.utc).timestamp()
+        except Exception:
+            return 0.0
+
+    def listing_sort_key_desc(lid: str) -> tuple[int, float, str]:
+        rec = listings.get(lid, {})
+        ends = rec.get("auction_ends_at") if isinstance(rec, dict) else None
+        dt = _parse_dt_maybe(ends)
+        if dt is None:
+            return (1, 0.0, lid)  # missing dates last
+        return (0, -_dt_sort_value(dt), lid)  # most recent first
+
+    out_listings: dict[str, Any] = {}
+    for lid in sorted(listings.keys(), key=listing_sort_key_desc):
+        rec = listings.get(lid)
+        if not isinstance(rec, dict):
+            continue
+        cleaned = {k: v for k, v in rec.items() if not k.startswith("_")}
+        out_listings[lid] = cleaned
+
+    out_obj: dict[str, Any] = {
+        "generated_at": _now_utc_iso(),
+        "db_root": str(HISTORY_DIR),
+        "states": states_sorted,  # ordered All/Live/Sold
+        "listings": out_listings,
+        "stats": {
+            "unique_ids": len(out_listings),
+            "by_state_unique_ids": {k: len(v) for k, v in state_ids.items()},
+        },
+    }
+
+    text = json.dumps(out_obj, indent=2, ensure_ascii=True) + "\n"
+    # If prettified output gets too large for GitHub contents API, fall back to compact.
+    if len(text.encode("utf-8")) > 900_000:
+        out_obj["pretty"] = False
+        text = json.dumps(out_obj, separators=(",", ":"), ensure_ascii=True) + "\n"
+        print("[DB_TOC] snapshot large; wrote compact JSON")
+    else:
+        out_obj["pretty"] = True
+        text = json.dumps(out_obj, indent=2, ensure_ascii=True) + "\n"
+
+    _atomic_write_text(DB_TOC_SNAPSHOT_FILE, text, encoding="utf-8")
+    db_toc_dirty_files.add(DB_TOC_SNAPSHOT_FILE)
+
+
 def github_put_file(path: str, content_bytes: bytes, message: str) -> bool:
     token = GITHUB_TOKEN.strip()
     repo = GITHUB_REPO.strip()
@@ -620,23 +1035,37 @@ def cleanup_id_complete_once(url_lookup: dict[str, str]) -> None:
             print(f"[ID_COMPLETE] cleanup push failed: {r.status_code}")
 
 
-def sync_db_to_github() -> None:
+def sync_db_to_github() -> set[str]:
     global last_db_sync_time
     token = GITHUB_TOKEN.strip()
     repo = GITHUB_REPO.strip()
     if not token or not repo:
-        return
+        return set()
     now = time.time()
     if now - last_db_sync_time < 60:
-        return
+        return fetch_github_db_tree()
     last_db_sync_time = now
-    if not changed_files:
+    remote_db_paths = fetch_github_db_tree()
+
+    # Build upload list: anything marked changed, plus any local JSONs that
+    # aren't already in GitHub's db/ tree (safety net to backfill misses).
+    to_sync: set[Path] = set(changed_files)
+    for file_path in HISTORY_DIR.rglob("*.json"):
+        try:
+            rel = file_path.relative_to(HISTORY_DIR)
+        except Exception:
+            continue
+        repo_path = f"{GITHUB_DB_PATH}/{rel.as_posix()}"
+        if repo_path not in remote_db_paths:
+            to_sync.add(file_path)
+
+    if not to_sync:
         print("[GITHUB] no changes to sync")
-        return
+        return remote_db_paths
+
     uploaded = 0
-    print("[GITHUB] syncing DB files...")
-    to_sync = list(changed_files)
-    for file_path in to_sync:
+    print(f"[GITHUB] syncing DB files... candidates={len(to_sync)}")
+    for file_path in sorted(to_sync):
         if not file_path.exists() or not file_path.is_file():
             continue
         try:
@@ -644,6 +1073,8 @@ def sync_db_to_github() -> None:
         except Exception:
             continue
         repo_path = f"{GITHUB_DB_PATH}/{rel.as_posix()}"
+        if repo_path in remote_db_paths:
+            continue
         try:
             data = file_path.read_bytes()
         except Exception as e:
@@ -651,9 +1082,11 @@ def sync_db_to_github() -> None:
             continue
         if github_put_file(repo_path, data, message=f"update {repo_path}"):
             uploaded += 1
+            remote_db_paths.add(repo_path)  # avoid duplicate uploads in same run
         time.sleep(1)
     changed_files.clear()
     print(f"[GITHUB] uploaded {uploaded} files")
+    return remote_db_paths
 
 
 def create_daily_archive() -> Path:
@@ -857,7 +1290,7 @@ def extract_category(detail: dict[str, Any]) -> str:
     return "Unknown"
 
 
-def write_listing_jsons(listing_id: str, detail: dict[str, Any]) -> Path:
+def write_listing_jsons(listing_id: str, detail: dict[str, Any]) -> tuple[Path, Path | None, Path | None]:
     category = extract_category(detail)
     condition = extract_condition(detail)
 
@@ -876,6 +1309,8 @@ def write_listing_jsons(listing_id: str, detail: dict[str, Any]) -> Path:
     mark_changed(base_dir)
 
     active = detail.get("active_auction")
+    live_dest: Path | None = None
+    sold_dest: Path | None = None
     if active is True:
         live_dest = LIVE_DIR / category / condition / listing_id
         shutil.copytree(base_dir, live_dest, dirs_exist_ok=True)
@@ -884,7 +1319,7 @@ def write_listing_jsons(listing_id: str, detail: dict[str, Any]) -> Path:
         sold_dest = SOLD_DIR / category / condition / listing_id
         shutil.copytree(base_dir, sold_dest, dirs_exist_ok=True)
         mark_changed(sold_dest)
-    return base_dir
+    return base_dir, live_dest, sold_dest
 
 
 def ids_to_process(
@@ -906,6 +1341,8 @@ def run_loop(args: argparse.Namespace) -> int:
         maybe_init_ids_from_github(timeout_s=args.timeout)
     print("[GITHUB] Initial DB sync...")
     sync_db_to_github()
+    generate_db_toc_snapshot()
+    sync_db_toc_to_github()
 
     categories: list[dict[str, str]]
     if args.categories_file:
@@ -974,6 +1411,7 @@ def run_loop(args: argparse.Namespace) -> int:
         processed_this_cycle: set[str] = set()
         failed_this_cycle: set[str] = set()
         missing_this_cycle: set[str] = set()
+        toc_records_this_cycle: list[dict[str, Any]] = []
 
         ids_mtime = IDS_FILE.stat().st_mtime if IDS_FILE.exists() else 0.0
         next_reload_check = time.time() + max(0.5, float(args.ids_reload_s))
@@ -1030,7 +1468,16 @@ def run_loop(args: argparse.Namespace) -> int:
                     print(f"[SKIP] {listing_id} already exists")
                     processed_ids.add(listing_id)
                     continue
-                write_listing_jsons(listing_id, detail)
+                base_dir, live_dir, sold_dir = write_listing_jsons(listing_id, detail)
+                toc_records_this_cycle.append(
+                    build_db_toc_record(
+                        listing_id=listing_id,
+                        detail=detail,
+                        base_dir=base_dir,
+                        live_dir=live_dir,
+                        sold_dir=sold_dir,
+                    )
+                )
                 processed_this_cycle.add(listing_id)
                 if listing_id not in url_map:
                     url_map[listing_id] = _default_listing_url(listing_id)
@@ -1059,6 +1506,8 @@ def run_loop(args: argparse.Namespace) -> int:
             processed_ids |= processed_this_cycle
             _append_id_set(ID_COMPLETE_FILE, processed_this_cycle)
             update_id_complete_file(processed_this_cycle, url_map)
+            append_db_toc_records(toc_records_this_cycle)
+            sync_db_toc_to_github()
 
         print(f"\n[DETAIL] completed {total_queue} IDs")
         print("[STATE] All details fetched. Entering idle until next scan.")
@@ -1082,6 +1531,8 @@ def run_loop(args: argparse.Namespace) -> int:
             last_archive_date = today
 
         sync_db_to_github()
+        generate_db_toc_snapshot()
+        sync_db_toc_to_github()
 
 
 def main(argv: list[str] | None = None) -> int:
