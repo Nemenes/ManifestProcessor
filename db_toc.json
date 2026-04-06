@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-06T01:52:07.462520+00:00",
+  "generated_at": "2026-04-06T02:13:49.099111+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -148,9 +148,12 @@
       "PTRF30055",
       "PTRF76284",
       "PTRG08201",
+      "PTRF76058",
+      "PTRG08209",
       "PTRF86662",
       "PTRF79722",
       "PTRG00025",
+      "PTRF76081",
       "PTRF92026",
       "PTRF79728",
       "PTRF92014",
@@ -193,9 +196,12 @@
       "PTRF30055",
       "PTRF76284",
       "PTRG08201",
+      "PTRF76058",
+      "PTRG08209",
       "PTRF86662",
       "PTRF79722",
       "PTRG00025",
+      "PTRF76081",
       "PTRF92026",
       "PTRF79728",
       "PTRF92014",
@@ -410,6 +416,17 @@
         "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF92026"
       }
     },
+    "PTRF76081": {
+      "id": "PTRF76081",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-07T15:40:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF76081",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF76081"
+      }
+    },
     "PTRG00025": {
       "id": "PTRG00025",
       "category": "PC Gaming Accessories",
@@ -441,6 +458,28 @@
       "paths": {
         "All": "All/Home Theater Accessories/Uninspected Returns/PTRF86662",
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF86662"
+      }
+    },
+    "PTRG08209": {
+      "id": "PTRG08209",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-07T15:10:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG08209",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG08209"
+      }
+    },
+    "PTRF76058": {
+      "id": "PTRF76058",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-07T15:05:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF76058",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF76058"
       }
     },
     "PTRG08201": {
@@ -2040,10 +2079,10 @@
     }
   },
   "stats": {
-    "unique_ids": 156,
+    "unique_ids": 159,
     "by_state_unique_ids": {
-      "All": 156,
-      "Live": 43,
+      "All": 159,
+      "Live": 46,
       "Sold": 113
     }
   },
