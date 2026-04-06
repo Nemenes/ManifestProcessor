@@ -43,6 +43,7 @@ MISSING_IDS_FILE = ROOT / "missing_ids.txt"
 ID_COMPLETE_FILE = Path("id_complete.txt")
 ID_COMPLETE_REPO_PATH = "id_complete.txt"
 ID_COMPLETE_CLEAN_SENTINEL = Path(".id_complete_cleanup.done")
+ERROR_IDS_FILE = ROOT / "error_ids.txt"
 DB_TOC_DIR = Path("db_toc")
 DB_TOC_REPO_DIR = "db_toc"
 DB_TOC_SNAPSHOT_FILE = Path("db_toc.json")
@@ -67,6 +68,12 @@ BASE_DETAIL_API = "https://www.techliquidators.com/api/detail/"
 BASE_PRIME_URL = "https://www.techliquidators.com/"
 GITHUB_DB_PATH = "db"
 GITHUB_ARCHIVE_PATH = "archives"
+IDS_REPO_PATH = f"{ROOT.as_posix()}/ids.txt"
+ID_LIST_REPO_PATH = f"{ROOT.as_posix()}/id_list.json"
+PROCESSED_IDS_REPO_PATH = f"{ROOT.as_posix()}/processed_ids.txt"
+FAILED_IDS_REPO_PATH = f"{ROOT.as_posix()}/failed_ids.txt"
+MISSING_IDS_REPO_PATH = f"{ROOT.as_posix()}/missing_ids.txt"
+ERROR_IDS_REPO_PATH = f"{ROOT.as_posix()}/error_ids.txt"
 
 _INVALID_PATH_CHARS_RE = re.compile(r'[<>:"/\\|?*]+')
 _MULTISPACE_RE = re.compile(r"\s+")
@@ -209,6 +216,30 @@ def write_id_list_json(ids: set[str], url_map: dict[str, str], out_path: Path) -
     _atomic_write_text(out_path, json.dumps(output, indent=2) + "\n", encoding="utf-8")
 
 
+def parse_id_set_text(text: str) -> set[str]:
+    ids: set[str] = set()
+    for line in text.splitlines():
+        parsed = _parse_id_line(line)
+        if not parsed:
+            continue
+        if parsed.id:
+            ids.add(parsed.id)
+    return ids
+
+
+def parse_id_url_map_text(text: str) -> dict[str, str]:
+    m: dict[str, str] = {}
+    for line in text.splitlines():
+        if "|" not in line:
+            continue
+        left, right = line.split("|", 1)
+        lid = left.strip().upper()
+        url = right.strip()
+        if lid and url and (lid not in m or not m[lid]):
+            m[lid] = url
+    return m
+
+
 def compute_new_items(current: dict[str, str], known_ids: set[str]) -> list[IdItem]:
     new: list[IdItem] = []
     for listing_id, url in current.items():
@@ -266,12 +297,25 @@ def load_processed_map(path: Path) -> dict[str, str]:
 
 
 def load_processed_ids() -> set[str]:
+    """
+    Return IDs that have a saved detail JSON in the All/ DB.
+
+    Uses the on-disk layout:
+      History_All_JSON/All/<category>/<condition>/<ID>/<ID>_detail.json
+    """
     if not ALL_DIR.exists():
         return set()
     ids: set[str] = set()
-    for d in ALL_DIR.rglob("*"):
-        if d.is_dir() and len(d.name) > 5:
-            ids.add(d.name.strip().upper())
+    for detail_path in ALL_DIR.rglob("*_detail.json"):
+        try:
+            rel = detail_path.relative_to(HISTORY_DIR)
+            parts = rel.as_posix().split("/")
+            if len(parts) >= 4:
+                lid = parts[3].strip().upper()
+                if lid:
+                    ids.add(lid)
+        except Exception:
+            continue
     return ids
 
 
@@ -364,6 +408,103 @@ def mark_changed(path: Path) -> None:
                 changed_files.add(f)
 
 
+def bootstrap_lists_from_github(timeout_s: int) -> dict[str, str]:
+    """
+    Pull ID/list metadata from GitHub and merge into local files.
+
+    GitHub is treated as the primary storage; merge is append-only (no removals).
+    Returns an updated URL map (ID -> URL) merged from processed_ids sources.
+    """
+    url_map: dict[str, str] = load_processed_map(PROCESSED_IDS_FILE)
+
+    def _decode_remote_text(repo_path: str) -> str | None:
+        remote = github_get_file(repo_path)
+        if not (isinstance(remote, dict) and "content" in remote):
+            return None
+        try:
+            return base64.b64decode(remote["content"]).decode("utf-8", errors="replace")
+        except Exception:
+            return None
+
+    # ids.txt
+    remote_ids_text = _decode_remote_text(IDS_REPO_PATH)
+    if remote_ids_text:
+        remote_ids = parse_id_set_text(remote_ids_text)
+        if remote_ids:
+            local_ids = load_ids_file(IDS_FILE)
+            merged = local_ids | remote_ids
+            if merged != local_ids:
+                write_ids_file(merged, IDS_FILE)
+
+    # processed_ids.txt (ID | URL)
+    remote_processed_text = _decode_remote_text(PROCESSED_IDS_REPO_PATH)
+    if remote_processed_text:
+        remote_map = parse_id_url_map_text(remote_processed_text)
+        if remote_map:
+            changed = False
+            for lid, url in remote_map.items():
+                if lid not in url_map or not url_map[lid]:
+                    url_map[lid] = url
+                    changed = True
+            if changed:
+                content = "\n".join(f"{k} | {v}" for k, v in sorted(url_map.items()) if k and v) + "\n"
+                _atomic_write_text(PROCESSED_IDS_FILE, content, encoding="utf-8")
+
+    # failed/missing/error lists (ID-only; tolerate "ID | ..." too)
+    for local_path, repo_path in (
+        (FAILED_IDS_FILE, FAILED_IDS_REPO_PATH),
+        (MISSING_IDS_FILE, MISSING_IDS_REPO_PATH),
+        (ERROR_IDS_FILE, ERROR_IDS_REPO_PATH),
+    ):
+        remote_text = _decode_remote_text(repo_path)
+        if not remote_text:
+            continue
+        remote_ids = parse_id_set_text(remote_text)
+        if remote_ids:
+            _append_id_set(local_path, remote_ids)
+
+    # Keep id_list.json locally consistent with ids.txt + url_map.
+    ids_set = load_ids_file(IDS_FILE)
+    if ids_set:
+        write_id_list_json(ids_set, url_map, ID_LIST_JSON)
+
+    _ = timeout_s  # reserved; github_* currently uses fixed timeouts
+    return url_map
+
+
+def write_processed_ids_file(processed_ids: set[str], url_map: dict[str, str]) -> None:
+    lines: list[str] = []
+    for lid in sorted({x.strip().upper() for x in processed_ids if x and x.strip()}):
+        url = url_map.get(lid) or _default_listing_url(lid)
+        if url:
+            lines.append(f"{lid} | {url}")
+    _atomic_write_text(PROCESSED_IDS_FILE, ("\n".join(lines) + ("\n" if lines else "")), encoding="utf-8")
+
+
+def sync_lists_to_github(*, url_map: dict[str, str], processed_ids: set[str] | None = None) -> None:
+    """
+    Push local list files to GitHub (after local merges), keeping GitHub as primary storage.
+    """
+    ids_set = load_ids_file(IDS_FILE)
+    if ids_set:
+        write_id_list_json(ids_set, url_map, ID_LIST_JSON)
+    if processed_ids is not None:
+        write_processed_ids_file(processed_ids, url_map)
+
+    if IDS_FILE.exists():
+        github_upsert_file(IDS_REPO_PATH, IDS_FILE.read_bytes(), message="sync ids.txt")
+    if ID_LIST_JSON.exists():
+        github_upsert_file(ID_LIST_REPO_PATH, ID_LIST_JSON.read_bytes(), message="sync id_list.json")
+    if PROCESSED_IDS_FILE.exists():
+        github_upsert_file(PROCESSED_IDS_REPO_PATH, PROCESSED_IDS_FILE.read_bytes(), message="sync processed_ids.txt")
+    if FAILED_IDS_FILE.exists():
+        github_upsert_file(FAILED_IDS_REPO_PATH, FAILED_IDS_FILE.read_bytes(), message="sync failed_ids.txt")
+    if MISSING_IDS_FILE.exists():
+        github_upsert_file(MISSING_IDS_REPO_PATH, MISSING_IDS_FILE.read_bytes(), message="sync missing_ids.txt")
+    if ERROR_IDS_FILE.exists():
+        github_upsert_file(ERROR_IDS_REPO_PATH, ERROR_IDS_FILE.read_bytes(), message="sync error_ids.txt")
+
+
 def maybe_init_ids_from_github(timeout_s: int) -> None:
     """
     Optional bootstrap:
@@ -385,7 +526,7 @@ def maybe_init_ids_from_github(timeout_s: int) -> None:
             finally:
                 r.close()
         else:
-            api_path = os.environ.get("TL_GITHUB_IDS_PATH", "").strip()
+            api_path = os.environ.get("TL_GITHUB_IDS_PATH", "").strip() or IDS_REPO_PATH
             if not api_path:
                 return
             try:
@@ -746,6 +887,122 @@ def _extract_auction_ends_at(detail: dict[str, Any]) -> str | None:
     return None
 
 
+def _format_bytes(n: int) -> str:
+    try:
+        n = int(n)
+    except Exception:
+        return "0 B"
+    if n < 0:
+        n = 0
+    units = ["B", "KB", "MB", "GB", "TB"]
+    value = float(n)
+    unit = units[0]
+    for u in units[1:]:
+        if value < 1024.0:
+            break
+        value /= 1024.0
+        unit = u
+    if unit == "B":
+        return f"{int(value)} {unit}"
+    return f"{value:.1f} {unit}"
+
+
+def _collect_db_id_set() -> set[str]:
+    state_roots: dict[str, Path] = {
+        "All": ALL_DIR,
+        "Live": LIVE_DIR,
+        "Sold": SOLD_DIR,
+    }
+    ids: set[str] = set()
+    for root in state_roots.values():
+        if not root.exists():
+            continue
+        for detail_path in root.rglob("*_detail.json"):
+            try:
+                rel = detail_path.relative_to(HISTORY_DIR)
+                parts = rel.as_posix().split("/")
+                if len(parts) >= 4:
+                    lid = parts[3].strip().upper()
+                    if lid:
+                        ids.add(lid)
+            except Exception:
+                continue
+    return ids
+
+
+def collect_db_stats() -> dict[str, Any]:
+    """
+    Lightweight DB statistics for console output (does not parse JSON contents).
+
+    Counts only `*_detail.json` files and extracts IDs from the folder layout:
+      <State>/<Category>/<Condition>/<ID>/<ID>_detail.json
+    """
+    state_roots: dict[str, Path] = {
+        "All": ALL_DIR,
+        "Live": LIVE_DIR,
+        "Sold": SOLD_DIR,
+    }
+
+    state_ids: dict[str, set[str]] = {"All": set(), "Live": set(), "Sold": set()}
+    state_detail_files: dict[str, int] = {"All": 0, "Live": 0, "Sold": 0}
+    total_detail_bytes = 0
+
+    for state, root in state_roots.items():
+        if not root.exists():
+            continue
+        for detail_path in root.rglob("*_detail.json"):
+            state_detail_files[state] = state_detail_files.get(state, 0) + 1
+            try:
+                total_detail_bytes += detail_path.stat().st_size
+            except Exception:
+                pass
+            try:
+                rel = detail_path.relative_to(HISTORY_DIR)
+                parts = rel.as_posix().split("/")
+                if len(parts) >= 4:
+                    lid = parts[3].strip().upper()
+                    if lid:
+                        state_ids[state].add(lid)
+            except Exception:
+                continue
+
+    union_ids: set[str] = set()
+    for s in ("All", "Live", "Sold"):
+        union_ids |= state_ids.get(s, set())
+
+    return {
+        "unique_ids": len(union_ids),
+        "by_state_unique_ids": {k: len(v) for k, v in state_ids.items()},
+        "detail_files": dict(state_detail_files),
+        "detail_bytes": int(total_detail_bytes),
+        "generated_at": _now_utc_iso(),
+    }
+
+
+def print_db_stats() -> None:
+    stats = collect_db_stats()
+    complete_ids = _load_id_set(ID_COMPLETE_FILE)
+    error_ids = _load_id_set(ERROR_IDS_FILE)
+    missing_ids = _load_id_set(MISSING_IDS_FILE)
+    by_state = stats.get("by_state_unique_ids") if isinstance(stats, dict) else {}
+    detail_files = stats.get("detail_files") if isinstance(stats, dict) else {}
+    try:
+        unique_ids = int(stats.get("unique_ids", 0)) if isinstance(stats, dict) else 0
+    except Exception:
+        unique_ids = 0
+    bytes_s = _format_bytes(int(stats.get("detail_bytes", 0))) if isinstance(stats, dict) else "0 B"
+    a = by_state.get("All", 0) if isinstance(by_state, dict) else 0
+    l = by_state.get("Live", 0) if isinstance(by_state, dict) else 0
+    s = by_state.get("Sold", 0) if isinstance(by_state, dict) else 0
+    af = detail_files.get("All", 0) if isinstance(detail_files, dict) else 0
+    lf = detail_files.get("Live", 0) if isinstance(detail_files, dict) else 0
+    sf = detail_files.get("Sold", 0) if isinstance(detail_files, dict) else 0
+    valid_complete = len(complete_ids - error_ids)
+    print(
+        f"[DB] db_ids(unique)={unique_ids} | complete_ids(valid)={valid_complete} | error_ids={len(error_ids)} | missing_ids={len(missing_ids)} | by_state(All/Live/Sold)={a}/{l}/{s} | detail_files(All/Live/Sold)={af}/{lf}/{sf} | detail_size={bytes_s}"
+    )
+
+
 def generate_db_toc_snapshot() -> None:
     """
     Create a JSON TOC snapshot of the local History_All_JSON DB.
@@ -972,6 +1229,64 @@ def update_id_complete_file(new_ids: set[str], url_lookup: dict[str, str]) -> No
         _atomic_write_text(ID_COMPLETE_FILE, content, encoding="utf-8")
 
 
+def reconcile_orphan_id_complete_ids(url_lookup: dict[str, str]) -> set[str]:
+    """
+    If id_complete.txt contains IDs that have no corresponding DB detail JSON,
+    treat them as errors:
+      - add to error_ids.txt (keeps IDs, noted as not working)
+      - add to missing_ids.txt (skip future processing)
+      - remove from id_complete.txt (so it doesn't count as "complete")
+
+    Returns the set of IDs moved.
+    """
+    db_ids = _collect_db_id_set()
+
+    # Prefer remote id_complete, fall back to local.
+    remote_text = ""
+    remote = github_get_file(ID_COMPLETE_REPO_PATH)
+    if isinstance(remote, dict) and "content" in remote:
+        try:
+            remote_text = base64.b64decode(remote["content"]).decode("utf-8", errors="replace")
+        except Exception:
+            remote_text = ""
+
+    complete_map = parse_id_url_map_text(remote_text) if remote_text else load_id_map(ID_COMPLETE_FILE)
+    complete_ids = set(complete_map.keys())
+    orphan_ids = {lid for lid in complete_ids if lid not in db_ids}
+    if not orphan_ids:
+        return set()
+
+    _append_id_set(ERROR_IDS_FILE, orphan_ids)
+    _append_id_set(MISSING_IDS_FILE, orphan_ids)
+
+    # Rewrite id_complete without orphans (local + GitHub).
+    kept_lines = [f"{lid} | {url}" for lid, url in sorted(complete_map.items()) if lid not in orphan_ids and url]
+    new_text = ("\n".join(kept_lines) + "\n") if kept_lines else ""
+    _atomic_write_text(ID_COMPLETE_FILE, new_text, encoding="utf-8")
+    github_upsert_file(ID_COMPLETE_REPO_PATH, new_text.encode("utf-8"), message="prune id_complete.txt (move orphan IDs to error_ids.txt)")
+
+    # Push the updated error/missing lists too (append-only sets).
+    github_upsert_file(
+        ERROR_IDS_REPO_PATH,
+        ("\n".join(sorted(_load_id_set(ERROR_IDS_FILE))) + "\n").encode("utf-8"),
+        message="update error_ids.txt",
+    )
+    github_upsert_file(
+        MISSING_IDS_REPO_PATH,
+        ("\n".join(sorted(_load_id_set(MISSING_IDS_FILE))) + "\n").encode("utf-8"),
+        message="update missing_ids.txt",
+    )
+
+    # Seed URL lookup with any URLs we still have on hand.
+    for lid in orphan_ids:
+        url = complete_map.get(lid) or ""
+        if url and lid not in url_lookup:
+            url_lookup[lid] = url
+
+    print(f"[ID_COMPLETE] moved {len(orphan_ids)} IDs to error_ids.txt (not in DB)")
+    return orphan_ids
+
+
 def cleanup_id_complete_once(url_lookup: dict[str, str]) -> None:
     """
     One-time cleanup: strip any lines that are not ID | URL.
@@ -1087,6 +1402,59 @@ def sync_db_to_github() -> set[str]:
     changed_files.clear()
     print(f"[GITHUB] uploaded {uploaded} files")
     return remote_db_paths
+
+
+def sync_db_from_github(max_downloads: int = 200) -> int:
+    """
+    Append-only pull from GitHub: download any remote db/ JSONs missing locally.
+
+    Does not overwrite existing local files.
+    """
+    token = GITHUB_TOKEN.strip()
+    repo = GITHUB_REPO.strip()
+    if not token or not repo:
+        return 0
+
+    remote_db_paths = fetch_github_db_tree()
+    missing: list[str] = []
+    for repo_path in sorted(remote_db_paths):
+        if not repo_path.startswith(f"{GITHUB_DB_PATH}/"):
+            continue
+        if not repo_path.endswith(".json"):
+            continue
+        rel = repo_path[len(f"{GITHUB_DB_PATH}/") :]
+        local_path = HISTORY_DIR / Path(rel)
+        if not local_path.exists():
+            missing.append(repo_path)
+
+    if not missing:
+        return 0
+
+    downloaded = 0
+    for repo_path in missing:
+        if downloaded >= max_downloads:
+            break
+        resp = github_get_file(repo_path)
+        if not (isinstance(resp, dict) and "content" in resp):
+            continue
+        try:
+            data = base64.b64decode(resp["content"])
+        except Exception:
+            continue
+        rel = repo_path[len(f"{GITHUB_DB_PATH}/") :]
+        local_path = HISTORY_DIR / Path(rel)
+        try:
+            local_path.parent.mkdir(parents=True, exist_ok=True)
+            local_path.write_bytes(data)
+            downloaded += 1
+        except Exception as e:
+            print(f"[GITHUB] download failed {repo_path}: {e}")
+
+    if downloaded:
+        print(f"[GITHUB] downloaded {downloaded} missing DB files")
+    if downloaded < len(missing) and downloaded >= max_downloads:
+        print(f"[GITHUB] download capped at {max_downloads}; remaining={len(missing) - downloaded}")
+    return downloaded
 
 
 def create_daily_archive() -> Path:
@@ -1337,9 +1705,24 @@ def run_loop(args: argparse.Namespace) -> int:
     global last_archive_date
     ensure_dirs()
     migrate_old_layout()
+
+    # GitHub is the primary storage: pull current lists first, then keep them in sync.
+    url_map: dict[str, str] = {}
+    try:
+        url_map = bootstrap_lists_from_github(timeout_s=args.timeout)
+    except Exception as e:
+        print(f"[GITHUB] bootstrap lists failed: {e}")
+        url_map = load_processed_map(PROCESSED_IDS_FILE)
+
     if args.init_from_github:
         maybe_init_ids_from_github(timeout_s=args.timeout)
+        # Ensure derived JSON stays in sync after URL-based init.
+        ids_set = load_ids_file(IDS_FILE)
+        if ids_set:
+            write_id_list_json(ids_set, url_map, ID_LIST_JSON)
+
     print("[GITHUB] Initial DB sync...")
+    sync_db_from_github()
     sync_db_to_github()
     generate_db_toc_snapshot()
     sync_db_toc_to_github()
@@ -1357,10 +1740,14 @@ def run_loop(args: argparse.Namespace) -> int:
     prime_session(sess, timeout_s=args.timeout)
 
     processed_ids = load_processed_ids()
-    url_map: dict[str, str] = load_processed_map(PROCESSED_IDS_FILE)
+    # Refresh URL map (bootstrap may have merged remote state), then write + sync list files.
+    url_map = {**url_map, **load_processed_map(PROCESSED_IDS_FILE)}
+    write_processed_ids_file(processed_ids, url_map)
     cleanup_id_complete_once(url_map)
     _append_id_set(ID_COMPLETE_FILE, processed_ids)
     update_id_complete_file(processed_ids, url_map)
+    reconcile_orphan_id_complete_ids(url_map)
+    sync_lists_to_github(url_map=url_map, processed_ids=processed_ids)
     failed_ids = _load_id_set(FAILED_IDS_FILE)
     missing_ids = _load_id_set(MISSING_IDS_FILE)
     base_interval = args.scan_interval_s
@@ -1371,12 +1758,22 @@ def run_loop(args: argparse.Namespace) -> int:
         adjusted_interval = max(5, base_interval + jitter)
         deadline = cycle_started + adjusted_interval
 
+        # 0) Pull any list changes from GitHub (multi-environment friendliness).
+        try:
+            boot_map = bootstrap_lists_from_github(timeout_s=args.timeout)
+            for lid, url in boot_map.items():
+                if lid not in url_map or not url_map[lid]:
+                    url_map[lid] = url
+        except Exception as e:
+            print(f"[GITHUB] refresh lists failed: {e}")
+
         # 1) Check current ids.txt first (manual edits are immediately respected).
         ids_set = load_ids_file(IDS_FILE)
         write_ids_file(ids_set, IDS_FILE)
 
         # 2) Scan live categories and append new IDs (deduped by ID) into ids.txt.
         print(f"\n[{_now_utc_iso()}] scan starting")
+        print_db_stats()
         live_map = scan_live_ids(categories, base_url=args.base_url, timeout_s=args.timeout, retries=args.retries)
         url_map.update(live_map)
         new_items = compute_new_items(live_map, ids_set)
@@ -1388,6 +1785,7 @@ def run_loop(args: argparse.Namespace) -> int:
             write_ids_file(ids_set, IDS_FILE)
             write_id_list_json(ids_set, url_map, ID_LIST_JSON)
             print(f"[IDS] added {len(new_items)} new live IDs to {IDS_FILE}")
+            sync_lists_to_github(url_map=url_map, processed_ids=processed_ids)
 
         ids_in_file = set(ids_set)
         todo = ids_to_process(
@@ -1506,6 +1904,8 @@ def run_loop(args: argparse.Namespace) -> int:
             processed_ids |= processed_this_cycle
             _append_id_set(ID_COMPLETE_FILE, processed_this_cycle)
             update_id_complete_file(processed_this_cycle, url_map)
+            write_processed_ids_file(processed_ids, url_map)
+            github_upsert_file(PROCESSED_IDS_REPO_PATH, PROCESSED_IDS_FILE.read_bytes(), message="sync processed_ids.txt")
             append_db_toc_records(toc_records_this_cycle)
             sync_db_toc_to_github()
 
@@ -1514,10 +1914,12 @@ def run_loop(args: argparse.Namespace) -> int:
         if failed_this_cycle:
             failed_ids |= failed_this_cycle
             _append_id_set(FAILED_IDS_FILE, failed_this_cycle)
+            github_upsert_file(FAILED_IDS_REPO_PATH, FAILED_IDS_FILE.read_bytes(), message="sync failed_ids.txt")
 
         if missing_this_cycle:
             missing_ids |= missing_this_cycle
             _append_id_set(MISSING_IDS_FILE, missing_this_cycle)
+            github_upsert_file(MISSING_IDS_REPO_PATH, MISSING_IDS_FILE.read_bytes(), message="sync missing_ids.txt")
 
         remaining = max(0.0, deadline - time.time())
         if remaining > 0:
