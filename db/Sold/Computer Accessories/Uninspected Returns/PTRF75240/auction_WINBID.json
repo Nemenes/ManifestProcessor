@@ -1,0 +1,48 @@
+{
+  "auction_id": 321437,
+  "auction_starts_at": "2026-04-06T21:02:33.742Z",
+  "auction_ends_at": "2026-04-08T21:40:00.000Z",
+  "auction_payment_due_at": "2026-04-10T21:40:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 715000,
+  "new_bid_path": "/detail/PTRF75240/?place_bid_form=1",
+  "number_of_bids": 3,
+  "winning_bid_amount_cents": 715000,
+  "reserve_price_cents": 685380,
+  "runner_up_bid_amount_cents": 700000,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 20000,
+  "current_minimum_bid_cents": 725000,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Pe*******",
+      "bid_amount_cents": 715000,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-08T16:59:04.789Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Na*************",
+      "bid_amount_cents": 700000,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-08T00:51:22.309Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Yu************",
+      "bid_amount_cents": 685380,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-07T15:43:28.893Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Pe*******",
+    "bid_amount_cents": 715000,
+    "bid_type": "system_bid",
+    "created_at": "2026-04-08T16:59:04.789Z",
+    "deleted_at": null
+  }
+}
