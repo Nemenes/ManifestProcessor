@@ -8,22 +8,22 @@ import random
 import re
 import shutil
 import time
+import zipfile
 from collections import deque
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Deque
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 import requests
 from requests.adapters import HTTPAdapter
 
-import techliquidators_live_logger as live_base
-
 # ========================
-# GITHUB CONFIG (HARDCODED)
+# GITHUB CONFIG
 # ========================
-GITHUB_REPO = "Nemenes/ManifestProcessor"
-GITHUB_TOKEN = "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"
+GITHUB_REPO = os.environ.get("TL_GITHUB_REPO", "Nemenes/ManifestProcessor").strip()
+GITHUB_TOKEN = os.environ.get("TL_GITHUB_TOKEN", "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").strip()
 
 # Single-directory layout (no Newest/Older split):
 #
@@ -90,6 +90,53 @@ ACCEPT_LANGUAGE_OPTIONS = [
     "en-US;q=0.7,en;q=0.3",
 ]
 
+DEFAULT_CATEGORIES = [
+    {
+        "category": "Computer Accessories",
+        "url": "https://www.techliquidators.com/lots/search/?category=Computer%20Accessories&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "PC Gaming Accessories",
+        "url": "https://www.techliquidators.com/lots/search/?category=PC%20Gaming%20Accessories&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Tablets",
+        "url": "https://www.techliquidators.com/lots/search/?category=Tablets&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Monitors",
+        "url": "https://www.techliquidators.com/lots/search/?category=Monitors&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Laptops",
+        "url": "https://www.techliquidators.com/lots/search/?category=Laptops&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Printers & Scanners",
+        "url": "https://www.techliquidators.com/lots/search/?category=Printers%20%26%20Scanners&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Tablet Accessories",
+        "url": "https://www.techliquidators.com/lots/search/?category=Tablet%20Accessories&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Desktops",
+        "url": "https://www.techliquidators.com/lots/search/?category=Desktops&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Projectors and Screens",
+        "url": "https://www.techliquidators.com/lots/search/?category=Projectors%20and%20Screens&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Graphics Cards",
+        "url": "https://www.techliquidators.com/lots/search/?category=Graphics%20Cards&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+    {
+        "category": "Routers & Networking",
+        "url": "https://www.techliquidators.com/lots/search/?category=Routers%20%26%20Networking&sort_field=auction_ends_at&sort_direction=asc&condition%5B%5D=Uninspected%20Returns",
+    },
+]
+
 
 @dataclass
 class RequestState:
@@ -107,6 +154,20 @@ last_archive_date = None
 changed_files: set[Path] = set()
 db_toc_seen_ids: set[str] = set()
 db_toc_dirty_files: set[Path] = set()
+DEFAULT_BRANCH = "main"
+
+github_cycle_stats: dict[str, int] = {}
+github_session_stats: dict[str, int] = {}
+
+
+def _reset_github_cycle_stats() -> None:
+    global github_cycle_stats
+    github_cycle_stats = {}
+
+
+def _github_stat_add(key: str, value: int = 1) -> None:
+    github_cycle_stats[key] = int(github_cycle_stats.get(key, 0)) + int(value)
+    github_session_stats[key] = int(github_session_stats.get(key, 0)) + int(value)
 
 
 @dataclass(frozen=True)
@@ -240,6 +301,22 @@ def parse_id_url_map_text(text: str) -> dict[str, str]:
     return m
 
 
+def merge_id_url_maps(preferred: dict[str, str], fallback: dict[str, str]) -> dict[str, str]:
+    """
+    Merge two ID->URL maps while preserving URLs from `preferred`.
+    """
+    merged: dict[str, str] = {}
+    for lid, url in preferred.items():
+        lid_norm = lid.strip().upper()
+        if lid_norm and isinstance(url, str) and url.strip():
+            merged[lid_norm] = url.strip()
+    for lid, url in fallback.items():
+        lid_norm = lid.strip().upper()
+        if lid_norm and isinstance(url, str) and url.strip() and lid_norm not in merged:
+            merged[lid_norm] = url.strip()
+    return merged
+
+
 def compute_new_items(current: dict[str, str], known_ids: set[str]) -> list[IdItem]:
     new: list[IdItem] = []
     for listing_id, url in current.items():
@@ -317,6 +394,31 @@ def load_processed_ids() -> set[str]:
         except Exception:
             continue
     return ids
+
+
+def load_local_listing_state_map() -> dict[str, bool | None]:
+    """
+    Return current local listing state by ID from All/*_detail.json.
+    Values: True (live), False (sold), None (unknown/malformed).
+    """
+    out: dict[str, bool | None] = {}
+    if not ALL_DIR.exists():
+        return out
+    for detail_path in ALL_DIR.rglob("*_detail.json"):
+        try:
+            rel = detail_path.relative_to(HISTORY_DIR)
+            parts = rel.as_posix().split("/")
+            if len(parts) < 5:
+                continue
+            listing_id = parts[3].strip().upper()
+            if not listing_id:
+                continue
+            detail = json.loads(detail_path.read_text(encoding="utf-8"))
+            active = detail.get("active_auction") if isinstance(detail, dict) else None
+            out[listing_id] = active if isinstance(active, bool) else None
+        except Exception:
+            continue
+    return out
 
 
 def ensure_dirs() -> None:
@@ -415,19 +517,11 @@ def bootstrap_lists_from_github(timeout_s: int) -> dict[str, str]:
     GitHub is treated as the primary storage; merge is append-only (no removals).
     Returns an updated URL map (ID -> URL) merged from processed_ids sources.
     """
-    url_map: dict[str, str] = load_processed_map(PROCESSED_IDS_FILE)
-
-    def _decode_remote_text(repo_path: str) -> str | None:
-        remote = github_get_file(repo_path)
-        if not (isinstance(remote, dict) and "content" in remote):
-            return None
-        try:
-            return base64.b64decode(remote["content"]).decode("utf-8", errors="replace")
-        except Exception:
-            return None
+    local_url_map = load_processed_map(PROCESSED_IDS_FILE)
+    url_map: dict[str, str] = dict(local_url_map)
 
     # ids.txt
-    remote_ids_text = _decode_remote_text(IDS_REPO_PATH)
+    remote_ids_text = github_get_file_text(IDS_REPO_PATH)
     if remote_ids_text:
         remote_ids = parse_id_set_text(remote_ids_text)
         if remote_ids:
@@ -437,18 +531,27 @@ def bootstrap_lists_from_github(timeout_s: int) -> dict[str, str]:
                 write_ids_file(merged, IDS_FILE)
 
     # processed_ids.txt (ID | URL)
-    remote_processed_text = _decode_remote_text(PROCESSED_IDS_REPO_PATH)
+    remote_processed_text = github_get_file_text(PROCESSED_IDS_REPO_PATH)
     if remote_processed_text:
         remote_map = parse_id_url_map_text(remote_processed_text)
         if remote_map:
-            changed = False
-            for lid, url in remote_map.items():
-                if lid not in url_map or not url_map[lid]:
-                    url_map[lid] = url
-                    changed = True
-            if changed:
+            merged_map = merge_id_url_maps(remote_map, url_map)
+            if merged_map != url_map:
+                url_map = merged_map
                 content = "\n".join(f"{k} | {v}" for k, v in sorted(url_map.items()) if k and v) + "\n"
                 _atomic_write_text(PROCESSED_IDS_FILE, content, encoding="utf-8")
+
+    # id_complete.txt (remote source of truth for completed IDs)
+    remote_complete_text = github_get_file_text(ID_COMPLETE_REPO_PATH)
+    if remote_complete_text:
+        complete_map = parse_id_url_map_text(remote_complete_text)
+        if complete_map:
+            ids_set = load_ids_file(IDS_FILE)
+            merged_ids = ids_set | set(complete_map.keys())
+            if merged_ids != ids_set:
+                write_ids_file(merged_ids, IDS_FILE)
+            # Prefer remote URL mappings where present.
+            url_map = merge_id_url_maps(complete_map, url_map)
 
     # failed/missing/error lists (ID-only; tolerate "ID | ..." too)
     for local_path, repo_path in (
@@ -456,7 +559,7 @@ def bootstrap_lists_from_github(timeout_s: int) -> dict[str, str]:
         (MISSING_IDS_FILE, MISSING_IDS_REPO_PATH),
         (ERROR_IDS_FILE, ERROR_IDS_REPO_PATH),
     ):
-        remote_text = _decode_remote_text(repo_path)
+        remote_text = github_get_file_text(repo_path)
         if not remote_text:
             continue
         remote_ids = parse_id_set_text(remote_text)
@@ -483,26 +586,49 @@ def write_processed_ids_file(processed_ids: set[str], url_map: dict[str, str]) -
 
 def sync_lists_to_github(*, url_map: dict[str, str], processed_ids: set[str] | None = None) -> None:
     """
-    Push local list files to GitHub (after local merges), keeping GitHub as primary storage.
+    Push list files to GitHub using append-only merges.
+    Remote content is never deleted; local content is merged in.
     """
-    ids_set = load_ids_file(IDS_FILE)
-    if ids_set:
-        write_id_list_json(ids_set, url_map, ID_LIST_JSON)
-    if processed_ids is not None:
-        write_processed_ids_file(processed_ids, url_map)
+    ids_local = load_ids_file(IDS_FILE)
+    ids_remote = parse_id_set_text(github_get_file_text(IDS_REPO_PATH) or "")
+    ids_merged = ids_local | ids_remote
+    if ids_merged:
+        write_ids_file(ids_merged, IDS_FILE)
+        github_upsert_file(IDS_REPO_PATH, IDS_FILE.read_bytes(), message="sync ids.txt (append-only)")
 
-    if IDS_FILE.exists():
-        github_upsert_file(IDS_REPO_PATH, IDS_FILE.read_bytes(), message="sync ids.txt")
-    if ID_LIST_JSON.exists():
+    processed_remote_map = parse_id_url_map_text(github_get_file_text(PROCESSED_IDS_REPO_PATH) or "")
+    local_processed_map = load_processed_map(PROCESSED_IDS_FILE)
+    if processed_ids is not None:
+        for lid in processed_ids:
+            lid_norm = lid.strip().upper()
+            if not lid_norm:
+                continue
+            url = url_map.get(lid_norm) or local_processed_map.get(lid_norm) or _default_listing_url(lid_norm)
+            local_processed_map[lid_norm] = url
+    processed_merged_map = merge_id_url_maps(processed_remote_map, local_processed_map)
+    if processed_merged_map:
+        content = "\n".join(f"{k} | {v}" for k, v in sorted(processed_merged_map.items())) + "\n"
+        _atomic_write_text(PROCESSED_IDS_FILE, content, encoding="utf-8")
+        github_upsert_file(PROCESSED_IDS_REPO_PATH, PROCESSED_IDS_FILE.read_bytes(), message="sync processed_ids.txt (append-only)")
+
+    # Keep id_list.json aligned to the merged ids + merged URL map.
+    final_map = merge_id_url_maps(processed_merged_map, url_map)
+    if ids_merged:
+        write_id_list_json(ids_merged, final_map, ID_LIST_JSON)
         github_upsert_file(ID_LIST_REPO_PATH, ID_LIST_JSON.read_bytes(), message="sync id_list.json")
-    if PROCESSED_IDS_FILE.exists():
-        github_upsert_file(PROCESSED_IDS_REPO_PATH, PROCESSED_IDS_FILE.read_bytes(), message="sync processed_ids.txt")
-    if FAILED_IDS_FILE.exists():
-        github_upsert_file(FAILED_IDS_REPO_PATH, FAILED_IDS_FILE.read_bytes(), message="sync failed_ids.txt")
-    if MISSING_IDS_FILE.exists():
-        github_upsert_file(MISSING_IDS_REPO_PATH, MISSING_IDS_FILE.read_bytes(), message="sync missing_ids.txt")
-    if ERROR_IDS_FILE.exists():
-        github_upsert_file(ERROR_IDS_REPO_PATH, ERROR_IDS_FILE.read_bytes(), message="sync error_ids.txt")
+
+    for local_path, repo_path, label in (
+        (FAILED_IDS_FILE, FAILED_IDS_REPO_PATH, "failed_ids"),
+        (MISSING_IDS_FILE, MISSING_IDS_REPO_PATH, "missing_ids"),
+        (ERROR_IDS_FILE, ERROR_IDS_REPO_PATH, "error_ids"),
+    ):
+        local_ids = _load_id_set(local_path)
+        remote_ids = parse_id_set_text(github_get_file_text(repo_path) or "")
+        merged_ids = local_ids | remote_ids
+        if not merged_ids:
+            continue
+        _atomic_write_text(local_path, "\n".join(sorted(merged_ids)) + "\n", encoding="utf-8")
+        github_upsert_file(repo_path, local_path.read_bytes(), message=f"sync {label}.txt (append-only)")
 
 
 def maybe_init_ids_from_github(timeout_s: int) -> None:
@@ -604,11 +730,22 @@ def github_get_file(path: str):
     return None
 
 
+def github_get_file_text(path: str) -> str | None:
+    resp = github_get_file(path)
+    if not (isinstance(resp, dict) and "content" in resp):
+        return None
+    try:
+        return base64.b64decode(resp["content"]).decode("utf-8", errors="replace")
+    except Exception:
+        return None
+
+
 def github_upsert_file(path: str, content_bytes: bytes, message: str) -> bool:
     token = GITHUB_TOKEN.strip()
     repo = GITHUB_REPO.strip()
     if not token or not repo:
         return False
+    _github_stat_add("github_upsert_attempts", 1)
     url = github_api_url(path)
     headers = {
         "Authorization": f"token {token}",
@@ -626,8 +763,10 @@ def github_upsert_file(path: str, content_bytes: bytes, message: str) -> bool:
     r = requests.put(url, headers=headers, json=payload, timeout=60)
     if r.status_code in (200, 201):
         print(f"[GITHUB] upserted {path}")
+        _github_stat_add("github_upsert_success", 1)
         return True
     print(f"[GITHUB] failed {path}: {r.status_code}")
+    _github_stat_add("github_upsert_failed", 1)
     return False
 
 
@@ -857,6 +996,7 @@ def sync_db_toc_to_github() -> None:
             continue
         if github_upsert_file(repo_path, data, message=f"db_toc {p.name}"):
             print(f"[DB_TOC] synced {p.name}")
+            _github_stat_add("db_toc_synced", 1)
     db_toc_dirty_files.clear()
 
 
@@ -975,17 +1115,20 @@ def collect_db_stats() -> dict[str, Any]:
         "by_state_unique_ids": {k: len(v) for k, v in state_ids.items()},
         "detail_files": dict(state_detail_files),
         "detail_bytes": int(total_detail_bytes),
+        "state_ids": state_ids,
         "generated_at": _now_utc_iso(),
     }
 
 
 def print_db_stats() -> None:
     stats = collect_db_stats()
-    complete_ids = _load_id_set(ID_COMPLETE_FILE)
+    remote_complete_text = github_get_file_text(ID_COMPLETE_REPO_PATH) or ""
+    complete_ids = parse_id_set_text(remote_complete_text) if remote_complete_text else _load_id_set(ID_COMPLETE_FILE)
     error_ids = _load_id_set(ERROR_IDS_FILE)
     missing_ids = _load_id_set(MISSING_IDS_FILE)
     by_state = stats.get("by_state_unique_ids") if isinstance(stats, dict) else {}
     detail_files = stats.get("detail_files") if isinstance(stats, dict) else {}
+    state_ids = stats.get("state_ids") if isinstance(stats, dict) else {}
     try:
         unique_ids = int(stats.get("unique_ids", 0)) if isinstance(stats, dict) else 0
     except Exception:
@@ -997,9 +1140,35 @@ def print_db_stats() -> None:
     af = detail_files.get("All", 0) if isinstance(detail_files, dict) else 0
     lf = detail_files.get("Live", 0) if isinstance(detail_files, dict) else 0
     sf = detail_files.get("Sold", 0) if isinstance(detail_files, dict) else 0
-    valid_complete = len(complete_ids - error_ids)
+    all_ids = state_ids.get("All", set()) if isinstance(state_ids, dict) else set()
+    live_ids = state_ids.get("Live", set()) if isinstance(state_ids, dict) else set()
+    sold_ids = state_ids.get("Sold", set()) if isinstance(state_ids, dict) else set()
+    if not isinstance(all_ids, set):
+        all_ids = set()
+    if not isinstance(live_ids, set):
+        live_ids = set()
+    if not isinstance(sold_ids, set):
+        sold_ids = set()
+
+    overlap_live_sold = len(live_ids & sold_ids)
+    complete_in_db = len(complete_ids & all_ids)
+    complete_not_in_db = len(complete_ids - all_ids)
+    missing_unresolved = len(missing_ids - all_ids - complete_ids)
+    missing_now_in_db = len(missing_ids & all_ids)
+    error_unresolved = len(error_ids - all_ids - complete_ids)
+    error_now_in_db = len(error_ids & all_ids)
+
     print(
-        f"[DB] db_ids(unique)={unique_ids} | complete_ids(valid)={valid_complete} | error_ids={len(error_ids)} | missing_ids={len(missing_ids)} | by_state(All/Live/Sold)={a}/{l}/{s} | detail_files(All/Live/Sold)={af}/{lf}/{sf} | detail_size={bytes_s}"
+        f"[DB] unique_ids={unique_ids} | by_state(All/Live/Sold)={a}/{l}/{s} | overlap_live_and_sold={overlap_live_sold} | detail_files(All/Live/Sold)={af}/{lf}/{sf} | detail_size={bytes_s}"
+    )
+    print(
+        f"[DB LISTS] complete(remote)={len(complete_ids)} | complete_in_db={complete_in_db} | complete_not_in_db={complete_not_in_db}"
+    )
+    print(
+        f"[DB LISTS] missing(total)={len(missing_ids)} | missing_unresolved={missing_unresolved} | missing_now_in_db={missing_now_in_db}"
+    )
+    print(
+        f"[DB LISTS] error(total)={len(error_ids)} | error_unresolved={error_unresolved} | error_now_in_db={error_now_in_db}"
     )
 
 
@@ -1159,6 +1328,7 @@ def github_put_file(path: str, content_bytes: bytes, message: str) -> bool:
     repo = GITHUB_REPO.strip()
     if not token or not repo:
         return False
+    _github_stat_add("github_put_attempts", 1)
     url = github_api_url(path)
     headers = {
         "Authorization": f"token {token}",
@@ -1166,6 +1336,7 @@ def github_put_file(path: str, content_bytes: bytes, message: str) -> bool:
     }
     existing = github_get_file(path)
     if existing:
+        _github_stat_add("github_put_skipped_exists", 1)
         return False
     payload = {
         "message": message,
@@ -1176,25 +1347,21 @@ def github_put_file(path: str, content_bytes: bytes, message: str) -> bool:
     r = requests.put(url, headers=headers, json=payload, timeout=60)
     if r.status_code in (200, 201):
         print(f"[GITHUB] uploaded {path}")
+        _github_stat_add("github_put_success", 1)
         return True
     print(f"[GITHUB] failed {path}: {r.status_code}")
+    _github_stat_add("github_put_failed", 1)
     return False
 
 
 def update_id_complete_file(new_ids: set[str], url_lookup: dict[str, str]) -> None:
     """
-    Merge remote/local id_complete.txt with provided IDs+URLs and push update.
-    Only lines with both ID and URL are kept.
+    Append-only merge into GitHub id_complete.txt.
+    GitHub content is source-of-truth; local can only add missing ID|URL pairs.
     """
-    if not new_ids and not url_lookup:
+    if not new_ids:
         return
-    existing_remote = github_get_file(ID_COMPLETE_REPO_PATH)
-    remote_text = ""
-    if existing_remote and "content" in existing_remote:
-        try:
-            remote_text = base64.b64decode(existing_remote["content"]).decode("utf-8", errors="replace")
-        except Exception:
-            remote_text = ""
+    remote_text = github_get_file_text(ID_COMPLETE_REPO_PATH) or ""
 
     def _collect(lines: str, out: dict[str, str]) -> None:
         for line in lines.splitlines():
@@ -1210,13 +1377,18 @@ def update_id_complete_file(new_ids: set[str], url_lookup: dict[str, str]) -> No
 
     merged: dict[str, str] = {}
     _collect(remote_text, merged)
-    if ID_COMPLETE_FILE.exists():
-        _collect(ID_COMPLETE_FILE.read_text(encoding="utf-8"), merged)
     for lid in new_ids:
         lid = lid.strip().upper()
         if not lid:
             continue
-        url = url_lookup.get(lid, "")
+        url = (url_lookup.get(lid) or "").strip()
+        if not url and ID_COMPLETE_FILE.exists():
+            local_map = load_id_map(ID_COMPLETE_FILE)
+            maybe_local = local_map.get(lid)
+            if isinstance(maybe_local, str):
+                url = maybe_local.strip()
+        if not url:
+            url = _default_listing_url(lid)
         if not url:
             continue
         if lid not in merged or not merged[lid]:
@@ -1225,7 +1397,7 @@ def update_id_complete_file(new_ids: set[str], url_lookup: dict[str, str]) -> No
     if not merged:
         return
     content = "\n".join(f"{k} | {v}" for k, v in sorted(merged.items())) + "\n"
-    if github_upsert_file(ID_COMPLETE_REPO_PATH, content.encode("utf-8"), message="update id_complete.txt"):
+    if github_upsert_file(ID_COMPLETE_REPO_PATH, content.encode("utf-8"), message="append id_complete.txt"):
         _atomic_write_text(ID_COMPLETE_FILE, content, encoding="utf-8")
 
 
@@ -1379,6 +1551,7 @@ def sync_db_to_github() -> set[str]:
         return remote_db_paths
 
     uploaded = 0
+    _github_stat_add("db_sync_candidates", len(to_sync))
     print(f"[GITHUB] syncing DB files... candidates={len(to_sync)}")
     for file_path in sorted(to_sync):
         if not file_path.exists() or not file_path.is_file():
@@ -1401,10 +1574,11 @@ def sync_db_to_github() -> set[str]:
         time.sleep(1)
     changed_files.clear()
     print(f"[GITHUB] uploaded {uploaded} files")
+    _github_stat_add("db_files_uploaded", uploaded)
     return remote_db_paths
 
 
-def sync_db_from_github(max_downloads: int = 200) -> int:
+def sync_db_from_github(max_downloads: int | None = None) -> int:
     """
     Append-only pull from GitHub: download any remote db/ JSONs missing locally.
 
@@ -1430,9 +1604,10 @@ def sync_db_from_github(max_downloads: int = 200) -> int:
     if not missing:
         return 0
 
+    _github_stat_add("db_files_missing_local", len(missing))
     downloaded = 0
     for repo_path in missing:
-        if downloaded >= max_downloads:
+        if max_downloads is not None and downloaded >= max_downloads:
             break
         resp = github_get_file(repo_path)
         if not (isinstance(resp, dict) and "content" in resp):
@@ -1447,12 +1622,13 @@ def sync_db_from_github(max_downloads: int = 200) -> int:
             local_path.parent.mkdir(parents=True, exist_ok=True)
             local_path.write_bytes(data)
             downloaded += 1
+            _github_stat_add("db_files_downloaded", 1)
         except Exception as e:
             print(f"[GITHUB] download failed {repo_path}: {e}")
 
     if downloaded:
         print(f"[GITHUB] downloaded {downloaded} missing DB files")
-    if downloaded < len(missing) and downloaded >= max_downloads:
+    if max_downloads is not None and downloaded < len(missing) and downloaded >= max_downloads:
         print(f"[GITHUB] download capped at {max_downloads}; remaining={len(missing) - downloaded}")
     return downloaded
 
@@ -1464,8 +1640,21 @@ def create_daily_archive() -> Path:
     if zip_path.exists():
         print(f"[ARCHIVE] already exists, skipping")
         return zip_path
-    base_name = str(zip_path.with_suffix(""))
-    shutil.make_archive(base_name, "zip", HISTORY_DIR)
+
+    with zipfile.ZipFile(zip_path, mode="w", compression=zipfile.ZIP_DEFLATED) as zf:
+        if HISTORY_DIR.exists():
+            for p in HISTORY_DIR.rglob("*"):
+                if p.is_file():
+                    arcname = Path("History_All_JSON") / p.relative_to(HISTORY_DIR)
+                    zf.write(p, arcname.as_posix())
+        if DB_TOC_DIR.exists():
+            for p in DB_TOC_DIR.rglob("*"):
+                if p.is_file():
+                    arcname = Path("db_toc") / p.relative_to(DB_TOC_DIR)
+                    zf.write(p, arcname.as_posix())
+        if DB_TOC_SNAPSHOT_FILE.exists() and DB_TOC_SNAPSHOT_FILE.is_file():
+            zf.write(DB_TOC_SNAPSHOT_FILE, DB_TOC_SNAPSHOT_FILE.name)
+
     print(f"[ARCHIVE] created {zip_path.name}")
     return zip_path
 
@@ -1480,9 +1669,259 @@ def upload_archive_to_github(zip_path: Path) -> None:
     repo_path = f"{GITHUB_ARCHIVE_PATH}/{zip_path.name}"
     if github_get_file(repo_path):
         print("[ARCHIVE] skipped (already uploaded)")
+        _github_stat_add("archives_upload_skipped_exists", 1)
         return
     if github_put_file(repo_path, zip_path.read_bytes(), message=f"archive {zip_path.name}"):
         print(f"[ARCHIVE] uploaded to GitHub")
+        _github_stat_add("archives_uploaded", 1)
+
+
+def fetch_github_prefix_tree(prefix: str) -> set[str]:
+    repo = GITHUB_REPO.strip()
+    token = GITHUB_TOKEN.strip()
+    if not repo or not token:
+        return set()
+    branch = DEFAULT_BRANCH or "main"
+    url = f"https://api.github.com/repos/{repo}/git/trees/{branch}"
+    params = {"recursive": "1"}
+    headers = {
+        "Authorization": f"token {token}",
+        "Accept": "application/vnd.github+json",
+    }
+    r = requests.get(url, headers=headers, params=params, timeout=60)
+    try:
+        if r.status_code != 200:
+            return set()
+        data = r.json()
+        tree = data.get("tree", []) if isinstance(data, dict) else []
+        out: set[str] = set()
+        prefix_norm = prefix.rstrip("/") + "/"
+        for entry in tree:
+            if not isinstance(entry, dict):
+                continue
+            if entry.get("type") != "blob":
+                continue
+            path = entry.get("path")
+            if isinstance(path, str) and path.startswith(prefix_norm):
+                out.add(path)
+        return out
+    finally:
+        r.close()
+
+
+def sync_archives_from_github() -> int:
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    remote_paths = fetch_github_prefix_tree(GITHUB_ARCHIVE_PATH)
+    downloaded = 0
+    for repo_path in sorted(remote_paths):
+        rel = repo_path[len(f"{GITHUB_ARCHIVE_PATH}/") :]
+        local_path = ARCHIVE_DIR / rel
+        if local_path.exists():
+            continue
+        resp = github_get_file(repo_path)
+        if not (isinstance(resp, dict) and "content" in resp):
+            continue
+        try:
+            data = base64.b64decode(resp["content"])
+            local_path.parent.mkdir(parents=True, exist_ok=True)
+            local_path.write_bytes(data)
+            downloaded += 1
+            _github_stat_add("archives_downloaded", 1)
+        except Exception:
+            continue
+    if downloaded:
+        print(f"[ARCHIVE] downloaded {downloaded} missing archive(s) from GitHub")
+    return downloaded
+
+
+def sync_archives_to_github() -> int:
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    remote_paths = fetch_github_prefix_tree(GITHUB_ARCHIVE_PATH)
+    uploaded = 0
+    for local_path in sorted(ARCHIVE_DIR.rglob("*.zip")):
+        rel = local_path.relative_to(ARCHIVE_DIR).as_posix()
+        repo_path = f"{GITHUB_ARCHIVE_PATH}/{rel}"
+        if repo_path in remote_paths:
+            continue
+        if github_put_file(repo_path, local_path.read_bytes(), message=f"archive {local_path.name}"):
+            uploaded += 1
+            _github_stat_add("archives_uploaded", 1)
+    if uploaded:
+        print(f"[ARCHIVE] uploaded {uploaded} archive(s) to GitHub")
+    return uploaded
+
+
+def sync_archives_bidirectional() -> None:
+    sync_archives_from_github()
+    sync_archives_to_github()
+
+
+_HTML_PAGE_NUM_RE = re.compile(r'page-link--direct[^>]*>\s*(\d+)\s*<', re.IGNORECASE)
+_HTML_DETAIL_HREF_RE = re.compile(r'href=[\"\'](/detail/[^\"\'\\s>]+)[\"\']', re.IGNORECASE)
+
+
+def _join_base_url(base_url: str, href_or_url: str) -> str:
+    base_url = base_url.rstrip("/")
+    href_or_url = href_or_url.strip()
+    if href_or_url.startswith("http://") or href_or_url.startswith("https://"):
+        return href_or_url
+    if not href_or_url.startswith("/"):
+        href_or_url = "/" + href_or_url
+    return f"{base_url}{href_or_url}"
+
+
+def _set_query_param(url: str, key: str, value: str) -> str:
+    parsed = urlparse(url)
+    query_pairs = [(k, v) for (k, v) in parse_qsl(parsed.query, keep_blank_values=True) if k != key]
+    query_pairs.append((key, value))
+    new_query = urlencode(query_pairs, doseq=True)
+    return urlunparse(parsed._replace(query=new_query))
+
+
+def _try_int(value: Any) -> int | None:
+    try:
+        if value is None or isinstance(value, bool):
+            return None
+        return int(value)
+    except Exception:
+        return None
+
+
+def _detect_max_page_index(payload_or_html: Any) -> int:
+    if isinstance(payload_or_html, dict):
+        max_page = _try_int(payload_or_html.get("max_page"))
+        if max_page is not None:
+            return max_page
+    if isinstance(payload_or_html, str):
+        nums = [int(x) for x in _HTML_PAGE_NUM_RE.findall(payload_or_html)]
+        if nums:
+            return max(0, max(nums) - 1)
+    return 0
+
+
+def _extract_pairs_from_html(html: str) -> list[tuple[str, str]]:
+    pairs: list[tuple[str, str]] = []
+    for href in _HTML_DETAIL_HREF_RE.findall(html):
+        m = re.search(r"/detail/([^/]+)/", href, re.IGNORECASE)
+        if not m:
+            continue
+        listing_id = m.group(1).strip().upper()
+        if listing_id:
+            pairs.append((listing_id, href))
+    return pairs
+
+
+def _iter_name_path_pairs(value: Any):
+    if isinstance(value, dict):
+        name = value.get("name")
+        path = value.get("path")
+        if isinstance(name, str) and isinstance(path, str):
+            yield (name.strip(), path.strip())
+        for v in value.values():
+            yield from _iter_name_path_pairs(v)
+        return
+    if isinstance(value, list):
+        for item in value:
+            yield from _iter_name_path_pairs(item)
+
+
+def fetch_url(url: str, timeout_s: int, retries: int) -> str:
+    last_exc: Exception | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            r = requests.get(url, timeout=(min(10, timeout_s), timeout_s))
+            try:
+                if r.status_code in (429, 500, 502, 503, 504):
+                    if attempt < retries:
+                        retry_after = r.headers.get("Retry-After") or r.headers.get("retry-after") or ""
+                        try:
+                            wait = float(retry_after) if retry_after else (0.75 * (2 ** (attempt - 1)))
+                        except Exception:
+                            wait = 0.75 * (2 ** (attempt - 1))
+                        time.sleep(min(10.0, max(0.25, wait)))
+                        continue
+                r.raise_for_status()
+                return r.text
+            finally:
+                r.close()
+        except Exception as e:
+            last_exc = e
+            if attempt >= retries:
+                break
+            time.sleep(min(10.0, 0.75 * (2 ** (attempt - 1))))
+    raise RuntimeError(f"GET failed after {retries} attempts: {url} ({last_exc})") from last_exc
+
+
+def fetch_all_category_pages(url: str, raw_dir: Path, timeout_s: int, retries: int) -> tuple[Path, int]:
+    raw_dir.mkdir(parents=True, exist_ok=True)
+    page0_url = _set_query_param(url, "page", "0")
+    try:
+        page0_text = fetch_url(page0_url, timeout_s=timeout_s, retries=retries)
+        used_page0_url = page0_url
+    except Exception:
+        page0_text = fetch_url(url, timeout_s=timeout_s, retries=retries)
+        used_page0_url = url
+
+    (raw_dir / "category_raw.txt").write_text(page0_text, encoding="utf-8")
+    is_json = page0_text.lstrip().startswith(("{", "["))
+
+    if is_json:
+        page0_payload = json.loads(page0_text)
+        max_page_index = _detect_max_page_index(page0_payload)
+        pages: list[Any] = [page0_payload]
+        for page_index in range(1, max(0, max_page_index) + 1):
+            page_url = _set_query_param(used_page0_url, "page", str(page_index))
+            payload = json.loads(fetch_url(page_url, timeout_s=timeout_s, retries=retries))
+            pages.append(payload)
+            (raw_dir / f"category_page_{page_index}.json").write_text(
+                json.dumps(payload, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
+        combined = {"max_page": max_page_index, "pages": pages, "source_url": url}
+    else:
+        max_page_index = _detect_max_page_index(page0_text)
+        all_pairs = _extract_pairs_from_html(page0_text)
+        for page_index in range(1, max(0, max_page_index) + 1):
+            page_url = _set_query_param(used_page0_url, "page", str(page_index))
+            html = fetch_url(page_url, timeout_s=timeout_s, retries=retries)
+            (raw_dir / f"category_page_{page_index}.html").write_text(html, encoding="utf-8")
+            all_pairs.extend(_extract_pairs_from_html(html))
+        combined = {
+            "max_page": max_page_index,
+            "items": [{"name": listing_id, "path": href} for listing_id, href in all_pairs],
+            "source_url": url,
+        }
+
+    combined_path = raw_dir / "category_raw_all.json"
+    combined_path.write_text(json.dumps(combined, ensure_ascii=False) + "\n", encoding="utf-8")
+    return combined_path, max_page_index
+
+
+def analyze_category_json(
+    input_path: Path,
+    out_json_path: Path,
+    out_links_path: Path,
+    out_links_json_path: Path,
+    base_url: str,
+) -> int:
+    data = json.loads(input_path.read_text(encoding="utf-8"))
+    out_json_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    seen: set[tuple[str, str]] = set()
+    pairs: list[tuple[str, str]] = []
+    for name, path in _iter_name_path_pairs(data):
+        if not name or not path:
+            continue
+        key = (name.strip().upper(), path.strip())
+        if key in seen:
+            continue
+        seen.add(key)
+        pairs.append(key)
+    pairs.sort(key=lambda x: (x[0], x[1]))
+
+    out_links_path.write_text("".join(f"{listing_id}\t{path}\n" for listing_id, path in pairs), encoding="utf-8")
+    links_json = [{"id": listing_id, "link": _join_base_url(base_url, path)} for listing_id, path in pairs]
+    out_links_json_path.write_text(json.dumps(links_json, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return len(pairs)
 
 
 def scan_live_ids(
@@ -1492,7 +1931,7 @@ def scan_live_ids(
     retries: int,
 ) -> dict[str, str]:
     """
-    Returns {id: url} from the live category scans.
+    Returns {id: url} from category scans.
     Writes raw/debug artifacts under TechLiquidators Listings/Raw/<Category>/...
     """
     out: dict[str, str] = {}
@@ -1503,8 +1942,8 @@ def scan_live_ids(
             continue
         raw_dir = RAW_DIR / category_name
         raw_dir.mkdir(parents=True, exist_ok=True)
-        raw_out_all, max_page = live_base.fetch_all_category_pages(
-            url,
+        raw_out_all, max_page = fetch_all_category_pages(
+            url=url,
             raw_dir=raw_dir,
             timeout_s=timeout_s,
             retries=retries,
@@ -1512,7 +1951,7 @@ def scan_live_ids(
         listings_out = raw_dir / "category_listings.txt"
         links_out = raw_dir / "category_links.txt"
         links_json_out = raw_dir / "category_links.json"
-        pair_count = live_base.analyze_json(raw_out_all, listings_out, links_out, links_json_out, base_url=base_url)
+        pair_count = analyze_category_json(raw_out_all, listings_out, links_out, links_json_out, base_url=base_url)
         try:
             links = json.loads(links_json_out.read_text(encoding="utf-8"))
         except Exception:
@@ -1527,9 +1966,8 @@ def scan_live_ids(
                     continue
                 listing_id = listing_id.strip().upper()
                 link = link.strip()
-                if not listing_id or not link:
-                    continue
-                out[listing_id] = live_base._join_base_url(base_url, link)
+                if listing_id and link:
+                    out[listing_id] = _join_base_url(base_url, link)
         print(f"[SCAN] {category_name}: pages=0..{max(0, int(max_page))} pairs={pair_count}")
     return out
 
@@ -1575,6 +2013,7 @@ def fetch_detail(
     last_exc: Exception | None = None
     for attempt in range(1, retries + 1):
         try:
+            print(f"[FETCH] {listing_id} attempt={attempt}/{retries}")
             state = session_state or SESSION_STATE
             enforce_rate_limit(state)
             session.headers["User-Agent"] = random.choice(USER_AGENTS)
@@ -1590,11 +2029,16 @@ def fetch_detail(
             try:
                 if r.status_code == 200:
                     data = r.json()
+                    if isinstance(data, dict) and isinstance(data.get("auction"), dict):
+                        print(f"[OK] {listing_id} detail+auction")
+                    else:
+                        print(f"[WARN] {listing_id} detail without auction payload")
                     time.sleep(random.uniform(*delay_range))
                     if random.random() < 0.05:
                         time.sleep(random.uniform(3, 8))
                     return data
                 if r.status_code == 404:
+                    print(f"[WARN] {listing_id} not found (404)")
                     return None
                 if r.status_code == 429:
                     retry_after = r.headers.get("Retry-After") or r.headers.get("retry-after") or "2"
@@ -1658,6 +2102,19 @@ def extract_category(detail: dict[str, Any]) -> str:
     return "Unknown"
 
 
+def _remove_listing_state_dirs(root: Path, listing_id: str) -> None:
+    if not root.exists():
+        return
+    for p in root.rglob(listing_id):
+        if not p.is_dir():
+            continue
+        try:
+            shutil.rmtree(p)
+            mark_changed(root)
+        except Exception:
+            continue
+
+
 def write_listing_jsons(listing_id: str, detail: dict[str, Any]) -> tuple[Path, Path | None, Path | None]:
     category = extract_category(detail)
     condition = extract_condition(detail)
@@ -1683,28 +2140,66 @@ def write_listing_jsons(listing_id: str, detail: dict[str, Any]) -> tuple[Path, 
         live_dest = LIVE_DIR / category / condition / listing_id
         shutil.copytree(base_dir, live_dest, dirs_exist_ok=True)
         mark_changed(live_dest)
+        _remove_listing_state_dirs(SOLD_DIR, listing_id)
     elif active is False:
         sold_dest = SOLD_DIR / category / condition / listing_id
         shutil.copytree(base_dir, sold_dest, dirs_exist_ok=True)
         mark_changed(sold_dest)
+        _remove_listing_state_dirs(LIVE_DIR, listing_id)
     return base_dir, live_dest, sold_dest
 
 
 def ids_to_process(
     *,
     ids_in_file: set[str],
-    processed_ids: set[str],
+    complete_ids: set[str],
+    local_state: dict[str, bool | None],
+    live_ids: set[str],
     failed_ids: set[str],
     missing_ids: set[str],
 ) -> list[str]:
-    todo = (ids_in_file | (failed_ids & ids_in_file)) - processed_ids - missing_ids
-    return sorted([i for i in todo if i])
+    todo: set[str] = set()
+    for listing_id in ids_in_file:
+        lid = listing_id.strip().upper()
+        if not lid:
+            continue
+        if lid in live_ids:
+            # Always refresh currently live auctions.
+            todo.add(lid)
+            continue
+        if lid in missing_ids:
+            continue
+        known_state = local_state.get(lid)
+        if known_state is False:
+            # Sold listings are fetched once and then left unchanged.
+            continue
+        if lid in failed_ids:
+            todo.add(lid)
+            continue
+        if lid not in complete_ids:
+            # Not marked complete by GitHub source-of-truth yet.
+            todo.add(lid)
+            continue
+        if known_state is True:
+            # Previously-live entries are refreshed until they settle.
+            todo.add(lid)
+    return sorted(todo)
 
 
 def run_loop(args: argparse.Namespace) -> int:
     global last_archive_date
     ensure_dirs()
     migrate_old_layout()
+    session_stats: dict[str, int] = {
+        "cycles": 0,
+        "live_seen": 0,
+        "queue_total": 0,
+        "processed_ok": 0,
+        "failed": 0,
+        "missing": 0,
+        "live_refreshed": 0,
+        "sold_written": 0,
+    }
 
     # GitHub is the primary storage: pull current lists first, then keep them in sync.
     url_map: dict[str, str] = {}
@@ -1726,6 +2221,7 @@ def run_loop(args: argparse.Namespace) -> int:
     sync_db_to_github()
     generate_db_toc_snapshot()
     sync_db_toc_to_github()
+    sync_archives_bidirectional()
 
     categories: list[dict[str, str]]
     if args.categories_file:
@@ -1734,25 +2230,27 @@ def run_loop(args: argparse.Namespace) -> int:
             raise RuntimeError("--categories-file must be a JSON array")
         categories = [x for x in loaded if isinstance(x, dict)]
     else:
-        categories = list(live_base.DEFAULT_CATEGORIES)
+        categories = list(DEFAULT_CATEGORIES)
 
     sess = create_detail_session(args.user_agent)
     prime_session(sess, timeout_s=args.timeout)
 
     processed_ids = load_processed_ids()
+    local_state = load_local_listing_state_map()
+    id_complete_map = parse_id_url_map_text(github_get_file_text(ID_COMPLETE_REPO_PATH) or "")
+    complete_ids = set(id_complete_map.keys())
     # Refresh URL map (bootstrap may have merged remote state), then write + sync list files.
-    url_map = {**url_map, **load_processed_map(PROCESSED_IDS_FILE)}
+    url_map = merge_id_url_maps(id_complete_map, merge_id_url_maps(load_processed_map(PROCESSED_IDS_FILE), url_map))
     write_processed_ids_file(processed_ids, url_map)
-    cleanup_id_complete_once(url_map)
-    _append_id_set(ID_COMPLETE_FILE, processed_ids)
     update_id_complete_file(processed_ids, url_map)
-    reconcile_orphan_id_complete_ids(url_map)
     sync_lists_to_github(url_map=url_map, processed_ids=processed_ids)
     failed_ids = _load_id_set(FAILED_IDS_FILE)
     missing_ids = _load_id_set(MISSING_IDS_FILE)
     base_interval = args.scan_interval_s
 
     while True:
+        _reset_github_cycle_stats()
+        session_stats["cycles"] += 1
         cycle_started = time.time()
         jitter = random.uniform(-0.2, 0.2) * base_interval
         adjusted_interval = max(5, base_interval + jitter)
@@ -1760,10 +2258,16 @@ def run_loop(args: argparse.Namespace) -> int:
 
         # 0) Pull any list changes from GitHub (multi-environment friendliness).
         try:
+            downloaded = sync_db_from_github()
+            if downloaded:
+                local_state = load_local_listing_state_map()
             boot_map = bootstrap_lists_from_github(timeout_s=args.timeout)
             for lid, url in boot_map.items():
                 if lid not in url_map or not url_map[lid]:
                     url_map[lid] = url
+            id_complete_map = parse_id_url_map_text(github_get_file_text(ID_COMPLETE_REPO_PATH) or "")
+            complete_ids = set(id_complete_map.keys())
+            url_map = merge_id_url_maps(id_complete_map, url_map)
         except Exception as e:
             print(f"[GITHUB] refresh lists failed: {e}")
 
@@ -1776,6 +2280,8 @@ def run_loop(args: argparse.Namespace) -> int:
         print_db_stats()
         live_map = scan_live_ids(categories, base_url=args.base_url, timeout_s=args.timeout, retries=args.retries)
         url_map.update(live_map)
+        live_ids = set(live_map.keys())
+        session_stats["live_seen"] += len(live_ids)
         new_items = compute_new_items(live_map, ids_set)
         if new_items:
             for it in new_items:
@@ -1790,7 +2296,9 @@ def run_loop(args: argparse.Namespace) -> int:
         ids_in_file = set(ids_set)
         todo = ids_to_process(
             ids_in_file=ids_in_file,
-            processed_ids=processed_ids,
+            complete_ids=complete_ids,
+            local_state=local_state,
+            live_ids=live_ids,
             failed_ids=failed_ids,
             missing_ids=missing_ids,
         )
@@ -1803,6 +2311,7 @@ def run_loop(args: argparse.Namespace) -> int:
             continue
 
         total_queue = len(todo)
+        session_stats["queue_total"] += total_queue
         print(f"[DETAIL] queue={total_queue}")
         progress_next = time.time()
         current_id = ""
@@ -1815,15 +2324,12 @@ def run_loop(args: argparse.Namespace) -> int:
         next_reload_check = time.time() + max(0.5, float(args.ids_reload_s))
 
         for listing_id in todo:
-            if time.time() >= deadline:
-                break
             listing_id = listing_id.strip().upper()
             if not listing_id:
                 continue
-            if listing_id in processed_ids:
-                print(f"[SKIP] {listing_id} already exists")
-                continue
-            if listing_id in missing_ids or listing_id in missing_this_cycle:
+            listing_known_state = local_state.get(listing_id)
+            refresh_live = listing_id in live_ids or listing_known_state is True
+            if listing_id in missing_ids and not refresh_live:
                 continue
 
             current_id = listing_id
@@ -1842,7 +2348,9 @@ def run_loop(args: argparse.Namespace) -> int:
                     ids_in_file = set(ids_set)
                     extra = ids_to_process(
                         ids_in_file=ids_in_file,
-                        processed_ids=processed_ids | processed_this_cycle,
+                        complete_ids=complete_ids | processed_this_cycle,
+                        local_state=local_state,
+                        live_ids=live_ids,
                         failed_ids=failed_ids | failed_this_cycle,
                         missing_ids=missing_ids | missing_this_cycle,
                     )
@@ -1862,10 +2370,6 @@ def run_loop(args: argparse.Namespace) -> int:
                 if detail is None:
                     missing_this_cycle.add(listing_id)
                     continue
-                if (ALL_DIR / extract_category(detail) / extract_condition(detail) / listing_id).exists():
-                    print(f"[SKIP] {listing_id} already exists")
-                    processed_ids.add(listing_id)
-                    continue
                 base_dir, live_dir, sold_dir = write_listing_jsons(listing_id, detail)
                 toc_records_this_cycle.append(
                     build_db_toc_record(
@@ -1877,6 +2381,12 @@ def run_loop(args: argparse.Namespace) -> int:
                     )
                 )
                 processed_this_cycle.add(listing_id)
+                if listing_id in live_ids:
+                    session_stats["live_refreshed"] += 1
+                detail_active = detail.get("active_auction")
+                local_state[listing_id] = detail_active if isinstance(detail_active, bool) else None
+                if detail_active is False:
+                    session_stats["sold_written"] += 1
                 if listing_id not in url_map:
                     url_map[listing_id] = _default_listing_url(listing_id)
                 if listing_id in failed_ids:
@@ -1902,8 +2412,8 @@ def run_loop(args: argparse.Namespace) -> int:
 
         if processed_this_cycle:
             processed_ids |= processed_this_cycle
-            _append_id_set(ID_COMPLETE_FILE, processed_this_cycle)
             update_id_complete_file(processed_this_cycle, url_map)
+            complete_ids |= processed_this_cycle
             write_processed_ids_file(processed_ids, url_map)
             github_upsert_file(PROCESSED_IDS_REPO_PATH, PROCESSED_IDS_FILE.read_bytes(), message="sync processed_ids.txt")
             append_db_toc_records(toc_records_this_cycle)
@@ -1911,15 +2421,18 @@ def run_loop(args: argparse.Namespace) -> int:
 
         print(f"\n[DETAIL] completed {total_queue} IDs")
         print("[STATE] All details fetched. Entering idle until next scan.")
+        session_stats["processed_ok"] += len(processed_this_cycle)
         if failed_this_cycle:
             failed_ids |= failed_this_cycle
             _append_id_set(FAILED_IDS_FILE, failed_this_cycle)
             github_upsert_file(FAILED_IDS_REPO_PATH, FAILED_IDS_FILE.read_bytes(), message="sync failed_ids.txt")
+            session_stats["failed"] += len(failed_this_cycle)
 
         if missing_this_cycle:
             missing_ids |= missing_this_cycle
             _append_id_set(MISSING_IDS_FILE, missing_this_cycle)
             github_upsert_file(MISSING_IDS_REPO_PATH, MISSING_IDS_FILE.read_bytes(), message="sync missing_ids.txt")
+            session_stats["missing"] += len(missing_this_cycle)
 
         remaining = max(0.0, deadline - time.time())
         if remaining > 0:
@@ -1935,6 +2448,29 @@ def run_loop(args: argparse.Namespace) -> int:
         sync_db_to_github()
         generate_db_toc_snapshot()
         sync_db_toc_to_github()
+        sync_archives_bidirectional()
+        print(
+            "[GITHUB CYCLE] "
+            f"upsert_ok={github_cycle_stats.get('github_upsert_success', 0)} "
+            f"upsert_fail={github_cycle_stats.get('github_upsert_failed', 0)} "
+            f"put_ok={github_cycle_stats.get('github_put_success', 0)} "
+            f"db_dl={github_cycle_stats.get('db_files_downloaded', 0)} "
+            f"db_ul={github_cycle_stats.get('db_files_uploaded', 0)} "
+            f"toc_synced={github_cycle_stats.get('db_toc_synced', 0)} "
+            f"archives_dl={github_cycle_stats.get('archives_downloaded', 0)} "
+            f"archives_ul={github_cycle_stats.get('archives_uploaded', 0)}"
+        )
+        print(
+            "[SESSION] "
+            f"cycles={session_stats['cycles']} "
+            f"live_seen={session_stats['live_seen']} "
+            f"queue={session_stats['queue_total']} "
+            f"ok={session_stats['processed_ok']} "
+            f"failed={session_stats['failed']} "
+            f"missing={session_stats['missing']} "
+            f"live_refreshed={session_stats['live_refreshed']} "
+            f"sold_written={session_stats['sold_written']}"
+        )
 
 
 def main(argv: list[str] | None = None) -> int:
