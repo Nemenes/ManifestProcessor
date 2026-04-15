@@ -1,0 +1,34 @@
+{
+  "auction_id": 322668,
+  "auction_starts_at": "2026-04-14T15:00:32.932Z",
+  "auction_ends_at": "2026-04-16T15:15:00.000Z",
+  "auction_payment_due_at": "2026-04-20T15:15:00.000Z",
+  "checkoutable": false,
+  "fixed_price_cents": null,
+  "current_price_cents": 97304,
+  "new_bid_path": "/detail/PTRF65272/?place_bid_form=1",
+  "number_of_bids": 1,
+  "winning_bid_amount_cents": 97304,
+  "reserve_price_cents": 97304,
+  "runner_up_bid_amount_cents": null,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 20000,
+  "current_minimum_bid_cents": 98304,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "MU****************",
+      "bid_amount_cents": 97304,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-15T20:49:28.158Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "MU****************",
+    "bid_amount_cents": 97304,
+    "bid_type": "system_bid",
+    "created_at": "2026-04-15T20:49:28.158Z",
+    "deleted_at": null
+  }
+}
