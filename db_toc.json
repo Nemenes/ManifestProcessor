@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-16T16:09:28.724565+00:00",
+  "generated_at": "2026-04-16T16:20:28.418268+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -266,6 +266,7 @@
       "PTRF66580",
       "PTRD16151",
       "PTRG06866",
+      "PTRF71646",
       "PTRF49800",
       "PTRF76081",
       "PTRF76284",
@@ -802,10 +803,11 @@
       "id": "PTRF71646",
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-16T15:51:57.453Z",
-      "active_auction": false,
+      "auction_ends_at": "2026-04-16T15:40:00.000Z",
+      "active_auction": true,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF71646",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF71646",
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF71646"
       }
     },
@@ -2701,7 +2703,7 @@
     "unique_ids": 204,
     "by_state_unique_ids": {
       "All": 204,
-      "Live": 90,
+      "Live": 91,
       "Sold": 131
     }
   },
