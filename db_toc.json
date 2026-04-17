@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-17T15:39:46.202832+00:00",
+  "generated_at": "2026-04-17T15:48:57.739900+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -269,7 +269,7 @@
       "PTRG06866",
       "PTRF71646",
       "PTRF73502",
-      "PTRF66342",
+      "PTRF73109",
       "PTRF66585",
       "PTRF14462",
       "PTRF73523",
@@ -443,7 +443,8 @@
       "PTRG06866",
       "PTRF71646",
       "PTRF73502",
-      "PTRF73109"
+      "PTRF73109",
+      "PTRF66342"
     ]
   },
   "listings": {
@@ -881,10 +882,10 @@
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-17T15:35:00.000Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF66342",
-        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF66342"
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF66342"
       }
     },
     "PTRF73109": {
@@ -892,9 +893,10 @@
       "category": "PC Gaming Accessories",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-17T15:25:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/PC Gaming Accessories/Uninspected Returns/PTRF73109",
+        "Live": "Live/PC Gaming Accessories/Uninspected Returns/PTRF73109",
         "Sold": "Sold/PC Gaming Accessories/Uninspected Returns/PTRF73109"
       }
     },
@@ -2771,7 +2773,7 @@
     "by_state_unique_ids": {
       "All": 209,
       "Live": 95,
-      "Sold": 133
+      "Sold": 134
     }
   },
   "pretty": true
