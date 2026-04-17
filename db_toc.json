@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-17T15:06:07.080430+00:00",
+  "generated_at": "2026-04-17T15:18:46.880611+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -206,7 +206,12 @@
       "PTRF76081",
       "PTRF90521",
       "PTRD09236",
-      "PTRF49800"
+      "PTRF49800",
+      "PTRG06770",
+      "PTRG06772",
+      "PTRF65293",
+      "PTRF85932",
+      "PTRF85915"
     ],
     "Live": [
       "PTRG08032",
@@ -299,7 +304,12 @@
       "PTRF76081",
       "PTRF90521",
       "PTRD09236",
-      "PTRF49800"
+      "PTRF49800",
+      "PTRG06770",
+      "PTRG06772",
+      "PTRF65293",
+      "PTRF85932",
+      "PTRF85915"
     ],
     "Sold": [
       "PTRE93550",
@@ -436,6 +446,61 @@
     ]
   },
   "listings": {
+    "PTRF85915": {
+      "id": "PTRF85915",
+      "category": "PC Gaming Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-21T16:00:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/PC Gaming Accessories/Uninspected Returns/PTRF85915",
+        "Live": "Live/PC Gaming Accessories/Uninspected Returns/PTRF85915"
+      }
+    },
+    "PTRF85932": {
+      "id": "PTRF85932",
+      "category": "Monitors",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-21T15:40:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Monitors/Uninspected Returns/PTRF85932",
+        "Live": "Live/Monitors/Uninspected Returns/PTRF85932"
+      }
+    },
+    "PTRF65293": {
+      "id": "PTRF65293",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-21T15:15:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF65293",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65293"
+      }
+    },
+    "PTRG06770": {
+      "id": "PTRG06770",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-21T15:10:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06770",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06770"
+      }
+    },
+    "PTRG06772": {
+      "id": "PTRG06772",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-21T15:10:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06772",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06772"
+      }
+    },
     "PTRD09236": {
       "id": "PTRD09236",
       "category": "Computer Accessories",
@@ -2700,10 +2765,10 @@
     }
   },
   "stats": {
-    "unique_ids": 204,
+    "unique_ids": 209,
     "by_state_unique_ids": {
-      "All": 204,
-      "Live": 91,
+      "All": 209,
+      "Live": 96,
       "Sold": 131
     }
   },
