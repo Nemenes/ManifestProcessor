@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-20T21:01:05.393701+00:00",
+  "generated_at": "2026-04-20T21:10:44.129224+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -175,10 +175,6 @@
       "PTRF65420",
       "PTRG00045",
       "PTRF66308",
-      "PTRF65323",
-      "PTRF65327",
-      "PTRD16151",
-      "PTRF66580",
       "PTRD16153",
       "PTRF30055",
       "PTRF43853",
@@ -216,7 +212,11 @@
       "PTRG06768",
       "PTRG06866",
       "PTRF73080",
-      "PTRF71646"
+      "PTRF71646",
+      "PTRD16151",
+      "PTRF65323",
+      "PTRF66580",
+      "PTRF65327"
     ],
     "Live": [
       "PTRG08032",
@@ -278,10 +278,6 @@
       "PTRF65420",
       "PTRG00045",
       "PTRF66308",
-      "PTRF65323",
-      "PTRF65327",
-      "PTRD16151",
-      "PTRF66580",
       "PTRD16153",
       "PTRF30055",
       "PTRF43853",
@@ -319,7 +315,11 @@
       "PTRG06768",
       "PTRG06866",
       "PTRF73080",
-      "PTRF71646"
+      "PTRF71646",
+      "PTRD16151",
+      "PTRF65323",
+      "PTRF66580",
+      "PTRF65327"
     ],
     "Sold": [
       "PTRE93550",
@@ -461,6 +461,50 @@
     ]
   },
   "listings": {
+    "PTRF65327": {
+      "id": "PTRF65327",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-22T21:55:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF65327",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65327"
+      }
+    },
+    "PTRF66580": {
+      "id": "PTRF66580",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-22T21:45:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF66580",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF66580"
+      }
+    },
+    "PTRF65323": {
+      "id": "PTRF65323",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-22T21:35:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF65323",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF65323"
+      }
+    },
+    "PTRD16151": {
+      "id": "PTRD16151",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-22T21:05:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRD16151",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRD16151"
+      }
+    },
     "PTRF71646": {
       "id": "PTRF71646",
       "category": "Printers & Scanners",
@@ -877,50 +921,6 @@
       "paths": {
         "All": "All/Computer Accessories/Uninspected Returns/PTRF43853",
         "Live": "Live/Computer Accessories/Uninspected Returns/PTRF43853"
-      }
-    },
-    "PTRF66580": {
-      "id": "PTRF66580",
-      "category": "Camera Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-20T19:00:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Camera Accessories/Uninspected Returns/PTRF66580",
-        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF66580"
-      }
-    },
-    "PTRD16151": {
-      "id": "PTRD16151",
-      "category": "Camera Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-20T18:25:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Camera Accessories/Uninspected Returns/PTRD16151",
-        "Live": "Live/Camera Accessories/Uninspected Returns/PTRD16151"
-      }
-    },
-    "PTRF65327": {
-      "id": "PTRF65327",
-      "category": "Camera Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-20T18:20:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Camera Accessories/Uninspected Returns/PTRF65327",
-        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65327"
-      }
-    },
-    "PTRF65323": {
-      "id": "PTRF65323",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-20T18:15:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF65323",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF65323"
       }
     },
     "PTRF66308": {
