@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-20T15:44:34.782897+00:00",
+  "generated_at": "2026-04-20T15:53:58.751347+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -277,7 +277,7 @@
       "PTRF66342",
       "PTRF73523",
       "PTRG06863",
-      "PTRF65420",
+      "PTRF85904",
       "PTRG00045",
       "PTRF66308",
       "PTRF65323",
@@ -455,7 +455,8 @@
       "PTRF66342",
       "PTRF73523",
       "PTRG06863",
-      "PTRF85904"
+      "PTRF85904",
+      "PTRF65420"
     ]
   },
   "listings": {
@@ -870,11 +871,22 @@
       "id": "PTRF66308",
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-20T15:45:00.000Z",
+      "auction_ends_at": "2026-04-20T15:48:09.630Z",
       "active_auction": true,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF66308",
         "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF66308"
+      }
+    },
+    "PTRG00045": {
+      "id": "PTRG00045",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-20T15:48:09.011Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG00045",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG00045"
       }
     },
     "PTRF65420": {
@@ -882,21 +894,10 @@
       "category": "Monitors",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-20T15:40:00.000Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/Monitors/Uninspected Returns/PTRF65420",
-        "Live": "Live/Monitors/Uninspected Returns/PTRF65420"
-      }
-    },
-    "PTRG00045": {
-      "id": "PTRG00045",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-20T15:40:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRG00045",
-        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG00045"
+        "Sold": "Sold/Monitors/Uninspected Returns/PTRF65420"
       }
     },
     "PTRF85904": {
@@ -904,9 +905,10 @@
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-20T15:35:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF85904",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF85904",
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF85904"
       }
     },
@@ -2831,7 +2833,7 @@
     "by_state_unique_ids": {
       "All": 213,
       "Live": 99,
-      "Sold": 137
+      "Sold": 138
     }
   },
   "pretty": true
