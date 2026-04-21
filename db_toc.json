@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-21T18:00:01.769014+00:00",
+  "generated_at": "2026-04-21T18:10:35.130751+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -162,7 +162,6 @@
       "PTRF71647",
       "PTRF72879",
       "PTRF72881",
-      "PTRF90521",
       "PTRG06962",
       "PTRD16174",
       "PTRF73424",
@@ -208,6 +207,7 @@
       "PTRF70298",
       "PTRF76284",
       "PTRF49800",
+      "PTRF90521",
       "PTRG00064",
       "PTRF30055",
       "PTRG08201",
@@ -272,7 +272,6 @@
       "PTRF71647",
       "PTRF72879",
       "PTRF72881",
-      "PTRF90521",
       "PTRG06962",
       "PTRD16174",
       "PTRF73424",
@@ -318,6 +317,7 @@
       "PTRF70298",
       "PTRF76284",
       "PTRF49800",
+      "PTRF90521",
       "PTRG00064",
       "PTRF30055",
       "PTRG08201",
@@ -463,7 +463,6 @@
       "PTRF72858",
       "PTRF65321",
       "PTRF72881",
-      "PTRF90521",
       "PTRF73502",
       "PTRF73109",
       "PTRF66342",
@@ -654,6 +653,17 @@
       "paths": {
         "All": "All/Computer Accessories/Uninspected Returns/PTRF49800",
         "Live": "Live/Computer Accessories/Uninspected Returns/PTRF49800"
+      }
+    },
+    "PTRF90521": {
+      "id": "PTRF90521",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-23T15:25:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF90521",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF90521"
       }
     },
     "PTRG00064": {
@@ -1174,18 +1184,6 @@
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF72881",
         "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF72881",
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF72881"
-      }
-    },
-    "PTRF90521": {
-      "id": "PTRF90521",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-14T15:45:00.000Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF90521",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF90521",
-        "Sold": "Sold/Home Theater Accessories/Uninspected Returns/PTRF90521"
       }
     },
     "PTRF72879": {
@@ -2945,7 +2943,7 @@
     "by_state_unique_ids": {
       "All": 221,
       "Live": 108,
-      "Sold": 141
+      "Sold": 140
     }
   },
   "pretty": true
