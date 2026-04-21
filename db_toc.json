@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-21T15:14:16.204845+00:00",
+  "generated_at": "2026-04-21T15:23:49.023778+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -285,8 +285,6 @@
       "PTRF65420",
       "PTRG00045",
       "PTRF66308",
-      "PTRG06770",
-      "PTRG06772",
       "PTRF65293",
       "PTRF85932",
       "PTRF85915",
@@ -471,7 +469,9 @@
       "PTRF85904",
       "PTRF65420",
       "PTRG00045",
-      "PTRF66308"
+      "PTRF66308",
+      "PTRG06770",
+      "PTRG06772"
     ]
   },
   "listings": {
@@ -992,26 +992,26 @@
         "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65293"
       }
     },
+    "PTRG06772": {
+      "id": "PTRG06772",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-21T15:14:09.187Z",
+      "active_auction": false,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06772",
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG06772"
+      }
+    },
     "PTRG06770": {
       "id": "PTRG06770",
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-21T15:10:00.000Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRG06770",
-        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06770"
-      }
-    },
-    "PTRG06772": {
-      "id": "PTRG06772",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-21T15:10:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06772",
-        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06772"
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG06770"
       }
     },
     "PTRF66308": {
@@ -2934,8 +2934,8 @@
     "unique_ids": 221,
     "by_state_unique_ids": {
       "All": 221,
-      "Live": 108,
-      "Sold": 136
+      "Live": 106,
+      "Sold": 138
     }
   },
   "pretty": true
