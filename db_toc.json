@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-21T18:10:35.130751+00:00",
+  "generated_at": "2026-04-21T18:22:04.636761+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -177,7 +177,6 @@
       "PTRF66308",
       "PTRG06770",
       "PTRG06772",
-      "PTRF65293",
       "PTRF85932",
       "PTRF85915",
       "PTRF14462",
@@ -223,7 +222,11 @@
       "PTRD09052",
       "PTRG08209",
       "PTRG00037",
-      "PTRF71650"
+      "PTRF71650",
+      "PTRF65293",
+      "PTRF65430",
+      "PTRF71651",
+      "PTRG08186"
     ],
     "Live": [
       "PTRG08032",
@@ -287,7 +290,6 @@
       "PTRF66308",
       "PTRG06770",
       "PTRG06772",
-      "PTRF65293",
       "PTRF85932",
       "PTRF85915",
       "PTRF14462",
@@ -333,7 +335,11 @@
       "PTRD09052",
       "PTRG08209",
       "PTRG00037",
-      "PTRF71650"
+      "PTRF71650",
+      "PTRF65293",
+      "PTRF65430",
+      "PTRF71651",
+      "PTRG08186"
     ],
     "Sold": [
       "PTRE93550",
@@ -479,6 +485,50 @@
     ]
   },
   "listings": {
+    "PTRG08186": {
+      "id": "PTRG08186",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-23T19:00:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRG08186",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRG08186"
+      }
+    },
+    "PTRF71651": {
+      "id": "PTRF71651",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-23T18:20:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRF71651",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF71651"
+      }
+    },
+    "PTRF65293": {
+      "id": "PTRF65293",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-23T18:15:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF65293",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65293"
+      }
+    },
+    "PTRF65430": {
+      "id": "PTRF65430",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-23T18:15:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRF65430",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF65430"
+      }
+    },
     "PTRF71650": {
       "id": "PTRF71650",
       "category": "Printers & Scanners",
@@ -985,17 +1035,6 @@
         "All": "All/Monitors/Uninspected Returns/PTRF85932",
         "Live": "Live/Monitors/Uninspected Returns/PTRF85932",
         "Sold": "Sold/Monitors/Uninspected Returns/PTRF85932"
-      }
-    },
-    "PTRF65293": {
-      "id": "PTRF65293",
-      "category": "Camera Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-21T15:15:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Camera Accessories/Uninspected Returns/PTRF65293",
-        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65293"
       }
     },
     "PTRG06770": {
@@ -2939,10 +2978,10 @@
     }
   },
   "stats": {
-    "unique_ids": 221,
+    "unique_ids": 224,
     "by_state_unique_ids": {
-      "All": 221,
-      "Live": 108,
+      "All": 224,
+      "Live": 111,
       "Sold": 140
     }
   },
