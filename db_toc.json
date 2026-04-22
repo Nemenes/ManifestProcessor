@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-22T01:17:48.074199+00:00",
+  "generated_at": "2026-04-22T01:28:51.138294+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -182,10 +182,10 @@
       "PTRG06769",
       "PTRF65413",
       "PTRF14463",
+      "PTRF65422",
       "PTRF70923",
       "PTRF86665",
       "PTRG07542",
-      "PTRF65422",
       "PTRF65272",
       "PTRG06768",
       "PTRG06866",
@@ -295,6 +295,7 @@
       "PTRG06769",
       "PTRF65413",
       "PTRF14463",
+      "PTRF65422",
       "PTRF86665",
       "PTRG07542",
       "PTRF65272",
@@ -481,8 +482,8 @@
       "PTRF85932",
       "PTRF85915",
       "PTRG06769",
-      "PTRF70923",
-      "PTRF65422"
+      "PTRF65422",
+      "PTRF70923"
     ]
   },
   "listings": {
@@ -937,17 +938,6 @@
         "Live": "Live/Monitors/Uninspected Returns/PTRG06768"
       }
     },
-    "PTRF65422": {
-      "id": "PTRF65422",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-22T01:06:36.635Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRF65422",
-        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF65422"
-      }
-    },
     "PTRF86665": {
       "id": "PTRF86665",
       "category": "Camera Accessories",
@@ -979,6 +969,18 @@
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF70923",
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF70923"
+      }
+    },
+    "PTRF65422": {
+      "id": "PTRF65422",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-22T00:55:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRF65422",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF65422",
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF65422"
       }
     },
     "PTRF14463": {
@@ -2983,7 +2985,7 @@
     "unique_ids": 224,
     "by_state_unique_ids": {
       "All": 224,
-      "Live": 109,
+      "Live": 110,
       "Sold": 143
     }
   },
