@@ -1,0 +1,1418 @@
+{
+  "id": 327715,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 212227,
+  "auction": {
+    "auction_id": 323582,
+    "auction_starts_at": "2026-04-18T15:00:44.726Z",
+    "auction_ends_at": "2026-04-22T00:31:48.300Z",
+    "auction_payment_due_at": "2026-04-24T00:25:00.000Z",
+    "checkoutable": true,
+    "fixed_price_cents": null,
+    "current_price_cents": 100100,
+    "new_bid_path": "/detail/PTRG06769/?place_bid_form=1",
+    "number_of_bids": 11,
+    "winning_bid_amount_cents": 100100,
+    "reserve_price_cents": 63238,
+    "runner_up_bid_amount_cents": 98200,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 102600,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 100100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-22T00:27:48.341Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 98200,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-22T00:26:55.825Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 97100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-22T00:26:48.353Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 96100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-22T00:26:48.333Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 94100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-22T00:23:58.091Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 93100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-22T00:23:37.701Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 91100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-22T00:22:56.953Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 86500,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-22T00:21:53.993Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Al**********",
+        "bid_amount_cents": 85500,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-22T00:21:25.530Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja*************",
+        "bid_amount_cents": 83100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-21T13:56:16.630Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "MU****************",
+        "bid_amount_cents": 63238,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-21T04:25:06.471Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Al**********",
+      "bid_amount_cents": 100100,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-22T00:27:48.341Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-04-18T15:00:44.412Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 811582,
+  "first_activated_at": "2026-04-18T15:00:44.401Z",
+  "flags": [],
+  "initial_asking_price_cents": 249679,
+  "last_activated_at": "2026-04-18T15:00:44.401Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "884116369967",
+      "title": "ALIENWARE 25\" GAMING",
+      "msrp_cents": 37999,
+      "extended_msrp_cents": 37999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Alienware",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "192876803059",
+      "title": "ASUS MONITOR - VG259",
+      "msrp_cents": 31999,
+      "extended_msrp_cents": 31999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855154590",
+      "title": "LOGITECH SLIM FOLIO",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810056140960",
+      "title": "RAZER KIYO PRO",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Razer",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116395911",
+      "title": "DELL 32 CURVED GAMIN",
+      "msrp_cents": 40999,
+      "extended_msrp_cents": 40999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "813682027612",
+      "title": "ARCTIS NOVA PRO WIRE",
+      "msrp_cents": 27999,
+      "extended_msrp_cents": 27999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "SteelSeries",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "850005352372",
+      "title": "GMMK PRO BAREBONE ME",
+      "msrp_cents": 16999,
+      "extended_msrp_cents": 16999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Glorious",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195174050347",
+      "title": "27\" ULTRAGEAR OLED",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "LG",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276779072",
+      "title": "GALAXY S9 ULTRA BOOK",
+      "msrp_cents": 34999,
+      "extended_msrp_cents": 34999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523034002",
+      "title": "GIGABYTE Z790 AORUS",
+      "msrp_cents": 23999,
+      "extended_msrp_cents": 47998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889523041703",
+      "title": "GIGABYTE B650 EAGLE",
+      "msrp_cents": 17999,
+      "extended_msrp_cents": 17999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "GIGABYTE",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840408300056",
+      "title": "GMMK3 PRO HE WIRELES",
+      "msrp_cents": 36999,
+      "extended_msrp_cents": 36999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Glorious",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840408300247",
+      "title": "GMMK 3 65% PREBUILT",
+      "msrp_cents": 11999,
+      "extended_msrp_cents": 11999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Glorious",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883857692",
+      "title": "OVER-EAR NOISE CANCE",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 4999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Belkin",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855195234",
+      "title": "COMBO TOUCH FOR IPAD",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "Tablet Accessories",
+        "bulq_id": 110,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810164140098",
+      "title": "ARCTIS GAMEBUDS",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "SteelSeries",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810052988221",
+      "title": "APEX PRO TKL WIRELES",
+      "msrp_cents": 26999,
+      "extended_msrp_cents": 26999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "SteelSeries",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6975337033196",
+      "title": "BAMBU LAB P1S COMBO",
+      "msrp_cents": 84900,
+      "extended_msrp_cents": 254700,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6977252425452",
+      "title": "BAMBU LAB A1 COMBO 3",
+      "msrp_cents": 48900,
+      "extended_msrp_cents": 48900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrg06769/pc-gaming-accessories-monitors-computer-accessories-bambu-lab-gigabyte-glorious.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "PC Gaming Accessories",
+      "Printers & Scanners",
+      "Computer Accessories"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=PC+Gaming+Accessories&category%5B%5D=Printers+%26+Scanners&category%5B%5D=Computer+Accessories&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRG06769",
+  "path": "/detail/ptrg06769/pc-gaming-accessories-monitors-computer-accessories-bambu-lab-gigabyte-glorious",
+  "percent_off_msrp": "74%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1339796/photo/bulq_full/TOPVIEW-1776450804316.jpg20260417-796212-1h3qxxn?1776450953",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339796/photo/bulq_full/TOPVIEW-1776450804316.jpg20260417-796212-1h3qxxn?1776450953",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339797/photo/bulq_full/FRONTVIEW-1776450804316.jpg20260417-2905-kn6eiv?1776450954",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339798/photo/bulq_full/SEALEDVIEW-1776450804316.jpg20260417-776705-nfa2mx?1776450955"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339796/photo/thumb/TOPVIEW-1776450804316.jpg20260417-796212-1h3qxxn?1776450953",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339797/photo/thumb/FRONTVIEW-1776450804316.jpg20260417-2905-kn6eiv?1776450954",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339798/photo/thumb/SEALEDVIEW-1776450804316.jpg20260417-776705-nfa2mx?1776450955"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339796/photo/two_fifty/TOPVIEW-1776450804316.jpg20260417-796212-1h3qxxn?1776450953",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339797/photo/two_fifty/FRONTVIEW-1776450804316.jpg20260417-2905-kn6eiv?1776450954",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1339798/photo/two_fifty/SEALEDVIEW-1776450804316.jpg20260417-776705-nfa2mx?1776450955"
+    ]
+  },
+  "total_starred_lots": 4,
+  "total_watchers": 4,
+  "payment_status": null,
+  "status": "active",
+  "title": "PC Gaming Accessories, Monitors, Computer Accessories - Bambu Lab, GIGABYTE, Glorious - Orig. Retail $8,116",
+  "short_title": "PC Gaming Accessories, Monitors, Computer Accessories - Bambu Lab, GIGABYTE, Glorious",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Bambu Lab",
+        "percent": "37.408419605166206249029672910439",
+        "total_cents": 303600,
+        "total": "$3,036"
+      },
+      {
+        "name": "LG",
+        "percent": "12.321490619555386886352826947862",
+        "total_cents": 99999,
+        "total": "$1,000"
+      },
+      {
+        "name": "SteelSeries",
+        "percent": "9.2408407283552370555285849119374",
+        "total_cents": 74997,
+        "total": "$750"
+      },
+      {
+        "name": "Glorious",
+        "percent": "8.1318954831428001113873890746714",
+        "total_cents": 65997,
+        "total": "$660"
+      },
+      {
+        "name": "GIGABYTE",
+        "percent": "8.1318954831428001113873890746714",
+        "total_cents": 65997,
+        "total": "$660"
+      },
+      {
+        "name": "Dell",
+        "percent": "5.0517384564960780303160986813409",
+        "total_cents": 40999,
+        "total": "$410"
+      },
+      {
+        "name": "Alienware",
+        "percent": "4.6820900414252657156023667355856",
+        "total_cents": 37999,
+        "total": "$380"
+      },
+      {
+        "name": "Samsung",
+        "percent": "4.3124416263544534008886347898302",
+        "total_cents": 34999,
+        "total": "$350"
+      },
+      {
+        "name": "ASUS",
+        "percent": "3.9427932112836410861749028440749",
+        "total_cents": 31999,
+        "total": "$320"
+      },
+      {
+        "name": "Logitech",
+        "percent": "3.6962377184314092722608436362561",
+        "total_cents": 29998,
+        "total": "$300"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Bambu Lab",
+        "percent": "18.181818181818181818181818181818",
+        "total": "4"
+      },
+      {
+        "name": "SteelSeries",
+        "percent": "13.636363636363636363636363636364",
+        "total": "3"
+      },
+      {
+        "name": "Glorious",
+        "percent": "13.636363636363636363636363636364",
+        "total": "3"
+      },
+      {
+        "name": "GIGABYTE",
+        "percent": "13.636363636363636363636363636364",
+        "total": "3"
+      },
+      {
+        "name": "Logitech",
+        "percent": "9.0909090909090909090909090909091",
+        "total": "2"
+      },
+      {
+        "name": "Alienware",
+        "percent": "4.5454545454545454545454545454545",
+        "total": "1"
+      },
+      {
+        "name": "ASUS",
+        "percent": "4.5454545454545454545454545454545",
+        "total": "1"
+      },
+      {
+        "name": "Razer",
+        "percent": "4.5454545454545454545454545454545",
+        "total": "1"
+      },
+      {
+        "name": "Dell",
+        "percent": "4.5454545454545454545454545454545",
+        "total": "1"
+      },
+      {
+        "name": "LG",
+        "percent": "4.5454545454545454545454545454545",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Printers & Scanners",
+        "percent": "37.408419605166206249029672910439",
+        "total_cents": 303600,
+        "total": "$3,036"
+      },
+      {
+        "name": "Monitors",
+        "percent": "25.998112328760371718446195208864",
+        "total_cents": 210996,
+        "total": "$2,110"
+      },
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "19.836935762498428994235949047662",
+        "total_cents": 160993,
+        "total": "$1,610"
+      },
+      {
+        "name": "Computer Accessories",
+        "percent": "8.7478529587891303651387044069484",
+        "total_cents": 70996,
+        "total": "$710"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "8.0086793447858626731494784260863",
+        "total_cents": 64997,
+        "total": "$650"
+      }
+    ],
+    "qty": [
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "31.818181818181818181818181818182",
+        "total": "7"
+      },
+      {
+        "name": "Printers & Scanners",
+        "percent": "18.181818181818181818181818181818",
+        "total": "4"
+      },
+      {
+        "name": "Computer Accessories",
+        "percent": "18.181818181818181818181818181818",
+        "total": "4"
+      },
+      {
+        "name": "Monitors",
+        "percent": "18.181818181818181818181818181818",
+        "total": "4"
+      },
+      {
+        "name": "Tablet Accessories",
+        "percent": "13.636363636363636363636363636364",
+        "total": "3"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 254700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174050347",
+        "title": "27\" ULTRAGEAR OLED",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6977252425452",
+        "title": "BAMBU LAB A1 COMBO 3",
+        "msrp_cents": 48900,
+        "extended_msrp_cents": 48900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523034002",
+        "title": "GIGABYTE Z790 AORUS",
+        "msrp_cents": 23999,
+        "extended_msrp_cents": 47998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116395911",
+        "title": "DELL 32 CURVED GAMIN",
+        "msrp_cents": 40999,
+        "extended_msrp_cents": 40999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116369967",
+        "title": "ALIENWARE 25\" GAMING",
+        "msrp_cents": 37999,
+        "extended_msrp_cents": 37999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408300056",
+        "title": "GMMK3 PRO HE WIRELES",
+        "msrp_cents": 36999,
+        "extended_msrp_cents": 36999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276779072",
+        "title": "GALAXY S9 ULTRA BOOK",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "192876803059",
+        "title": "ASUS MONITOR - VG259",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 31999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "813682027612",
+        "title": "ARCTIS NOVA PRO WIRE",
+        "msrp_cents": 27999,
+        "extended_msrp_cents": 27999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810052988221",
+        "title": "APEX PRO TKL WIRELES",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855195234",
+        "title": "COMBO TOUCH FOR IPAD",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810164140098",
+        "title": "ARCTIS GAMEBUDS",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810056140960",
+        "title": "RAZER KIYO PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Razer",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523041703",
+        "title": "GIGABYTE B650 EAGLE",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 17999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "850005352372",
+        "title": "GMMK PRO BAREBONE ME",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408300247",
+        "title": "GMMK 3 65% PREBUILT",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855154590",
+        "title": "LOGITECH SLIM FOLIO",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883857692",
+        "title": "OVER-EAR NOISE CANCE",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 4999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 254700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523034002",
+        "title": "GIGABYTE Z790 AORUS",
+        "msrp_cents": 23999,
+        "extended_msrp_cents": 47998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116369967",
+        "title": "ALIENWARE 25\" GAMING",
+        "msrp_cents": 37999,
+        "extended_msrp_cents": 37999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Alienware",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "192876803059",
+        "title": "ASUS MONITOR - VG259",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 31999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855154590",
+        "title": "LOGITECH SLIM FOLIO",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810056140960",
+        "title": "RAZER KIYO PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Razer",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116395911",
+        "title": "DELL 32 CURVED GAMIN",
+        "msrp_cents": 40999,
+        "extended_msrp_cents": 40999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "813682027612",
+        "title": "ARCTIS NOVA PRO WIRE",
+        "msrp_cents": 27999,
+        "extended_msrp_cents": 27999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "850005352372",
+        "title": "GMMK PRO BAREBONE ME",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195174050347",
+        "title": "27\" ULTRAGEAR OLED",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "LG",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276779072",
+        "title": "GALAXY S9 ULTRA BOOK",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889523041703",
+        "title": "GIGABYTE B650 EAGLE",
+        "msrp_cents": 17999,
+        "extended_msrp_cents": 17999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "GIGABYTE",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408300056",
+        "title": "GMMK3 PRO HE WIRELES",
+        "msrp_cents": 36999,
+        "extended_msrp_cents": 36999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840408300247",
+        "title": "GMMK 3 65% PREBUILT",
+        "msrp_cents": 11999,
+        "extended_msrp_cents": 11999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Glorious",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883857692",
+        "title": "OVER-EAR NOISE CANCE",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 4999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Belkin",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855195234",
+        "title": "COMBO TOUCH FOR IPAD",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "Tablet Accessories",
+          "bulq_id": 110,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810164140098",
+        "title": "ARCTIS GAMEBUDS",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810052988221",
+        "title": "APEX PRO TKL WIRELES",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6977252425452",
+        "title": "BAMBU LAB A1 COMBO 3",
+        "msrp_cents": 48900,
+        "extended_msrp_cents": 48900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 22,
+  "updated_at": "2026-04-20T08:54:44.012Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 310,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
