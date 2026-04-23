@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-23T01:26:04.258308+00:00",
+  "generated_at": "2026-04-23T01:37:42.069046+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -166,6 +166,10 @@
       "PTRD16174",
       "PTRF73424",
       "PTRF71648",
+      "PTRF73080",
+      "PTRF65272",
+      "PTRG06866",
+      "PTRF71646",
       "PTRF73502",
       "PTRF73109",
       "PTRF66342",
@@ -182,11 +186,7 @@
       "PTRG06769",
       "PTRF65422",
       "PTRF70923",
-      "PTRF65272",
       "PTRG06768",
-      "PTRG06866",
-      "PTRF73080",
-      "PTRF71646",
       "PTRD16151",
       "PTRF65323",
       "PTRF66580",
@@ -283,6 +283,10 @@
       "PTRD16174",
       "PTRF73424",
       "PTRF71648",
+      "PTRF73080",
+      "PTRF65272",
+      "PTRG06866",
+      "PTRF71646",
       "PTRF73502",
       "PTRF73109",
       "PTRF66342",
@@ -299,6 +303,7 @@
       "PTRG06769",
       "PTRF65422",
       "PTRF70923",
+      "PTRG06768",
       "PTRD16151",
       "PTRF65323",
       "PTRF66580",
@@ -472,6 +477,10 @@
       "PTRF72858",
       "PTRF65321",
       "PTRF72881",
+      "PTRF73080",
+      "PTRF65272",
+      "PTRG06866",
+      "PTRF71646",
       "PTRF73502",
       "PTRF73109",
       "PTRF66342",
@@ -488,11 +497,7 @@
       "PTRG06769",
       "PTRF65422",
       "PTRF70923",
-      "PTRF65272",
-      "PTRG06768",
-      "PTRG06866",
-      "PTRF73080",
-      "PTRF71646"
+      "PTRG06768"
     ]
   },
   "listings": {
@@ -980,58 +985,15 @@
         "Live": "Live/Camera Accessories/Uninspected Returns/PTRD16151"
       }
     },
-    "PTRF71646": {
-      "id": "PTRF71646",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-22T19:00:00.000Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRF71646",
-        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF71646"
-      }
-    },
-    "PTRF73080": {
-      "id": "PTRF73080",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-22T18:43:02.993Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRF73080",
-        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF73080"
-      }
-    },
-    "PTRG06866": {
-      "id": "PTRG06866",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-22T18:19:48.188Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06866",
-        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG06866"
-      }
-    },
-    "PTRF65272": {
-      "id": "PTRF65272",
-      "category": "Monitors",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-22T18:05:00.000Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Monitors/Uninspected Returns/PTRF65272",
-        "Sold": "Sold/Monitors/Uninspected Returns/PTRF65272"
-      }
-    },
     "PTRG06768": {
       "id": "PTRG06768",
       "category": "Monitors",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-22T18:05:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Monitors/Uninspected Returns/PTRG06768",
+        "Live": "Live/Monitors/Uninspected Returns/PTRG06768",
         "Sold": "Sold/Monitors/Uninspected Returns/PTRG06768"
       }
     },
@@ -1225,6 +1187,54 @@
         "All": "All/Projectors and Screens/Uninspected Returns/PTRF73502",
         "Live": "Live/Projectors and Screens/Uninspected Returns/PTRF73502",
         "Sold": "Sold/Projectors and Screens/Uninspected Returns/PTRF73502"
+      }
+    },
+    "PTRF71646": {
+      "id": "PTRF71646",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-16T15:40:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRF71646",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF71646",
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF71646"
+      }
+    },
+    "PTRG06866": {
+      "id": "PTRG06866",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-16T15:30:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06866",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06866",
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG06866"
+      }
+    },
+    "PTRF65272": {
+      "id": "PTRF65272",
+      "category": "Monitors",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-16T15:15:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Monitors/Uninspected Returns/PTRF65272",
+        "Live": "Live/Monitors/Uninspected Returns/PTRF65272",
+        "Sold": "Sold/Monitors/Uninspected Returns/PTRF65272"
+      }
+    },
+    "PTRF73080": {
+      "id": "PTRF73080",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-16T15:10:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRF73080",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF73080",
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF73080"
       }
     },
     "PTRF71648": {
@@ -3039,7 +3049,7 @@
     "unique_ids": 228,
     "by_state_unique_ids": {
       "All": 228,
-      "Live": 110,
+      "Live": 115,
       "Sold": 148
     }
   },
