@@ -1,0 +1,41 @@
+{
+  "auction_id": 324052,
+  "auction_starts_at": "2026-04-22T15:00:50.350Z",
+  "auction_ends_at": "2026-04-24T15:20:00.000Z",
+  "auction_payment_due_at": "2026-04-28T15:20:00.000Z",
+  "checkoutable": true,
+  "fixed_price_cents": null,
+  "current_price_cents": 91100,
+  "new_bid_path": "/detail/PTRG08023/?place_bid_form=1",
+  "number_of_bids": 2,
+  "winning_bid_amount_cents": 91100,
+  "reserve_price_cents": 80360,
+  "runner_up_bid_amount_cents": 80360,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 20000,
+  "current_minimum_bid_cents": 92100,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Ja*************",
+      "bid_amount_cents": 91100,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-24T13:48:47.576Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "MU****************",
+      "bid_amount_cents": 80360,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-23T18:14:02.248Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Ja*************",
+    "bid_amount_cents": 91100,
+    "bid_type": "system_bid",
+    "created_at": "2026-04-24T13:48:47.576Z",
+    "deleted_at": null
+  }
+}
