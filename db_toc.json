@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-24T18:33:10.785901+00:00",
+  "generated_at": "2026-04-24T18:42:33.905445+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -325,7 +325,6 @@
       "PTRG08186",
       "PTRG08023",
       "PTRF74957",
-      "PTRG08021",
       "PTRF66580",
       "PTRF74809",
       "PTRF65327",
@@ -526,7 +525,8 @@
       "PTRF71651",
       "PTRG08186",
       "PTRG08023",
-      "PTRF74957"
+      "PTRF74957",
+      "PTRG08021"
     ]
   },
   "listings": {
@@ -953,10 +953,10 @@
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-24T18:30:00.000Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRG08021",
-        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG08021"
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG08021"
       }
     },
     "PTRF74957": {
@@ -3179,8 +3179,8 @@
     "unique_ids": 236,
     "by_state_unique_ids": {
       "All": 236,
-      "Live": 123,
-      "Sold": 161
+      "Live": 122,
+      "Sold": 162
     }
   },
   "pretty": true
