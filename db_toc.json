@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-24T21:04:23.704504+00:00",
+  "generated_at": "2026-04-24T21:15:32.560106+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -168,7 +168,6 @@
       "PTRF71648",
       "PTRF73080",
       "PTRF65272",
-      "PTRG06866",
       "PTRF71646",
       "PTRF55352",
       "PTRG00063",
@@ -238,7 +237,8 @@
       "PTRG15622",
       "PTRF86665",
       "PTRG07550",
-      "PTRF65413"
+      "PTRF65413",
+      "PTRG06866"
     ],
     "Live": [
       "PTRG08032",
@@ -293,7 +293,6 @@
       "PTRF71648",
       "PTRF73080",
       "PTRF65272",
-      "PTRG06866",
       "PTRF71646",
       "PTRF55352",
       "PTRG00063",
@@ -363,7 +362,8 @@
       "PTRG15622",
       "PTRF86665",
       "PTRG07550",
-      "PTRF65413"
+      "PTRF65413",
+      "PTRG06866"
     ],
     "Sold": [
       "PTRE93550",
@@ -495,7 +495,6 @@
       "PTRF72881",
       "PTRF73080",
       "PTRF65272",
-      "PTRG06866",
       "PTRF71646",
       "PTRF55352",
       "PTRG00063",
@@ -532,6 +531,17 @@
     ]
   },
   "listings": {
+    "PTRG06866": {
+      "id": "PTRG06866",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-28T21:55:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06866",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06866"
+      }
+    },
     "PTRF65413": {
       "id": "PTRF65413",
       "category": "Home Theater Accessories",
@@ -1333,18 +1343,6 @@
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF71646",
         "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF71646",
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF71646"
-      }
-    },
-    "PTRG06866": {
-      "id": "PTRG06866",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-16T15:30:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRG06866",
-        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06866",
-        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG06866"
       }
     },
     "PTRF65272": {
@@ -3184,7 +3182,7 @@
     "by_state_unique_ids": {
       "All": 236,
       "Live": 123,
-      "Sold": 163
+      "Sold": 162
     }
   },
   "pretty": true
