@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-24T20:23:44.588010+00:00",
+  "generated_at": "2026-04-24T20:34:03.705038+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -170,6 +170,7 @@
       "PTRF65272",
       "PTRG06866",
       "PTRF71646",
+      "PTRF55352",
       "PTRG00063",
       "PTRF73502",
       "PTRF73109",
@@ -222,7 +223,6 @@
       "PTRF30055",
       "PTRG08190",
       "PTRG08209",
-      "PTRF55352",
       "PTRF76081",
       "PTRF90521",
       "PTRF76284",
@@ -295,6 +295,7 @@
       "PTRF65272",
       "PTRG06866",
       "PTRF71646",
+      "PTRF55352",
       "PTRG00063",
       "PTRF73502",
       "PTRF73109",
@@ -347,7 +348,6 @@
       "PTRF30055",
       "PTRG08190",
       "PTRG08209",
-      "PTRF55352",
       "PTRF76081",
       "PTRF90521",
       "PTRF76284",
@@ -497,6 +497,7 @@
       "PTRF65272",
       "PTRG06866",
       "PTRF71646",
+      "PTRF55352",
       "PTRG00063",
       "PTRF73502",
       "PTRF73109",
@@ -694,17 +695,6 @@
       "paths": {
         "All": "All/Home Theater Accessories/Uninspected Returns/PTRF90521",
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF90521"
-      }
-    },
-    "PTRF55352": {
-      "id": "PTRF55352",
-      "category": "Projectors and Screens",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-27T18:50:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Projectors and Screens/Uninspected Returns/PTRF55352",
-        "Live": "Live/Projectors and Screens/Uninspected Returns/PTRF55352"
       }
     },
     "PTRF76081": {
@@ -1307,6 +1297,18 @@
         "All": "All/Projectors and Screens/Uninspected Returns/PTRF73502",
         "Live": "Live/Projectors and Screens/Uninspected Returns/PTRF73502",
         "Sold": "Sold/Projectors and Screens/Uninspected Returns/PTRF73502"
+      }
+    },
+    "PTRF55352": {
+      "id": "PTRF55352",
+      "category": "Projectors and Screens",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-16T19:00:00.000Z",
+      "active_auction": false,
+      "paths": {
+        "All": "All/Projectors and Screens/Uninspected Returns/PTRF55352",
+        "Live": "Live/Projectors and Screens/Uninspected Returns/PTRF55352",
+        "Sold": "Sold/Projectors and Screens/Uninspected Returns/PTRF55352"
       }
     },
     "PTRG00063": {
@@ -3182,7 +3184,7 @@
     "by_state_unique_ids": {
       "All": 236,
       "Live": 123,
-      "Sold": 162
+      "Sold": 163
     }
   },
   "pretty": true
