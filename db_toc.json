@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-27T18:58:10.190480+00:00",
+  "generated_at": "2026-04-27T19:09:49.330335+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -139,6 +139,7 @@
       "PTRF76058",
       "PTRF79722",
       "PTRG00025",
+      "PTRF76081",
       "PTRF92026",
       "PTRF79728",
       "PTRF92014",
@@ -162,6 +163,7 @@
       "PTRF71647",
       "PTRF72879",
       "PTRF72881",
+      "PTRF90521",
       "PTRG00064",
       "PTRG06962",
       "PTRD16174",
@@ -215,8 +217,6 @@
       "PTRD16153",
       "PTRF30055",
       "PTRG08190",
-      "PTRF76081",
-      "PTRF90521",
       "PTRF76284",
       "PTRF65293",
       "PTRF65428",
@@ -269,6 +269,7 @@
       "PTRF76058",
       "PTRF79722",
       "PTRG00025",
+      "PTRF76081",
       "PTRF92026",
       "PTRF79728",
       "PTRF92014",
@@ -292,6 +293,7 @@
       "PTRF71647",
       "PTRF72879",
       "PTRF72881",
+      "PTRF90521",
       "PTRG00064",
       "PTRG06962",
       "PTRD16174",
@@ -345,7 +347,6 @@
       "PTRD16153",
       "PTRF30055",
       "PTRG08190",
-      "PTRF90521",
       "PTRF76284",
       "PTRF65293",
       "PTRF65428",
@@ -495,6 +496,7 @@
       "PTRF74967",
       "PTRG08071",
       "PTRF79722",
+      "PTRF76081",
       "PTRF92027",
       "PTRF86661",
       "PTRF75240",
@@ -502,6 +504,7 @@
       "PTRF72858",
       "PTRF65321",
       "PTRF72881",
+      "PTRF90521",
       "PTRG00064",
       "PTRF73080",
       "PTRF65272",
@@ -541,8 +544,7 @@
       "PTRF74957",
       "PTRG08021",
       "PTRF74809",
-      "PTRF65429",
-      "PTRF76081"
+      "PTRF65429"
     ]
   },
   "listings": {
@@ -841,28 +843,6 @@
       "paths": {
         "All": "All/Home Theater Accessories/Uninspected Returns/PTRF76284",
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF76284"
-      }
-    },
-    "PTRF90521": {
-      "id": "PTRF90521",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-27T18:55:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF90521",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF90521"
-      }
-    },
-    "PTRF76081": {
-      "id": "PTRF76081",
-      "category": "Camera Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-27T18:50:00.000Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Camera Accessories/Uninspected Returns/PTRF76081",
-        "Sold": "Sold/Camera Accessories/Uninspected Returns/PTRF76081"
       }
     },
     "PTRD16153": {
@@ -1488,6 +1468,18 @@
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF72881"
       }
     },
+    "PTRF90521": {
+      "id": "PTRF90521",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-14T15:45:00.000Z",
+      "active_auction": false,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF90521",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF90521",
+        "Sold": "Sold/Home Theater Accessories/Uninspected Returns/PTRF90521"
+      }
+    },
     "PTRG00064": {
       "id": "PTRG00064",
       "category": "Home Theater Accessories",
@@ -1746,6 +1738,18 @@
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF92026",
         "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF92026"
+      }
+    },
+    "PTRF76081": {
+      "id": "PTRF76081",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-07T15:40:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF76081",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF76081",
+        "Sold": "Sold/Camera Accessories/Uninspected Returns/PTRF76081"
       }
     },
     "PTRG00025": {
@@ -3256,8 +3260,8 @@
     "unique_ids": 241,
     "by_state_unique_ids": {
       "All": 241,
-      "Live": 127,
-      "Sold": 168
+      "Live": 128,
+      "Sold": 169
     }
   },
   "pretty": true
