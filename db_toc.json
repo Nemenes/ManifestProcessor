@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-27T18:25:56.605476+00:00",
+  "generated_at": "2026-04-27T18:37:34.567236+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -171,6 +171,7 @@
       "PTRF65272",
       "PTRF71646",
       "PTRF86662",
+      "PTRG08201",
       "PTRF55352",
       "PTRG00063",
       "PTRF73502",
@@ -204,7 +205,6 @@
       "PTRF74809",
       "PTRF49800",
       "PTRF65429",
-      "PTRG08201",
       "PTRF88288",
       "PTRF70298",
       "PTRD09052",
@@ -301,6 +301,7 @@
       "PTRF65272",
       "PTRF71646",
       "PTRF86662",
+      "PTRG08201",
       "PTRF55352",
       "PTRG00063",
       "PTRF73502",
@@ -333,8 +334,6 @@
       "PTRG08021",
       "PTRF74809",
       "PTRF49800",
-      "PTRF65429",
-      "PTRG08201",
       "PTRF88288",
       "PTRF70298",
       "PTRD09052",
@@ -508,6 +507,7 @@
       "PTRF65272",
       "PTRF71646",
       "PTRF86662",
+      "PTRG08201",
       "PTRF55352",
       "PTRG00063",
       "PTRF73502",
@@ -538,7 +538,8 @@
       "PTRG08023",
       "PTRF74957",
       "PTRG08021",
-      "PTRF74809"
+      "PTRF74809",
+      "PTRF65429"
     ]
   },
   "listings": {
@@ -971,26 +972,15 @@
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF88288"
       }
     },
-    "PTRG08201": {
-      "id": "PTRG08201",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-27T18:20:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG08201",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG08201"
-      }
-    },
     "PTRF65429": {
       "id": "PTRF65429",
       "category": "PC Gaming Accessories",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-27T18:18:54.085Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/PC Gaming Accessories/Uninspected Returns/PTRF65429",
-        "Live": "Live/PC Gaming Accessories/Uninspected Returns/PTRF65429"
+        "Sold": "Sold/PC Gaming Accessories/Uninspected Returns/PTRF65429"
       }
     },
     "PTRF49800": {
@@ -1386,6 +1376,18 @@
         "All": "All/Home Theater Accessories/Uninspected Returns/PTRF86662",
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF86662",
         "Sold": "Sold/Home Theater Accessories/Uninspected Returns/PTRF86662"
+      }
+    },
+    "PTRG08201": {
+      "id": "PTRG08201",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-16T18:55:00.000Z",
+      "active_auction": false,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG08201",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG08201",
+        "Sold": "Sold/Home Theater Accessories/Uninspected Returns/PTRG08201"
       }
     },
     "PTRF71646": {
@@ -3248,8 +3250,8 @@
     "unique_ids": 241,
     "by_state_unique_ids": {
       "All": 241,
-      "Live": 128,
-      "Sold": 163
+      "Live": 127,
+      "Sold": 165
     }
   },
   "pretty": true
