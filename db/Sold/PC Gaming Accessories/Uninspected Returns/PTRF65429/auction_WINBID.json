@@ -1,0 +1,55 @@
+{
+  "auction_id": 324343,
+  "auction_starts_at": "2026-04-23T18:01:13.004Z",
+  "auction_ends_at": "2026-04-27T18:18:54.085Z",
+  "auction_payment_due_at": "2026-04-29T18:15:00.000Z",
+  "checkoutable": true,
+  "fixed_price_cents": null,
+  "current_price_cents": 117600,
+  "new_bid_path": "/detail/PTRF65429/?place_bid_form=1",
+  "number_of_bids": 4,
+  "winning_bid_amount_cents": 117600,
+  "reserve_price_cents": 100702,
+  "runner_up_bid_amount_cents": 112600,
+  "currently_winning": false,
+  "shipping_cost_final_cents": 20000,
+  "current_minimum_bid_cents": 120100,
+  "bidder": false,
+  "bids": [
+    {
+      "customer_name": "Kh*************",
+      "bid_amount_cents": 117600,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-27T18:13:54.108Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "MU****************",
+      "bid_amount_cents": 112600,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-27T17:34:33.628Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "Ja*************",
+      "bid_amount_cents": 104600,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-27T14:43:27.048Z",
+      "deleted_at": null
+    },
+    {
+      "customer_name": "MU****************",
+      "bid_amount_cents": 100702,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-26T16:50:41.868Z",
+      "deleted_at": null
+    }
+  ],
+  "current_winning_bid": {
+    "customer_name": "Kh*************",
+    "bid_amount_cents": 117600,
+    "bid_type": "system_bid",
+    "created_at": "2026-04-27T18:13:54.108Z",
+    "deleted_at": null
+  }
+}
