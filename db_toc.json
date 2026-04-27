@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-27T18:37:34.567236+00:00",
+  "generated_at": "2026-04-27T18:49:22.673485+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -334,6 +334,7 @@
       "PTRG08021",
       "PTRF74809",
       "PTRF49800",
+      "PTRF65429",
       "PTRF88288",
       "PTRF70298",
       "PTRD09052",
@@ -906,6 +907,17 @@
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG08209"
       }
     },
+    "PTRG08319": {
+      "id": "PTRG08319",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-27T18:44:22.109Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG08319",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG08319"
+      }
+    },
     "PTRD09052": {
       "id": "PTRD09052",
       "category": "Computer Accessories",
@@ -939,17 +951,6 @@
         "Live": "Live/Computer Accessories/Uninspected Returns/PTRF43853"
       }
     },
-    "PTRG08319": {
-      "id": "PTRG08319",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-27T18:40:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG08319",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG08319"
-      }
-    },
     "PTRF70298": {
       "id": "PTRF70298",
       "category": "Projectors and Screens",
@@ -976,10 +977,11 @@
       "id": "PTRF65429",
       "category": "PC Gaming Accessories",
       "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-27T18:18:54.085Z",
-      "active_auction": false,
+      "auction_ends_at": "2026-04-27T18:15:00.000Z",
+      "active_auction": true,
       "paths": {
         "All": "All/PC Gaming Accessories/Uninspected Returns/PTRF65429",
+        "Live": "Live/PC Gaming Accessories/Uninspected Returns/PTRF65429",
         "Sold": "Sold/PC Gaming Accessories/Uninspected Returns/PTRF65429"
       }
     },
@@ -3250,7 +3252,7 @@
     "unique_ids": 241,
     "by_state_unique_ids": {
       "All": 241,
-      "Live": 127,
+      "Live": 128,
       "Sold": 165
     }
   },
