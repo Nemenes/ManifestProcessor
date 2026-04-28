@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-28T21:04:58.423917+00:00",
+  "generated_at": "2026-04-28T21:13:07.810034+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -217,14 +217,10 @@
       "PTRG07553",
       "CSRA367093",
       "CSRA367095",
-      "PTRG07542",
-      "PTRF14463",
       "CSRA367094",
       "PTRG15622",
       "PTRF86665",
       "CSRA366494",
-      "PTRG07550",
-      "PTRF65413",
       "PTRG06866",
       "PTRF86764",
       "PTRF87608",
@@ -259,7 +255,11 @@
       "PTRF64902",
       "PTRF65424",
       "PTRG16072",
-      "PTRF66585"
+      "PTRF66585",
+      "PTRF65413",
+      "PTRG07550",
+      "PTRG07542",
+      "PTRF14463"
     ],
     "Live": [
       "PTRG08032",
@@ -363,14 +363,10 @@
       "PTRG07553",
       "CSRA367093",
       "CSRA367095",
-      "PTRG07542",
-      "PTRF14463",
       "CSRA367094",
       "PTRG15622",
       "PTRF86665",
       "CSRA366494",
-      "PTRG07550",
-      "PTRF65413",
       "PTRG06866",
       "PTRF86764",
       "PTRF87608",
@@ -405,7 +401,11 @@
       "PTRF64902",
       "PTRF65424",
       "PTRG16072",
-      "PTRF66585"
+      "PTRF66585",
+      "PTRF65413",
+      "PTRG07550",
+      "PTRG07542",
+      "PTRF14463"
     ],
     "Sold": [
       "PTRE93550",
@@ -580,6 +580,50 @@
     ]
   },
   "listings": {
+    "PTRF14463": {
+      "id": "PTRF14463",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-30T22:00:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF14463",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF14463"
+      }
+    },
+    "PTRG07542": {
+      "id": "PTRG07542",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-30T21:25:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG07542",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG07542"
+      }
+    },
+    "PTRG07550": {
+      "id": "PTRG07550",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-30T21:20:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG07550",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG07550"
+      }
+    },
+    "PTRF65413": {
+      "id": "PTRF65413",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-30T21:15:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF65413",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF65413"
+      }
+    },
     "PTRF66585": {
       "id": "PTRF66585",
       "category": "Home Theater Accessories",
@@ -965,17 +1009,6 @@
         "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG06866"
       }
     },
-    "PTRF65413": {
-      "id": "PTRF65413",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-28T19:00:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF65413",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF65413"
-      }
-    },
     "CSRA366494": {
       "id": "CSRA366494",
       "category": "Tablets",
@@ -985,17 +1018,6 @@
       "paths": {
         "All": "All/Tablets/Uninspected Returns/CSRA366494",
         "Live": "Live/Tablets/Uninspected Returns/CSRA366494"
-      }
-    },
-    "PTRG07550": {
-      "id": "PTRG07550",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-28T18:55:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG07550",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG07550"
       }
     },
     "PTRF86665": {
@@ -1032,17 +1054,6 @@
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG15622"
       }
     },
-    "PTRF14463": {
-      "id": "PTRF14463",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-28T18:40:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF14463",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF14463"
-      }
-    },
     "CSRA367095": {
       "id": "CSRA367095",
       "category": "Tablets",
@@ -1052,17 +1063,6 @@
       "paths": {
         "All": "All/Tablets/Uninspected Returns/CSRA367095",
         "Live": "Live/Tablets/Uninspected Returns/CSRA367095"
-      }
-    },
-    "PTRG07542": {
-      "id": "PTRG07542",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-28T18:30:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRG07542",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRG07542"
       }
     },
     "CSRA367093": {
