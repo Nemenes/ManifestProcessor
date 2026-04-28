@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-28T18:02:43.088559+00:00",
+  "generated_at": "2026-04-28T18:13:02.725546+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -212,7 +212,6 @@
       "PTRF14462",
       "PTRG08018",
       "CSRA253579",
-      "PTRF66585",
       "PTRF56190",
       "PTRF80019",
       "PTRG07553",
@@ -259,7 +258,8 @@
       "PTRF65293",
       "PTRF64902",
       "PTRF65424",
-      "PTRG16072"
+      "PTRG16072",
+      "PTRF66585"
     ],
     "Live": [
       "PTRG08032",
@@ -358,7 +358,6 @@
       "PTRF14462",
       "PTRG08018",
       "CSRA253579",
-      "PTRF66585",
       "PTRF56190",
       "PTRF80019",
       "PTRG07553",
@@ -405,7 +404,8 @@
       "PTRF65293",
       "PTRF64902",
       "PTRF65424",
-      "PTRG16072"
+      "PTRG16072",
+      "PTRF66585"
     ],
     "Sold": [
       "PTRE93550",
@@ -578,6 +578,17 @@
     ]
   },
   "listings": {
+    "PTRF66585": {
+      "id": "PTRF66585",
+      "category": "Home Theater Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-30T18:25:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF66585",
+        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF66585"
+      }
+    },
     "PTRF65424": {
       "id": "PTRF65424",
       "category": "Printers & Scanners",
@@ -1093,17 +1104,6 @@
       "paths": {
         "All": "All/Projectors and Screens/Uninspected Returns/PTRF80019",
         "Live": "Live/Projectors and Screens/Uninspected Returns/PTRF80019"
-      }
-    },
-    "PTRF66585": {
-      "id": "PTRF66585",
-      "category": "Home Theater Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-28T15:50:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Home Theater Accessories/Uninspected Returns/PTRF66585",
-        "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF66585"
       }
     },
     "CSRA253579": {
