@@ -1,0 +1,4499 @@
+{
+  "id": 328771,
+  "active_auction": true,
+  "active_sale": false,
+  "asking_price_cents": 674248,
+  "auction": {
+    "auction_id": 324638,
+    "auction_starts_at": "2026-04-25T15:00:30.922Z",
+    "auction_ends_at": "2026-04-29T00:20:00.000Z",
+    "auction_payment_due_at": "2026-05-01T00:20:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 813700,
+    "new_bid_path": "/detail/PTRF86764/?place_bid_form=1",
+    "number_of_bids": 4,
+    "winning_bid_amount_cents": 813700,
+    "reserve_price_cents": 451337,
+    "runner_up_bid_amount_cents": 808700,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 823700,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Ha********",
+        "bid_amount_cents": 813700,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-27T22:41:06.879Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ke*************",
+        "bid_amount_cents": 808700,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-27T22:41:06.829Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ha********",
+        "bid_amount_cents": 460000,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-27T18:18:04.347Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ke*************",
+        "bid_amount_cents": 451337,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-27T16:36:04.151Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Ha********",
+      "bid_amount_cents": 813700,
+      "bid_type": "system_bid",
+      "created_at": "2026-04-27T22:41:06.879Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-04-25T15:00:30.590Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 5506700,
+  "first_activated_at": "2026-04-25T15:00:30.566Z",
+  "flags": [],
+  "initial_asking_price_cents": 793233,
+  "last_activated_at": "2026-04-25T15:00:30.566Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "606449136906",
+      "title": "NETGEAR AC1750 WIFI",
+      "msrp_cents": 12999,
+      "extended_msrp_cents": 12999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "824142160107",
+      "title": "MSI GS63 - STEALTH -",
+      "msrp_cents": 159999,
+      "extended_msrp_cents": 159999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "MSI",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840080566542",
+      "title": "EERO 6 MESH WI-FI 6",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "eero",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "192876331286",
+      "title": "RT-AX58U",
+      "msrp_cents": 15999,
+      "extended_msrp_cents": 15999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "192876476772",
+      "title": "USBBT500 5.0 BLUETOO",
+      "msrp_cents": 1999,
+      "extended_msrp_cents": 1999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "606449151268",
+      "title": "NETGEAR RAX10 AX1800",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "193575014333",
+      "title": "GOOGLE WIFI 1 PACK",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Google",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840080578040",
+      "title": "EERO 6 MESH WI-FI 6",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "eero",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "606449151947",
+      "title": "NETGEAR AX8 AX6600 8",
+      "msrp_cents": 37999,
+      "extended_msrp_cents": 75998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840080534527",
+      "title": "EERO PRO 6 TRI-BAND",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 79998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "eero",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "606449148220",
+      "title": "NETGEAR ORBI RBK853",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 299997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "600603224355",
+      "title": "HARD DRIVE ENCLOSURE",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 94981,
+      "quantity": 19,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Insignia",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840030701382",
+      "title": "RE605X AX1800 WI-FI",
+      "msrp_cents": 9999,
+      "extended_msrp_cents": 9999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "TP-Link",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "606449154955",
+      "title": "MESH WIFI 6 SYSETM",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "745883817306",
+      "title": "LINKSYS ATLAS MAX 6E",
+      "msrp_cents": 119999,
+      "extended_msrp_cents": 119999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Linksys",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276550886",
+      "title": "GALAXY WATCH 4 44MM ",
+      "msrp_cents": 27999,
+      "extended_msrp_cents": 27999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "887276552446",
+      "title": "GALAXY WATCH 4 40MM ",
+      "msrp_cents": 24999,
+      "extended_msrp_cents": 24999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "889842966169",
+      "title": "MSFT WINDOWS 11 PRO",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Software & More",
+        "bulq_id": 108,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "889842966640",
+      "title": "MSFT WINDOWS 11 HOME",
+      "msrp_cents": 13900,
+      "extended_msrp_cents": 166800,
+      "quantity": 12,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Software & More",
+        "bulq_id": 108,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6922621501930",
+      "title": "8BITDO USB WIRELESS",
+      "msrp_cents": 1999,
+      "extended_msrp_cents": 3998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "8BitDo",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840030705328",
+      "title": "DECO AX4300 HOME MES",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "TP-Link",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "196337498099",
+      "title": "HP - AIO - CA1234 -",
+      "msrp_cents": 106999,
+      "extended_msrp_cents": 106999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HP",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "606449158038",
+      "title": "ORBI QUAD-BAND WIFI",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 149999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400064959151",
+      "title": "EERO PRO 6E MESH WIF",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "eero",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "683346617172",
+      "title": "APPLE IPAD 9.7\" (5TH",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "711719560180",
+      "title": "SONY - PS 5 VR2 BUND",
+      "msrp_cents": 59999,
+      "extended_msrp_cents": 239996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sony",
+      "category": {
+        "name": "Virtual Reality",
+        "bulq_id": 228,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "194644106140",
+      "title": "ANKERMAKE M5 3D PRIN",
+      "msrp_cents": 79999,
+      "extended_msrp_cents": 79999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "AnkerMake",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6922621502487",
+      "title": "ULTIMATE BT CONTROLL",
+      "msrp_cents": 6999,
+      "extended_msrp_cents": 6999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "8BitDo",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195133184878",
+      "title": "ACER NITRO 5 I5 350T",
+      "msrp_cents": 89999,
+      "extended_msrp_cents": 89999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Acer",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "884116428329",
+      "title": "INSPIRON 14\" R7 - 16",
+      "msrp_cents": 94999,
+      "extended_msrp_cents": 94999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Dell",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056597982788",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 32900,
+      "extended_msrp_cents": 98700,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056597988414",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 37900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056597988384",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 37900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056597988407",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 29900,
+      "extended_msrp_cents": 29900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056597988421",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 32900,
+      "extended_msrp_cents": 230300,
+      "quantity": 7,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "400065669882",
+      "title": "GSRF SAMSUNG 990 PRO",
+      "msrp_cents": 23999,
+      "extended_msrp_cents": 47998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "194644151195",
+      "title": "ANKER MAKE M5C CARBO",
+      "msrp_cents": 39999,
+      "extended_msrp_cents": 39999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "AnkerMake",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056597988377",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 29900,
+      "extended_msrp_cents": 59800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056262047514",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 32900,
+      "extended_msrp_cents": 32900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "848604044798",
+      "title": "IBUYPOWER - R9 - 407",
+      "msrp_cents": 234999,
+      "extended_msrp_cents": 234999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "iBUYPOWER",
+      "category": {
+        "name": "Desktops",
+        "bulq_id": 102,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065710744",
+      "title": "GSRF SAMSUNG 4TB 990",
+      "msrp_cents": 40999,
+      "extended_msrp_cents": 204995,
+      "quantity": 5,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056597769440",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 29900,
+      "extended_msrp_cents": 29900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "850051482184",
+      "title": "BIP 5 BLACK",
+      "msrp_cents": 8999,
+      "extended_msrp_cents": 8999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Amazfit",
+      "category": {
+        "name": "Smartwatches",
+        "bulq_id": 212,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "197105402126",
+      "title": "PRO 15\" U9 - 24GB/2T",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 149999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197531372246",
+      "title": "YOGA PRO 9I 16\" U9/3",
+      "msrp_cents": 169999,
+      "extended_msrp_cents": 169999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056597982801",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 32900,
+      "extended_msrp_cents": 32900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "6922621505051",
+      "title": "PRO 2 BLUETOOTH CONT",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 4999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "8BitDo",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "647056389125",
+      "title": "APPLE MACBOOK AIR 13",
+      "msrp_cents": 87999,
+      "extended_msrp_cents": 87999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Apple",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6922621504948",
+      "title": "ULTIMATE 2.4G CONTRO",
+      "msrp_cents": 4999,
+      "extended_msrp_cents": 19996,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "8BitDo",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "606449171303",
+      "title": "NETGEAR WIFI 6 MESH",
+      "msrp_cents": 22999,
+      "extended_msrp_cents": 22999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056262151037",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 37900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056262326787",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 151600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "606449171785",
+      "title": "ORBI BE12000 TB 3PK",
+      "msrp_cents": 99999,
+      "extended_msrp_cents": 99999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056262326831",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 37900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "197105714854",
+      "title": "ZENBOOK 14\" U7 - 16G",
+      "msrp_cents": 139999,
+      "extended_msrp_cents": 139999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056597874816",
+      "title": "META - RBM WAYFARER",
+      "msrp_cents": 29900,
+      "extended_msrp_cents": 29900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056262352403",
+      "title": "META - RBM HEADLINER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 37900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "840272915363",
+      "title": "RAZER BLACKWIDOW V4",
+      "msrp_cents": 12999,
+      "extended_msrp_cents": 12999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Razer",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400065710645",
+      "title": "GSRF SAMSUNG BLACK 2",
+      "msrp_cents": 24999,
+      "extended_msrp_cents": 49998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056262721391",
+      "title": "META - RBM2 WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 75800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "606449169591",
+      "title": "WIFI 7 BE9300 WITH S",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 32999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NETGEAR",
+      "category": {
+        "name": "Routers & Networking",
+        "bulq_id": 105,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056262721339",
+      "title": "META - RBM2 WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 37900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "850035646953",
+      "title": "WOOJER - META HAPTIC",
+      "msrp_cents": 34999,
+      "extended_msrp_cents": 34999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Woojer",
+      "category": {
+        "name": "Virtual Reality Accessories",
+        "bulq_id": 229,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "888392690388",
+      "title": "META - OM VANGUARD B",
+      "msrp_cents": 49900,
+      "extended_msrp_cents": 49900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Oakley Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "8056262721407",
+      "title": "META - RBM2 WAYFARER",
+      "msrp_cents": 37900,
+      "extended_msrp_cents": 37900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "199272184157",
+      "title": "LOQ R5/4050/16GB/512",
+      "msrp_cents": 86999,
+      "extended_msrp_cents": 86999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "8056262721445",
+      "title": "META - RBM2 WAYFARER",
+      "msrp_cents": 45900,
+      "extended_msrp_cents": 45900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Ray-Ban Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "888392682901",
+      "title": "META - OM HSTN CLEAR",
+      "msrp_cents": 39900,
+      "extended_msrp_cents": 39900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Oakley Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "199271336601",
+      "title": "IDEAPAD 15.6\" R5/8GB",
+      "msrp_cents": 38999,
+      "extended_msrp_cents": 38999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "065030893534",
+      "title": "STARTECHCOM 6FT (2M)",
+      "msrp_cents": 2999,
+      "extended_msrp_cents": 5998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "StarTech.com",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400066481759",
+      "title": "GSRF SAMSUNG 9100 4T",
+      "msrp_cents": 54999,
+      "extended_msrp_cents": 54999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400066440480",
+      "title": "GSRF SAMSUNG 9100 2T",
+      "msrp_cents": 31999,
+      "extended_msrp_cents": 63998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "400066677596",
+      "title": "GSRF SAMSUNG 9100 1T",
+      "msrp_cents": 19999,
+      "extended_msrp_cents": 19999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Hard Drives & Storage",
+        "bulq_id": 104,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "740617331134",
+      "title": "KINGSTON FURY RENEGA",
+      "msrp_cents": 51899,
+      "extended_msrp_cents": 518990,
+      "quantity": 10,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "826130007",
+      "category": {
+        "name": "More General Merchandise",
+        "bulq_id": 606,
+        "parent": {
+          "name": "General Merchandise",
+          "bulq_id": 6
+        }
+      }
+    },
+    {
+      "upc": "888392682895",
+      "title": "META - OM HSTN PRIZM",
+      "msrp_cents": 44900,
+      "extended_msrp_cents": 44900,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Oakley Meta",
+      "category": {
+        "name": "Augmented Reality",
+        "bulq_id": 235,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "4711338347434",
+      "title": "BP5130 CHROMEBOX OPS",
+      "msrp_cents": 62399,
+      "extended_msrp_cents": 62399,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "812660000",
+      "category": {
+        "name": "More General Merchandise",
+        "bulq_id": 606,
+        "parent": {
+          "name": "General Merchandise",
+          "bulq_id": 6
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrf86764/augmented-reality-hard-drives-storage-routers-networking-ray-ban-meta-insignia-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "Augmented Reality",
+      "Hard Drives & Storage",
+      "Routers & Networking"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Augmented+Reality&category%5B%5D=Hard+Drives+%26+Storage&category%5B%5D=Routers+%26+Networking&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRF86764",
+  "path": "/detail/ptrf86764/augmented-reality-hard-drives-storage-routers-networking-ray-ban-meta-insignia-samsung",
+  "percent_off_msrp": "88%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1340853/photo/bulq_full/FRONTVIEW-1777067799771.jpg20260424-1074614-13x4pzh?1777067828",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1340853/photo/bulq_full/FRONTVIEW-1777067799771.jpg20260424-1074614-13x4pzh?1777067828",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1340854/photo/bulq_full/SEALEDVIEW-1777067799771.jpg20260424-1099382-kkztx5?1777067829"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1340853/photo/thumb/FRONTVIEW-1777067799771.jpg20260424-1074614-13x4pzh?1777067828",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1340854/photo/thumb/SEALEDVIEW-1777067799771.jpg20260424-1099382-kkztx5?1777067829"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1340853/photo/two_fifty/FRONTVIEW-1777067799771.jpg20260424-1074614-13x4pzh?1777067828",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1340854/photo/two_fifty/SEALEDVIEW-1777067799771.jpg20260424-1099382-kkztx5?1777067829"
+    ]
+  },
+  "total_starred_lots": 3,
+  "total_watchers": 5,
+  "payment_status": null,
+  "status": "active",
+  "title": "Augmented Reality, Hard Drives & Storage, Routers & Networking - Ray-Ban Meta, Insignia, Samsung - Orig. Retail $55,067",
+  "short_title": "Augmented Reality, Hard Drives & Storage, Routers & Networking - Ray-Ban Meta, Insignia, Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Ray-Ban Meta",
+        "percent": "19.66513519893947373199920097336",
+        "total_cents": 1082900,
+        "total": "$10,829"
+      },
+      {
+        "name": "NETGEAR",
+        "percent": "13.419797700982439573610329235295",
+        "total_cents": 738988,
+        "total": "$7,390"
+      },
+      {
+        "name": "826130007",
+        "percent": "9.424700819002306281438974340349",
+        "total_cents": 518990,
+        "total": "$5,190"
+      },
+      {
+        "name": "Samsung",
+        "percent": "8.9887773076434162020811012039879",
+        "total_cents": 494985,
+        "total": "$4,950"
+      },
+      {
+        "name": "ASUS",
+        "percent": "5.5931138431365427570051028746799",
+        "total_cents": 307996,
+        "total": "$3,080"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "5.3752156463943922857609820763797",
+        "total_cents": 295997,
+        "total": "$2,960"
+      },
+      {
+        "name": "Sony",
+        "percent": "4.3582544899849274520130023426008",
+        "total_cents": 239996,
+        "total": "$2,400"
+      },
+      {
+        "name": "iBUYPOWER",
+        "percent": "4.2675104872246536037917446020303",
+        "total_cents": 234999,
+        "total": "$2,350"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "3.392213122196596872900285107233",
+        "total_cents": 186799,
+        "total": "$1,868"
+      },
+      {
+        "name": "MSI",
+        "percent": "2.9055332594839014291681043092959",
+        "total_cents": 159999,
+        "total": "$1,600"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Ray-Ban Meta",
+        "percent": "21.232876712328767123287671232877",
+        "total": "31"
+      },
+      {
+        "name": "Insignia",
+        "percent": "13.013698630136986301369863013699",
+        "total": "19"
+      },
+      {
+        "name": "Samsung",
+        "percent": "10.273972602739726027397260273973",
+        "total": "15"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "8.9041095890410958904109589041096",
+        "total": "13"
+      },
+      {
+        "name": "NETGEAR",
+        "percent": "8.2191780821917808219178082191781",
+        "total": "12"
+      },
+      {
+        "name": "826130007",
+        "percent": "6.8493150684931506849315068493151",
+        "total": "10"
+      },
+      {
+        "name": "8BitDo",
+        "percent": "5.4794520547945205479452054794521",
+        "total": "8"
+      },
+      {
+        "name": "eero",
+        "percent": "3.4246575342465753424657534246575",
+        "total": "5"
+      },
+      {
+        "name": "ASUS",
+        "percent": "2.739726027397260273972602739726",
+        "total": "4"
+      },
+      {
+        "name": "Sony",
+        "percent": "2.739726027397260273972602739726",
+        "total": "4"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Augmented Reality",
+        "percent": "22.111246299961864637623258939111",
+        "total_cents": 1217600,
+        "total": "$12,176"
+      },
+      {
+        "name": "Routers & Networking",
+        "percent": "19.811811066518967802858336208619",
+        "total_cents": 1090977,
+        "total": "$10,910"
+      },
+      {
+        "name": "Laptops",
+        "percent": "18.867742931338188025496213703307",
+        "total_cents": 1038990,
+        "total": "$10,390"
+      },
+      {
+        "name": "More General Merchandise",
+        "percent": "10.557847712786242214030181415367",
+        "total_cents": 581389,
+        "total": "$5,814"
+      },
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "9.7511758403399495160440917427861",
+        "total_cents": 536968,
+        "total": "$5,370"
+      },
+      {
+        "name": "Desktops",
+        "percent": "6.210579839105090162892476437794",
+        "total_cents": 341998,
+        "total": "$3,420"
+      },
+      {
+        "name": "Virtual Reality",
+        "percent": "4.3582544899849274520130023426008",
+        "total_cents": 239996,
+        "total": "$2,400"
+      },
+      {
+        "name": "Software & More",
+        "percent": "3.392213122196596872900285107233",
+        "total_cents": 186799,
+        "total": "$1,868"
+      },
+      {
+        "name": "Printers & Scanners",
+        "percent": "2.1791272449924637260065011713004",
+        "total_cents": 119998,
+        "total": "$1,200"
+      },
+      {
+        "name": "Smartwatches",
+        "percent": "1.1258466958432455009352243630486",
+        "total_cents": 61997,
+        "total": "$620"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Augmented Reality",
+        "percent": "23.287671232876712328767123287671",
+        "total": "34"
+      },
+      {
+        "name": "Hard Drives & Storage",
+        "percent": "21.917808219178082191780821917808",
+        "total": "32"
+      },
+      {
+        "name": "Routers & Networking",
+        "percent": "15.753424657534246575342465753425",
+        "total": "23"
+      },
+      {
+        "name": "Software & More",
+        "percent": "8.9041095890410958904109589041096",
+        "total": "13"
+      },
+      {
+        "name": "More General Merchandise",
+        "percent": "7.5342465753424657534246575342466",
+        "total": "11"
+      },
+      {
+        "name": "Laptops",
+        "percent": "6.8493150684931506849315068493151",
+        "total": "10"
+      },
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "6.1643835616438356164383561643836",
+        "total": "9"
+      },
+      {
+        "name": "Virtual Reality",
+        "percent": "2.739726027397260273972602739726",
+        "total": "4"
+      },
+      {
+        "name": "Smartwatches",
+        "percent": "2.0547945205479452054794520547945",
+        "total": "3"
+      },
+      {
+        "name": "Printers & Scanners",
+        "percent": "1.369863013698630136986301369863",
+        "total": "2"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "740617331134",
+        "title": "KINGSTON FURY RENEGA",
+        "msrp_cents": 51899,
+        "extended_msrp_cents": 518990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "826130007",
+        "category": {
+          "name": "More General Merchandise",
+          "bulq_id": 606,
+          "parent": {
+            "name": "General Merchandise",
+            "bulq_id": 6
+          }
+        }
+      },
+      {
+        "upc": "606449148220",
+        "title": "NETGEAR ORBI RBK853",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 299997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "711719560180",
+        "title": "SONY - PS 5 VR2 BUND",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 239996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "Virtual Reality",
+          "bulq_id": 228,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "848604044798",
+        "title": "IBUYPOWER - R9 - 407",
+        "msrp_cents": 234999,
+        "extended_msrp_cents": 234999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "iBUYPOWER",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597988421",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 230300,
+        "quantity": 7,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065710744",
+        "title": "GSRF SAMSUNG 4TB 990",
+        "msrp_cents": 40999,
+        "extended_msrp_cents": 204995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197531372246",
+        "title": "YOGA PRO 9I 16\" U9/3",
+        "msrp_cents": 169999,
+        "extended_msrp_cents": 169999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842966640",
+        "title": "MSFT WINDOWS 11 HOME",
+        "msrp_cents": 13900,
+        "extended_msrp_cents": 166800,
+        "quantity": 12,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Software & More",
+          "bulq_id": 108,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "824142160107",
+        "title": "MSI GS63 - STEALTH -",
+        "msrp_cents": 159999,
+        "extended_msrp_cents": 159999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "MSI",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262326787",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 151600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "606449158038",
+        "title": "ORBI QUAD-BAND WIFI",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105402126",
+        "title": "PRO 15\" U9 - 24GB/2T",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105714854",
+        "title": "ZENBOOK 14\" U7 - 16G",
+        "msrp_cents": 139999,
+        "extended_msrp_cents": 139999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "745883817306",
+        "title": "LINKSYS ATLAS MAX 6E",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Linksys",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196337498099",
+        "title": "HP - AIO - CA1234 -",
+        "msrp_cents": 106999,
+        "extended_msrp_cents": 106999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449171785",
+        "title": "ORBI BE12000 TB 3PK",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597982788",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 98700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "884116428329",
+        "title": "INSPIRON 14\" R7 - 16",
+        "msrp_cents": 94999,
+        "extended_msrp_cents": 94999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "600603224355",
+        "title": "HARD DRIVE ENCLOSURE",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 94981,
+        "quantity": 19,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195133184878",
+        "title": "ACER NITRO 5 I5 350T",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Acer",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "647056389125",
+        "title": "APPLE MACBOOK AIR 13",
+        "msrp_cents": 87999,
+        "extended_msrp_cents": 87999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "199272184157",
+        "title": "LOQ R5/4050/16GB/512",
+        "msrp_cents": 86999,
+        "extended_msrp_cents": 86999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194644106140",
+        "title": "ANKERMAKE M5 3D PRIN",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "AnkerMake",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840080534527",
+        "title": "EERO PRO 6 TRI-BAND",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 79998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449151947",
+        "title": "NETGEAR AX8 AX6600 8",
+        "msrp_cents": 37999,
+        "extended_msrp_cents": 75998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262721391",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 75800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400066440480",
+        "title": "GSRF SAMSUNG 9100 2T",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 63998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "4711338347434",
+        "title": "BP5130 CHROMEBOX OPS",
+        "msrp_cents": 62399,
+        "extended_msrp_cents": 62399,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "812660000",
+        "category": {
+          "name": "More General Merchandise",
+          "bulq_id": 606,
+          "parent": {
+            "name": "General Merchandise",
+            "bulq_id": 6
+          }
+        }
+      },
+      {
+        "upc": "8056597988377",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 59800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400066481759",
+        "title": "GSRF SAMSUNG 9100 4T",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 54999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065710645",
+        "title": "GSRF SAMSUNG BLACK 2",
+        "msrp_cents": 24999,
+        "extended_msrp_cents": 49998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888392690388",
+        "title": "META - OM VANGUARD B",
+        "msrp_cents": 49900,
+        "extended_msrp_cents": 49900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Oakley Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065669882",
+        "title": "GSRF SAMSUNG 990 PRO",
+        "msrp_cents": 23999,
+        "extended_msrp_cents": 47998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262721445",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 45900,
+        "extended_msrp_cents": 45900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "888392682895",
+        "title": "META - OM HSTN PRIZM",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Oakley Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400064959151",
+        "title": "EERO PRO 6E MESH WIF",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194644151195",
+        "title": "ANKER MAKE M5C CARBO",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "AnkerMake",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840030705328",
+        "title": "DECO AX4300 HOME MES",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "TP-Link",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888392682901",
+        "title": "META - OM HSTN CLEAR",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Oakley Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "199271336601",
+        "title": "IDEAPAD 15.6\" R5/8GB",
+        "msrp_cents": 38999,
+        "extended_msrp_cents": 38999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262721407",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056262721339",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056597988384",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056597988414",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056262151037",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056262352403",
+        "title": "META - RBM HEADLINER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056262326831",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "850035646953",
+        "title": "WOOJER - META HAPTIC",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Woojer",
+        "category": {
+          "name": "Virtual Reality Accessories",
+          "bulq_id": 229,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "606449169591",
+        "title": "WIFI 7 BE9300 WITH S",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262047514",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 32900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056597982801",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 32900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "606449154955",
+        "title": "MESH WIFI 6 SYSETM",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597988407",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 29900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056597769440",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 29900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056597874816",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 29900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "887276550886",
+        "title": "GALAXY WATCH 4 44MM ",
+        "msrp_cents": 27999,
+        "extended_msrp_cents": 27999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "887276552446",
+        "title": "GALAXY WATCH 4 40MM ",
+        "msrp_cents": 24999,
+        "extended_msrp_cents": 24999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "606449171303",
+        "title": "NETGEAR WIFI 6 MESH",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 22999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840080578040",
+        "title": "EERO 6 MESH WI-FI 6",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "683346617172",
+        "title": "APPLE IPAD 9.7\" (5TH",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400066677596",
+        "title": "GSRF SAMSUNG 9100 1T",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842966169",
+        "title": "MSFT WINDOWS 11 PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Software & More",
+          "bulq_id": 108,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6922621504948",
+        "title": "ULTIMATE 2.4G CONTRO",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 19996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "192876331286",
+        "title": "RT-AX58U",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449151268",
+        "title": "NETGEAR RAX10 AX1800",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840080566542",
+        "title": "EERO 6 MESH WI-FI 6",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449136906",
+        "title": "NETGEAR AC1750 WIFI",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 12999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840272915363",
+        "title": "RAZER BLACKWIDOW V4",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 12999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Razer",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575014333",
+        "title": "GOOGLE WIFI 1 PACK",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840030701382",
+        "title": "RE605X AX1800 WI-FI",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "TP-Link",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "850051482184",
+        "title": "BIP 5 BLACK",
+        "msrp_cents": 8999,
+        "extended_msrp_cents": 8999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Amazfit",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "6922621502487",
+        "title": "ULTIMATE BT CONTROLL",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "065030893534",
+        "title": "STARTECHCOM 6FT (2M)",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 5998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "StarTech.com",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6922621505051",
+        "title": "PRO 2 BLUETOOTH CONT",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 4999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6922621501930",
+        "title": "8BITDO USB WIRELESS",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 3998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "192876476772",
+        "title": "USBBT500 5.0 BLUETOO",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 1999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "600603224355",
+        "title": "HARD DRIVE ENCLOSURE",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 94981,
+        "quantity": 19,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Insignia",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842966640",
+        "title": "MSFT WINDOWS 11 HOME",
+        "msrp_cents": 13900,
+        "extended_msrp_cents": 166800,
+        "quantity": 12,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Software & More",
+          "bulq_id": 108,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "740617331134",
+        "title": "KINGSTON FURY RENEGA",
+        "msrp_cents": 51899,
+        "extended_msrp_cents": 518990,
+        "quantity": 10,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "826130007",
+        "category": {
+          "name": "More General Merchandise",
+          "bulq_id": 606,
+          "parent": {
+            "name": "General Merchandise",
+            "bulq_id": 6
+          }
+        }
+      },
+      {
+        "upc": "8056597988421",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 230300,
+        "quantity": 7,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065710744",
+        "title": "GSRF SAMSUNG 4TB 990",
+        "msrp_cents": 40999,
+        "extended_msrp_cents": 204995,
+        "quantity": 5,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262326787",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 151600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "711719560180",
+        "title": "SONY - PS 5 VR2 BUND",
+        "msrp_cents": 59999,
+        "extended_msrp_cents": 239996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "Virtual Reality",
+          "bulq_id": 228,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "6922621504948",
+        "title": "ULTIMATE 2.4G CONTRO",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 19996,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597982788",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 98700,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "606449148220",
+        "title": "NETGEAR ORBI RBK853",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 299997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597988377",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 59800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "065030893534",
+        "title": "STARTECHCOM 6FT (2M)",
+        "msrp_cents": 2999,
+        "extended_msrp_cents": 5998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "StarTech.com",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6922621501930",
+        "title": "8BITDO USB WIRELESS",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 3998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449151947",
+        "title": "NETGEAR AX8 AX6600 8",
+        "msrp_cents": 37999,
+        "extended_msrp_cents": 75998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840080534527",
+        "title": "EERO PRO 6 TRI-BAND",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 79998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400065669882",
+        "title": "GSRF SAMSUNG 990 PRO",
+        "msrp_cents": 23999,
+        "extended_msrp_cents": 47998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400066440480",
+        "title": "GSRF SAMSUNG 9100 2T",
+        "msrp_cents": 31999,
+        "extended_msrp_cents": 63998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262721391",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 75800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "400065710645",
+        "title": "GSRF SAMSUNG BLACK 2",
+        "msrp_cents": 24999,
+        "extended_msrp_cents": 49998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064959151",
+        "title": "EERO PRO 6E MESH WIF",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449158038",
+        "title": "ORBI QUAD-BAND WIFI",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196337498099",
+        "title": "HP - AIO - CA1234 -",
+        "msrp_cents": 106999,
+        "extended_msrp_cents": 106999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HP",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "683346617172",
+        "title": "APPLE IPAD 9.7\" (5TH",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "194644106140",
+        "title": "ANKERMAKE M5 3D PRIN",
+        "msrp_cents": 79999,
+        "extended_msrp_cents": 79999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "AnkerMake",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6922621502487",
+        "title": "ULTIMATE BT CONTROLL",
+        "msrp_cents": 6999,
+        "extended_msrp_cents": 6999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195133184878",
+        "title": "ACER NITRO 5 I5 350T",
+        "msrp_cents": 89999,
+        "extended_msrp_cents": 89999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Acer",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "884116428329",
+        "title": "INSPIRON 14\" R7 - 16",
+        "msrp_cents": 94999,
+        "extended_msrp_cents": 94999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Dell",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597988414",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056597988384",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "840030705328",
+        "title": "DECO AX4300 HOME MES",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "TP-Link",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "889842966169",
+        "title": "MSFT WINDOWS 11 PRO",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Software & More",
+          "bulq_id": 108,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276552446",
+        "title": "GALAXY WATCH 4 40MM ",
+        "msrp_cents": 24999,
+        "extended_msrp_cents": 24999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "887276550886",
+        "title": "GALAXY WATCH 4 44MM ",
+        "msrp_cents": 27999,
+        "extended_msrp_cents": 27999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "745883817306",
+        "title": "LINKSYS ATLAS MAX 6E",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Linksys",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449154955",
+        "title": "MESH WIFI 6 SYSETM",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840030701382",
+        "title": "RE605X AX1800 WI-FI",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "TP-Link",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840080578040",
+        "title": "EERO 6 MESH WI-FI 6",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "193575014333",
+        "title": "GOOGLE WIFI 1 PACK",
+        "msrp_cents": 9999,
+        "extended_msrp_cents": 9999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Google",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449151268",
+        "title": "NETGEAR RAX10 AX1800",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "192876476772",
+        "title": "USBBT500 5.0 BLUETOO",
+        "msrp_cents": 1999,
+        "extended_msrp_cents": 1999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "192876331286",
+        "title": "RT-AX58U",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840080566542",
+        "title": "EERO 6 MESH WI-FI 6",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "eero",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "824142160107",
+        "title": "MSI GS63 - STEALTH -",
+        "msrp_cents": 159999,
+        "extended_msrp_cents": 159999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "MSI",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105714854",
+        "title": "ZENBOOK 14\" U7 - 16G",
+        "msrp_cents": 139999,
+        "extended_msrp_cents": 139999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597874816",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 29900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056262352403",
+        "title": "META - RBM HEADLINER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "840272915363",
+        "title": "RAZER BLACKWIDOW V4",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 12999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Razer",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449169591",
+        "title": "WIFI 7 BE9300 WITH S",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 32999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262721339",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "850035646953",
+        "title": "WOOJER - META HAPTIC",
+        "msrp_cents": 34999,
+        "extended_msrp_cents": 34999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Woojer",
+        "category": {
+          "name": "Virtual Reality Accessories",
+          "bulq_id": 229,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "888392690388",
+        "title": "META - OM VANGUARD B",
+        "msrp_cents": 49900,
+        "extended_msrp_cents": 49900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Oakley Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "8056262721407",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "199272184157",
+        "title": "LOQ R5/4050/16GB/512",
+        "msrp_cents": 86999,
+        "extended_msrp_cents": 86999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262721445",
+        "title": "META - RBM2 WAYFARER",
+        "msrp_cents": 45900,
+        "extended_msrp_cents": 45900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "888392682901",
+        "title": "META - OM HSTN CLEAR",
+        "msrp_cents": 39900,
+        "extended_msrp_cents": 39900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Oakley Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "199271336601",
+        "title": "IDEAPAD 15.6\" R5/8GB",
+        "msrp_cents": 38999,
+        "extended_msrp_cents": 38999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400066481759",
+        "title": "GSRF SAMSUNG 9100 4T",
+        "msrp_cents": 54999,
+        "extended_msrp_cents": 54999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400066677596",
+        "title": "GSRF SAMSUNG 9100 1T",
+        "msrp_cents": 19999,
+        "extended_msrp_cents": 19999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Hard Drives & Storage",
+          "bulq_id": 104,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "888392682895",
+        "title": "META - OM HSTN PRIZM",
+        "msrp_cents": 44900,
+        "extended_msrp_cents": 44900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Oakley Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "606449136906",
+        "title": "NETGEAR AC1750 WIFI",
+        "msrp_cents": 12999,
+        "extended_msrp_cents": 12999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597988407",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 29900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "194644151195",
+        "title": "ANKER MAKE M5C CARBO",
+        "msrp_cents": 39999,
+        "extended_msrp_cents": 39999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "AnkerMake",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262047514",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 32900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "848604044798",
+        "title": "IBUYPOWER - R9 - 407",
+        "msrp_cents": 234999,
+        "extended_msrp_cents": 234999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "iBUYPOWER",
+        "category": {
+          "name": "Desktops",
+          "bulq_id": 102,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597769440",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 29900,
+        "extended_msrp_cents": 29900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "850051482184",
+        "title": "BIP 5 BLACK",
+        "msrp_cents": 8999,
+        "extended_msrp_cents": 8999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Amazfit",
+        "category": {
+          "name": "Smartwatches",
+          "bulq_id": 212,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "197105402126",
+        "title": "PRO 15\" U9 - 24GB/2T",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197531372246",
+        "title": "YOGA PRO 9I 16\" U9/3",
+        "msrp_cents": 169999,
+        "extended_msrp_cents": 169999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056597982801",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 32900,
+        "extended_msrp_cents": 32900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "6922621505051",
+        "title": "PRO 2 BLUETOOTH CONT",
+        "msrp_cents": 4999,
+        "extended_msrp_cents": 4999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "8BitDo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "647056389125",
+        "title": "APPLE MACBOOK AIR 13",
+        "msrp_cents": 87999,
+        "extended_msrp_cents": 87999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Apple",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "606449171303",
+        "title": "NETGEAR WIFI 6 MESH",
+        "msrp_cents": 22999,
+        "extended_msrp_cents": 22999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262151037",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "606449171785",
+        "title": "ORBI BE12000 TB 3PK",
+        "msrp_cents": 99999,
+        "extended_msrp_cents": 99999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NETGEAR",
+        "category": {
+          "name": "Routers & Networking",
+          "bulq_id": 105,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "8056262326831",
+        "title": "META - RBM WAYFARER",
+        "msrp_cents": 37900,
+        "extended_msrp_cents": 37900,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Ray-Ban Meta",
+        "category": {
+          "name": "Augmented Reality",
+          "bulq_id": 235,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "4711338347434",
+        "title": "BP5130 CHROMEBOX OPS",
+        "msrp_cents": 62399,
+        "extended_msrp_cents": 62399,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "812660000",
+        "category": {
+          "name": "More General Merchandise",
+          "bulq_id": 606,
+          "parent": {
+            "name": "General Merchandise",
+            "bulq_id": 6
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 146,
+  "updated_at": "2026-04-28T10:30:34.332Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 1,
+    "city": "Shepherdsville",
+    "name": "1372",
+    "state": "KY",
+    "zip": "40165",
+    "created_at": "2021-05-26T14:45:57.743Z",
+    "updated_at": "2022-05-10T21:40:31.255Z"
+  },
+  "weight": 396,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
