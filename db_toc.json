@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-28T04:25:35.232165+00:00",
+  "generated_at": "2026-04-28T04:37:00.005823+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -218,6 +218,7 @@
       "PTRF14463",
       "PTRG15622",
       "PTRF86665",
+      "CSRA366494",
       "PTRG07550",
       "PTRF65413",
       "PTRG06866",
@@ -228,6 +229,7 @@
       "PTRG15709",
       "PTRF65327",
       "PTRF66580",
+      "CSRA399629",
       "PTRD16151",
       "PTRF65323",
       "PTRF85666",
@@ -348,6 +350,7 @@
       "PTRF14463",
       "PTRG15622",
       "PTRF86665",
+      "CSRA366494",
       "PTRG07550",
       "PTRF65413",
       "PTRG06866",
@@ -358,6 +361,7 @@
       "PTRG15709",
       "PTRF65327",
       "PTRF66580",
+      "CSRA399629",
       "PTRD16151",
       "PTRF65323",
       "PTRF85666",
@@ -708,6 +712,17 @@
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF65323"
       }
     },
+    "CSRA399629": {
+      "id": "CSRA399629",
+      "category": "Tablets",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-29T18:45:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Tablets/Uninspected Returns/CSRA399629",
+        "Live": "Live/Tablets/Uninspected Returns/CSRA399629"
+      }
+    },
     "PTRD16151": {
       "id": "PTRD16151",
       "category": "Camera Accessories",
@@ -816,6 +831,17 @@
       "paths": {
         "All": "All/Home Theater Accessories/Uninspected Returns/PTRF65413",
         "Live": "Live/Home Theater Accessories/Uninspected Returns/PTRF65413"
+      }
+    },
+    "CSRA366494": {
+      "id": "CSRA366494",
+      "category": "Tablets",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-28T18:55:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Tablets/Uninspected Returns/CSRA366494",
+        "Live": "Live/Tablets/Uninspected Returns/CSRA366494"
       }
     },
     "PTRG07550": {
@@ -3247,10 +3273,10 @@
     }
   },
   "stats": {
-    "unique_ids": 241,
+    "unique_ids": 243,
     "by_state_unique_ids": {
-      "All": 241,
-      "Live": 128,
+      "All": 243,
+      "Live": 130,
       "Sold": 164
     }
   },
