@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-28T18:13:02.725546+00:00",
+  "generated_at": "2026-04-28T18:21:35.049820+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -360,7 +360,6 @@
       "CSRA253579",
       "PTRF56190",
       "PTRF80019",
-      "PTRG07553",
       "CSRA367093",
       "CSRA367095",
       "PTRG07542",
@@ -574,7 +573,8 @@
       "PTRF65429",
       "PTRF65428",
       "PTRF12983",
-      "PTRG08018"
+      "PTRG08018",
+      "PTRG07553"
     ]
   },
   "listings": {
@@ -1078,10 +1078,10 @@
       "category": "Camera Accessories",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-28T18:15:00.000Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/Camera Accessories/Uninspected Returns/PTRG07553",
-        "Live": "Live/Camera Accessories/Uninspected Returns/PTRG07553"
+        "Sold": "Sold/Camera Accessories/Uninspected Returns/PTRG07553"
       }
     },
     "PTRF56190": {
@@ -3464,8 +3464,8 @@
     "unique_ids": 257,
     "by_state_unique_ids": {
       "All": 257,
-      "Live": 144,
-      "Sold": 167
+      "Live": 143,
+      "Sold": 168
     }
   },
   "pretty": true
