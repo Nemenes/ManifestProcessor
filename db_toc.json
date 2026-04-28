@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-28T19:01:50.346343+00:00",
+  "generated_at": "2026-04-28T19:10:27.578823+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -366,6 +366,7 @@
       "PTRG07542",
       "PTRF14463",
       "CSRA367094",
+      "PTRG15622",
       "PTRF86665",
       "CSRA366494",
       "PTRG07550",
@@ -1008,17 +1009,6 @@
         "Live": "Live/Camera Accessories/Uninspected Returns/PTRF86665"
       }
     },
-    "PTRG15622": {
-      "id": "PTRG15622",
-      "category": "Printers & Scanners",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-28T18:48:37.219Z",
-      "active_auction": false,
-      "paths": {
-        "All": "All/Printers & Scanners/Uninspected Returns/PTRG15622",
-        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG15622"
-      }
-    },
     "CSRA367094": {
       "id": "CSRA367094",
       "category": "Tablets",
@@ -1028,6 +1018,18 @@
       "paths": {
         "All": "All/Tablets/Uninspected Returns/CSRA367094",
         "Live": "Live/Tablets/Uninspected Returns/CSRA367094"
+      }
+    },
+    "PTRG15622": {
+      "id": "PTRG15622",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-04-28T18:45:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG15622",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG15622",
+        "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG15622"
       }
     },
     "PTRF14463": {
@@ -3466,7 +3468,7 @@
     "unique_ids": 257,
     "by_state_unique_ids": {
       "All": 257,
-      "Live": 143,
+      "Live": 144,
       "Sold": 169
     }
   },
