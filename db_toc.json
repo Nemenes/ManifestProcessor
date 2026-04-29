@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-29T18:21:09.866112+00:00",
+  "generated_at": "2026-04-29T18:29:43.748689+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -378,6 +378,7 @@
       "PTRF74932",
       "PTRF12973",
       "PTRF86165",
+      "PTRG15709",
       "PTRF76102",
       "PTRF65327",
       "PTRF66580",
@@ -1007,9 +1008,10 @@
       "category": "Monitors",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-29T18:05:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Monitors/Uninspected Returns/PTRG15709",
+        "Live": "Live/Monitors/Uninspected Returns/PTRG15709",
         "Sold": "Sold/Monitors/Uninspected Returns/PTRG15709"
       }
     },
@@ -3543,7 +3545,7 @@
     "unique_ids": 262,
     "by_state_unique_ids": {
       "All": 262,
-      "Live": 148,
+      "Live": 149,
       "Sold": 175
     }
   },
