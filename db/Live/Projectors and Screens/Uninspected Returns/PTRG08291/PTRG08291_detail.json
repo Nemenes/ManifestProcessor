@@ -1,0 +1,420 @@
+{
+  "id": 329216,
+  "active_auction": true,
+  "active_sale": false,
+  "asking_price_cents": 114211,
+  "auction": {
+    "auction_id": 325083,
+    "auction_starts_at": "2026-04-29T15:00:29.048Z",
+    "auction_ends_at": "2026-05-01T15:50:00.000Z",
+    "auction_payment_due_at": "2026-05-05T15:50:00.000Z",
+    "checkoutable": false,
+    "fixed_price_cents": null,
+    "current_price_cents": 60250,
+    "new_bid_path": "/detail/PTRG08291/?place_bid_form=1",
+    "number_of_bids": 0,
+    "winning_bid_amount_cents": null,
+    "reserve_price_cents": 60250,
+    "runner_up_bid_amount_cents": null,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 60250,
+    "bidder": false,
+    "bids": []
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-04-29T15:00:28.676Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1036994,
+  "first_activated_at": "2026-04-29T15:00:28.667Z",
+  "flags": [],
+  "initial_asking_price_cents": 114211,
+  "last_activated_at": "2026-04-29T15:00:28.667Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "191280007299",
+      "title": "VAVA VA-LT002 UST PR",
+      "msrp_cents": 279999,
+      "extended_msrp_cents": 279999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "VAVA",
+      "category": {
+        "name": "Home Theater Video",
+        "bulq_id": 221,
+        "parent": {
+          "name": "Consumer Electronics",
+          "bulq_id": 2
+        }
+      }
+    },
+    {
+      "upc": "196852995721",
+      "title": "XGIMI HALO+ PORTBALE",
+      "msrp_cents": 84999,
+      "extended_msrp_cents": 84999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "XGIMI",
+      "category": {
+        "name": "Projectors and Screens",
+        "bulq_id": 114,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276837154",
+      "title": "SAMSUNG PREMIERE 9 U",
+      "msrp_cents": 599999,
+      "extended_msrp_cents": 599999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Projectors and Screens",
+        "bulq_id": 114,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810089905970",
+      "title": "VANKYO LS570 WITH 10",
+      "msrp_cents": 23999,
+      "extended_msrp_cents": 71997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Vankyo",
+      "category": {
+        "name": "Projectors and Screens",
+        "bulq_id": 114,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrg08291/projectors-and-screens-home-theater-video-vankyo-xgimi-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "Projectors and Screens",
+      "Home Theater Video"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=Projectors+and+Screens&category%5B%5D=Home+Theater+Video&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRG08291",
+  "path": "/detail/ptrg08291/projectors-and-screens-home-theater-video-vankyo-xgimi-samsung",
+  "percent_off_msrp": "89%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1341150/photo/bulq_full/FRONTVIEW-1777398613935.jpg20260428-1185934-14vusej?1777398909",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341150/photo/bulq_full/FRONTVIEW-1777398613935.jpg20260428-1185934-14vusej?1777398909",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341151/photo/bulq_full/SEALEDVIEW-1777398613935.jpg20260428-1212462-1a2vmis?1777398910"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341150/photo/thumb/FRONTVIEW-1777398613935.jpg20260428-1185934-14vusej?1777398909",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341151/photo/thumb/SEALEDVIEW-1777398613935.jpg20260428-1212462-1a2vmis?1777398910"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341150/photo/two_fifty/FRONTVIEW-1777398613935.jpg20260428-1185934-14vusej?1777398909",
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341151/photo/two_fifty/SEALEDVIEW-1777398613935.jpg20260428-1212462-1a2vmis?1777398910"
+    ]
+  },
+  "total_starred_lots": 0,
+  "total_watchers": 0,
+  "payment_status": null,
+  "status": "active",
+  "title": "Projectors and Screens, Home Theater Video - Vankyo, XGIMI, Samsung - Orig. Retail $10,370",
+  "short_title": "Projectors and Screens, Home Theater Video - Vankyo, XGIMI, Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Samsung",
+        "percent": "57.859447595646647907316725072662",
+        "total_cents": 599999,
+        "total": "$6,000"
+      },
+      {
+        "name": "VAVA",
+        "percent": "27.001024113929299494500450340118",
+        "total_cents": 279999,
+        "total": "$2,800"
+      },
+      {
+        "name": "XGIMI",
+        "percent": "8.1966723047577903054405329249735",
+        "total_cents": 84999,
+        "total": "$850"
+      },
+      {
+        "name": "Vankyo",
+        "percent": "6.9428559856662622927422916622468",
+        "total_cents": 71997,
+        "total": "$720"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Vankyo",
+        "percent": "50.0",
+        "total": "3"
+      },
+      {
+        "name": "VAVA",
+        "percent": "16.666666666666666666666666666667",
+        "total": "1"
+      },
+      {
+        "name": "XGIMI",
+        "percent": "16.666666666666666666666666666667",
+        "total": "1"
+      },
+      {
+        "name": "Samsung",
+        "percent": "16.666666666666666666666666666667",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Projectors and Screens",
+        "percent": "72.998975886070700505499549659882",
+        "total_cents": 756995,
+        "total": "$7,570"
+      },
+      {
+        "name": "Home Theater Video",
+        "percent": "27.001024113929299494500450340118",
+        "total_cents": 279999,
+        "total": "$2,800"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Projectors and Screens",
+        "percent": "83.333333333333333333333333333333",
+        "total": "5"
+      },
+      {
+        "name": "Home Theater Video",
+        "percent": "16.666666666666666666666666666667",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "887276837154",
+        "title": "SAMSUNG PREMIERE 9 U",
+        "msrp_cents": 599999,
+        "extended_msrp_cents": 599999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "191280007299",
+        "title": "VAVA VA-LT002 UST PR",
+        "msrp_cents": 279999,
+        "extended_msrp_cents": 279999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "VAVA",
+        "category": {
+          "name": "Home Theater Video",
+          "bulq_id": 221,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      },
+      {
+        "upc": "196852995721",
+        "title": "XGIMI HALO+ PORTBALE",
+        "msrp_cents": 84999,
+        "extended_msrp_cents": 84999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "XGIMI",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810089905970",
+        "title": "VANKYO LS570 WITH 10",
+        "msrp_cents": 23999,
+        "extended_msrp_cents": 71997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Vankyo",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "810089905970",
+        "title": "VANKYO LS570 WITH 10",
+        "msrp_cents": 23999,
+        "extended_msrp_cents": 71997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Vankyo",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276837154",
+        "title": "SAMSUNG PREMIERE 9 U",
+        "msrp_cents": 599999,
+        "extended_msrp_cents": 599999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "196852995721",
+        "title": "XGIMI HALO+ PORTBALE",
+        "msrp_cents": 84999,
+        "extended_msrp_cents": 84999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "XGIMI",
+        "category": {
+          "name": "Projectors and Screens",
+          "bulq_id": 114,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "191280007299",
+        "title": "VAVA VA-LT002 UST PR",
+        "msrp_cents": 279999,
+        "extended_msrp_cents": 279999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "VAVA",
+        "category": {
+          "name": "Home Theater Video",
+          "bulq_id": 221,
+          "parent": {
+            "name": "Consumer Electronics",
+            "bulq_id": 2
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 6,
+  "updated_at": "2026-04-29T15:00:28.746Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 108,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
