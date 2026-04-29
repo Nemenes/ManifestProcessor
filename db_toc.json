@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-29T00:54:35.849993+00:00",
+  "generated_at": "2026-04-29T01:02:56.760576+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -371,7 +371,7 @@
       "PTRF86764",
       "PTRF87608",
       "PTRF74932",
-      "PTRF86165",
+      "PTRF12973",
       "PTRG15709",
       "PTRF76102",
       "PTRF65327",
@@ -579,7 +579,8 @@
       "PTRG15622",
       "PTRF87608",
       "PTRF74932",
-      "PTRF12973"
+      "PTRF12973",
+      "PTRF86165"
     ]
   },
   "listings": {
@@ -951,20 +952,21 @@
       "category": "PC Gaming Accessories",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-29T00:55:00.000Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/PC Gaming Accessories/Uninspected Returns/PTRF86165",
-        "Live": "Live/PC Gaming Accessories/Uninspected Returns/PTRF86165"
+        "Sold": "Sold/PC Gaming Accessories/Uninspected Returns/PTRF86165"
       }
     },
     "PTRF12973": {
       "id": "PTRF12973",
       "category": "Monitors",
       "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-29T00:38:05.274Z",
-      "active_auction": false,
+      "auction_ends_at": "2026-04-29T00:35:00.000Z",
+      "active_auction": true,
       "paths": {
         "All": "All/Monitors/Uninspected Returns/PTRF12973",
+        "Live": "Live/Monitors/Uninspected Returns/PTRF12973",
         "Sold": "Sold/Monitors/Uninspected Returns/PTRF12973"
       }
     },
@@ -3475,7 +3477,7 @@
     "by_state_unique_ids": {
       "All": 257,
       "Live": 143,
-      "Sold": 173
+      "Sold": 174
     }
   },
   "pretty": true
