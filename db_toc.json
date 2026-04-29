@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-29T18:02:17.238143+00:00",
+  "generated_at": "2026-04-29T18:12:10.044225+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -262,7 +262,9 @@
       "PTRF14463",
       "PTRF85585",
       "PTRF85587",
-      "PTRG08291"
+      "PTRG08291",
+      "PTRG07598",
+      "PTRG16077"
     ],
     "Live": [
       "PTRG08032",
@@ -411,7 +413,9 @@
       "PTRF14463",
       "PTRF85585",
       "PTRF85587",
-      "PTRG08291"
+      "PTRG08291",
+      "PTRG07598",
+      "PTRG16077"
     ],
     "Sold": [
       "PTRE93550",
@@ -591,6 +595,28 @@
     ]
   },
   "listings": {
+    "PTRG16077": {
+      "id": "PTRG16077",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-05-01T18:45:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG16077",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG16077"
+      }
+    },
+    "PTRG07598": {
+      "id": "PTRG07598",
+      "category": "Printers & Scanners",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-05-01T18:35:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Printers & Scanners/Uninspected Returns/PTRG07598",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG07598"
+      }
+    },
     "PTRG08291": {
       "id": "PTRG08291",
       "category": "Projectors and Screens",
@@ -3514,10 +3540,10 @@
     }
   },
   "stats": {
-    "unique_ids": 260,
+    "unique_ids": 262,
     "by_state_unique_ids": {
-      "All": 260,
-      "Live": 147,
+      "All": 262,
+      "Live": 149,
       "Sold": 174
     }
   },
