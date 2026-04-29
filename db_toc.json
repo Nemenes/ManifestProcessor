@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-29T18:53:34.877301+00:00",
+  "generated_at": "2026-04-29T19:04:03.236800+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -386,7 +386,6 @@
       "PTRD16151",
       "PTRF65323",
       "PTRF85666",
-      "PTRG08029",
       "PTRF85664",
       "PTRF49800",
       "PTRF76284",
@@ -592,7 +591,8 @@
       "PTRF74932",
       "PTRF12973",
       "PTRF86165",
-      "PTRG15709"
+      "PTRG15709",
+      "PTRG08029"
     ]
   },
   "listings": {
@@ -931,10 +931,10 @@
       "category": "PC Gaming Accessories",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-29T18:55:00.000Z",
-      "active_auction": true,
+      "active_auction": false,
       "paths": {
         "All": "All/PC Gaming Accessories/Uninspected Returns/PTRG08029",
-        "Live": "Live/PC Gaming Accessories/Uninspected Returns/PTRG08029"
+        "Sold": "Sold/PC Gaming Accessories/Uninspected Returns/PTRG08029"
       }
     },
     "PTRF65323": {
@@ -3545,8 +3545,8 @@
     "unique_ids": 262,
     "by_state_unique_ids": {
       "All": 262,
-      "Live": 149,
-      "Sold": 175
+      "Live": 148,
+      "Sold": 176
     }
   },
   "pretty": true
