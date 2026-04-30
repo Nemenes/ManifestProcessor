@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-30T18:08:22.941605+00:00",
+  "generated_at": "2026-04-30T18:19:29.143096+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -235,7 +235,6 @@
       "PTRF71532",
       "PTRF86122",
       "CSRA398951",
-      "PTRF65293",
       "PTRF64902",
       "PTRF65424",
       "PTRG16072",
@@ -273,7 +272,8 @@
       "PTRF70765",
       "PTRD09052",
       "PTRF86662",
-      "PTRG08201"
+      "PTRG08201",
+      "PTRF65293"
     ],
     "Live": [
       "PTRG08032",
@@ -395,7 +395,6 @@
       "PTRF71532",
       "PTRF86122",
       "CSRA398951",
-      "PTRF65293",
       "PTRF64902",
       "PTRF65424",
       "PTRG16072",
@@ -433,7 +432,8 @@
       "PTRF70765",
       "PTRD09052",
       "PTRF86662",
-      "PTRG08201"
+      "PTRG08201",
+      "PTRF65293"
     ],
     "Sold": [
       "PTRE93550",
@@ -620,6 +620,17 @@
     ]
   },
   "listings": {
+    "PTRF65293": {
+      "id": "PTRF65293",
+      "category": "Camera Accessories",
+      "condition": "Uninspected Returns",
+      "auction_ends_at": "2026-05-04T18:10:00.000Z",
+      "active_auction": true,
+      "paths": {
+        "All": "All/Camera Accessories/Uninspected Returns/PTRF65293",
+        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65293"
+      }
+    },
     "PTRD09052": {
       "id": "PTRD09052",
       "category": "Computer Accessories",
@@ -1039,17 +1050,6 @@
         "All": "All/Computer Accessories/Uninspected Returns/PTRF64902",
         "Live": "Live/Computer Accessories/Uninspected Returns/PTRF64902",
         "Sold": "Sold/Computer Accessories/Uninspected Returns/PTRF64902"
-      }
-    },
-    "PTRF65293": {
-      "id": "PTRF65293",
-      "category": "Camera Accessories",
-      "condition": "Uninspected Returns",
-      "auction_ends_at": "2026-04-30T15:40:00.000Z",
-      "active_auction": true,
-      "paths": {
-        "All": "All/Camera Accessories/Uninspected Returns/PTRF65293",
-        "Live": "Live/Camera Accessories/Uninspected Returns/PTRF65293"
       }
     },
     "CSRA398951": {
