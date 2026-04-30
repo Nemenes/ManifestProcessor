@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-30T15:31:01.192228+00:00",
+  "generated_at": "2026-04-30T15:43:02.531431+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -392,6 +392,8 @@
       "PTRF76102",
       "CSRA399629",
       "PTRD16151",
+      "PTRF71532",
+      "PTRF86122",
       "CSRA398951",
       "PTRF65293",
       "PTRF64902",
@@ -1060,9 +1062,10 @@
       "category": "Graphics Cards",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-30T15:20:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Graphics Cards/Uninspected Returns/PTRF71532",
+        "Live": "Live/Graphics Cards/Uninspected Returns/PTRF71532",
         "Sold": "Sold/Graphics Cards/Uninspected Returns/PTRF71532"
       }
     },
@@ -1071,9 +1074,10 @@
       "category": "Computer Accessories",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-30T15:20:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Computer Accessories/Uninspected Returns/PTRF86122",
+        "Live": "Live/Computer Accessories/Uninspected Returns/PTRF86122",
         "Sold": "Sold/Computer Accessories/Uninspected Returns/PTRF86122"
       }
     },
@@ -3664,7 +3668,7 @@
     "unique_ids": 271,
     "by_state_unique_ids": {
       "All": 271,
-      "Live": 156,
+      "Live": 158,
       "Sold": 178
     }
   },
