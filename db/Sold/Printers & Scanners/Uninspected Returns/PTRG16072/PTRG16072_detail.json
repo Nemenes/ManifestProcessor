@@ -1,0 +1,1358 @@
+{
+  "id": 329011,
+  "active_auction": false,
+  "active_sale": false,
+  "asking_price_cents": 345464,
+  "auction": {
+    "auction_id": 324878,
+    "auction_starts_at": "2026-04-28T15:00:32.210Z",
+    "auction_ends_at": "2026-04-30T15:50:00.000Z",
+    "auction_payment_due_at": "2026-05-04T15:50:00.000Z",
+    "checkoutable": true,
+    "fixed_price_cents": null,
+    "current_price_cents": 186000,
+    "new_bid_path": "/detail/PTRG16072/?place_bid_form=1",
+    "number_of_bids": 11,
+    "winning_bid_amount_cents": 186000,
+    "reserve_price_cents": 96882,
+    "runner_up_bid_amount_cents": 179278,
+    "currently_winning": false,
+    "shipping_cost_final_cents": 20000,
+    "current_minimum_bid_cents": 188500,
+    "bidder": false,
+    "bids": [
+      {
+        "customer_name": "Sa*************",
+        "bid_amount_cents": 186000,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-30T15:22:03.436Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Ja*************",
+        "bid_amount_cents": 179278,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-30T14:41:31.460Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 138500,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-30T14:00:44.787Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 136000,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-30T14:00:44.763Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 128500,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-30T14:00:36.075Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 126000,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-30T14:00:36.052Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 117900,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-29T23:55:03.887Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 115400,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-29T23:55:03.868Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 106100,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-29T23:54:52.486Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "Pe*******",
+        "bid_amount_cents": 105100,
+        "bid_type": "user_bid",
+        "created_at": "2026-04-29T23:54:52.469Z",
+        "deleted_at": null
+      },
+      {
+        "customer_name": "St**********",
+        "bid_amount_cents": 96882,
+        "bid_type": "system_bid",
+        "created_at": "2026-04-28T16:23:14.176Z",
+        "deleted_at": null
+      }
+    ],
+    "current_winning_bid": {
+      "customer_name": "Sa*************",
+      "bid_amount_cents": 186000,
+      "bid_type": "user_bid",
+      "created_at": "2026-04-30T15:22:03.436Z",
+      "deleted_at": null
+    }
+  },
+  "can_add_to_cart": false,
+  "channel": "auction",
+  "client_name": null,
+  "condition_class": "condition-tt",
+  "condition_detail": {
+    "title": "Uninspected Returns",
+    "description": {
+      "functionality": "Condition is unknown. Can be working or non-functional. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete.",
+      "appearance": "Can contain cosmetic wear of varying degrees.",
+      "packaging": "Original packaging may be included, but is not guaranteed."
+    },
+    "shop_by": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "short_description": "Condition is unknown. Can be working or non-functional, and contain varying degrees of cosmetic wear. Accessories, cords, remotes/controllers, removable components, batteries, chargers, and manuals may not be included. Sets may be incomplete. Original packaging is not guaranteed.",
+    "code": "tt",
+    "icons": {
+      "base": "/assets/conditions/icon-tt-8460b50808a5c16962e5d35d89a6e176c55747fbfbf97cacf9c4cb7241dfb44f.png",
+      "double": "/assets/conditions/icon-tt@2x-9b06febe056438caf68becf1505be4f649b024efa42f5b80b8c71a4f157bcdcd.png",
+      "triple": "/assets/conditions/icon-tt@3x-55c465edf66bbfcbaba022ddff752326d43ea150a978778285769da97144a5cf.png"
+    }
+  },
+  "created_at": "2026-04-28T15:00:31.886Z",
+  "shipping_cost_cents": 20000,
+  "discount_labels": [],
+  "expires_on": null,
+  "extended_msrp_cents": 1214381,
+  "first_activated_at": "2026-04-28T15:00:31.872Z",
+  "flags": [],
+  "initial_asking_price_cents": 345464,
+  "last_activated_at": "2026-04-28T15:00:31.872Z",
+  "lot_type": "pallet",
+  "lot_type_label": "Pallet",
+  "extended_lot_type_label": "Pallet",
+  "lot_count": 1,
+  "manifest": [
+    {
+      "upc": "400064634058",
+      "title": "GSRF SURFACE PRO 7 P",
+      "msrp_cents": 102999,
+      "extended_msrp_cents": 102999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Microsoft",
+      "category": {
+        "name": "Laptops",
+        "bulq_id": 101,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276583464",
+      "title": "27\"FLAT QHD GAMING M",
+      "msrp_cents": 49999,
+      "extended_msrp_cents": 49999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "027242923522",
+      "title": "INZONE H9 WIRELESS N",
+      "msrp_cents": 29999,
+      "extended_msrp_cents": 29999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sony",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276651033",
+      "title": "32\" CURVED NEO GAMIN",
+      "msrp_cents": 149999,
+      "extended_msrp_cents": 149999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "813682027599",
+      "title": "ARCTIS NOVA PRO WIRE",
+      "msrp_cents": 37999,
+      "extended_msrp_cents": 113997,
+      "quantity": 3,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "SteelSeries",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "887276722092",
+      "title": "27\" 1000R CURVED FHD",
+      "msrp_cents": 26999,
+      "extended_msrp_cents": 26999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Samsung",
+      "category": {
+        "name": "Monitors",
+        "bulq_id": 112,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195553919845",
+      "title": "ROG RAIKIRI PRO",
+      "msrp_cents": 16999,
+      "extended_msrp_cents": 16999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "813682027650",
+      "title": "ARENA 3 GAMING SPEAK",
+      "msrp_cents": 16999,
+      "extended_msrp_cents": 16999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "SteelSeries",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197105723603",
+      "title": "TUF GAMING X870-PLUS",
+      "msrp_cents": 30999,
+      "extended_msrp_cents": 30999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ASUS",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "097855202444",
+      "title": "G522 LIGHTSPEED - BL",
+      "msrp_cents": 15999,
+      "extended_msrp_cents": 15999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Logitech",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "810074845281",
+      "title": "KRAKEN PLUS 240 BLAC",
+      "msrp_cents": 13999,
+      "extended_msrp_cents": 13999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "NZXT",
+      "category": {
+        "name": "Computer Accessories",
+        "bulq_id": 103,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "197497651058",
+      "title": "QUADCAST 2 MICROPHON",
+      "msrp_cents": 15999,
+      "extended_msrp_cents": 15999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "HyperX",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "195892123903",
+      "title": "LEGION GO S CARRY CA",
+      "msrp_cents": 2499,
+      "extended_msrp_cents": 2499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Lenovo",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6975337033196",
+      "title": "BAMBU LAB P1S COMBO",
+      "msrp_cents": 84900,
+      "extended_msrp_cents": 339600,
+      "quantity": 4,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6977252425452",
+      "title": "BAMBU LAB A1 COMBO 3",
+      "msrp_cents": 48900,
+      "extended_msrp_cents": 97800,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "027242933132",
+      "title": "INZONE H9 II WIRELES",
+      "msrp_cents": 32999,
+      "extended_msrp_cents": 65998,
+      "quantity": 2,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Sony",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "840390377517",
+      "title": "GLASS+ DEFENSE ASUS",
+      "msrp_cents": 3499,
+      "extended_msrp_cents": 3499,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "ZAGG",
+      "category": {
+        "name": "PC Gaming Accessories",
+        "bulq_id": 113,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    },
+    {
+      "upc": "6937285508393",
+      "title": "P2S AMS COMBO 3D PRI",
+      "msrp_cents": 119999,
+      "extended_msrp_cents": 119999,
+      "quantity": 1,
+      "asin": null,
+      "sized_stock_photos": [],
+      "brand": "Bambu Lab",
+      "category": {
+        "name": "Printers & Scanners",
+        "bulq_id": 107,
+        "parent": {
+          "name": "Computers & Office",
+          "bulq_id": 1
+        }
+      }
+    }
+  ],
+  "manifest_path": "/pallet_manifests/ptrg16072/pc-gaming-accessories-printers-scanners-monitors-bambu-lab-steelseries-samsung.xlsx",
+  "more_lots_filters": {
+    "condition": [
+      "Uninspected Returns"
+    ],
+    "category": [
+      "PC Gaming Accessories",
+      "Printers & Scanners",
+      "Monitors"
+    ],
+    "lot_size": [
+      "Pallet"
+    ]
+  },
+  "more_like_this_path": "/lots/?category%5B%5D=PC+Gaming+Accessories&category%5B%5D=Printers+%26+Scanners&category%5B%5D=Monitors&condition%5B%5D=Uninspected+Returns&lot_size%5B%5D=Pallet",
+  "name": "PTRG16072",
+  "path": "/detail/ptrg16072/pc-gaming-accessories-printers-scanners-monitors-bambu-lab-steelseries-samsung",
+  "percent_off_msrp": "72%",
+  "price_drop_percent": 0,
+  "price_drop_formatted": "0%",
+  "primary_photo": "https://inventory.global.ssl.fastly.net/storage_location_photos/1341094/photo/bulq_full/SEALEDVIEW-1777346083659.jpg20260428-1155292-jlavgc?1777346531",
+  "promotion_messages": [],
+  "shipping_method_label": "Shipping",
+  "shipping_method_type": "freight",
+  "show_price_drop": false,
+  "sized_photos": {
+    "bulq_full": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341094/photo/bulq_full/SEALEDVIEW-1777346083659.jpg20260428-1155292-jlavgc?1777346531"
+    ],
+    "thumb": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341094/photo/thumb/SEALEDVIEW-1777346083659.jpg20260428-1155292-jlavgc?1777346531"
+    ],
+    "two_fifty": [
+      "https://inventory.global.ssl.fastly.net/storage_location_photos/1341094/photo/two_fifty/SEALEDVIEW-1777346083659.jpg20260428-1155292-jlavgc?1777346531"
+    ]
+  },
+  "total_starred_lots": 2,
+  "total_watchers": 6,
+  "payment_status": null,
+  "status": "active",
+  "title": "PC Gaming Accessories, Printers & Scanners, Monitors - Bambu Lab, SteelSeries, Samsung - Orig. Retail $12,144",
+  "short_title": "PC Gaming Accessories, Printers & Scanners, Monitors - Bambu Lab, SteelSeries, Samsung",
+  "top_brands": {
+    "msrp": [
+      {
+        "name": "Bambu Lab",
+        "percent": "45.899845270965207788988793467618",
+        "total_cents": 557399,
+        "total": "$5,574"
+      },
+      {
+        "name": "Samsung",
+        "percent": "18.692403784314807296886232574456",
+        "total_cents": 226997,
+        "total": "$2,270"
+      },
+      {
+        "name": "SteelSeries",
+        "percent": "10.78705941545528133262954542273",
+        "total_cents": 130996,
+        "total": "$1,310"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "8.4816050316992772449503080170062",
+        "total_cents": 102999,
+        "total": "$1,030"
+      },
+      {
+        "name": "Sony",
+        "percent": "7.9050149829419267923328839960441",
+        "total_cents": 95997,
+        "total": "$960"
+      },
+      {
+        "name": "ASUS",
+        "percent": "3.9524663182312634996759666035618",
+        "total_cents": 47998,
+        "total": "$480"
+      },
+      {
+        "name": "Logitech",
+        "percent": "1.3174613239172879022316719382138",
+        "total_cents": 15999,
+        "total": "$160"
+      },
+      {
+        "name": "HyperX",
+        "percent": "1.3174613239172879022316719382138",
+        "total_cents": 15999,
+        "total": "$160"
+      },
+      {
+        "name": "NZXT",
+        "percent": "1.152768365117701940330094097322",
+        "total_cents": 13999,
+        "total": "$140"
+      },
+      {
+        "name": "ZAGG",
+        "percent": "0.28813033141987564034681043264017",
+        "total_cents": 3499,
+        "total": "$35"
+      }
+    ],
+    "qty": [
+      {
+        "name": "Bambu Lab",
+        "percent": "28.0",
+        "total": "7"
+      },
+      {
+        "name": "SteelSeries",
+        "percent": "16.0",
+        "total": "4"
+      },
+      {
+        "name": "Samsung",
+        "percent": "12.0",
+        "total": "3"
+      },
+      {
+        "name": "Sony",
+        "percent": "12.0",
+        "total": "3"
+      },
+      {
+        "name": "ASUS",
+        "percent": "8.0",
+        "total": "2"
+      },
+      {
+        "name": "Microsoft",
+        "percent": "4.0",
+        "total": "1"
+      },
+      {
+        "name": "Logitech",
+        "percent": "4.0",
+        "total": "1"
+      },
+      {
+        "name": "NZXT",
+        "percent": "4.0",
+        "total": "1"
+      },
+      {
+        "name": "HyperX",
+        "percent": "4.0",
+        "total": "1"
+      },
+      {
+        "name": "Lenovo",
+        "percent": "4.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_categories": {
+    "msrp": [
+      {
+        "name": "Printers & Scanners",
+        "percent": "45.899845270965207788988793467618",
+        "total_cents": 557399,
+        "total": "$5,574"
+      },
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "23.220719032988823112351066098696",
+        "total_cents": 281988,
+        "total": "$2,820"
+      },
+      {
+        "name": "Monitors",
+        "percent": "18.692403784314807296886232574456",
+        "total_cents": 226997,
+        "total": "$2,270"
+      },
+      {
+        "name": "Laptops",
+        "percent": "8.4816050316992772449503080170062",
+        "total_cents": 102999,
+        "total": "$1,030"
+      },
+      {
+        "name": "Computer Accessories",
+        "percent": "3.7054268800318845568235998422241",
+        "total_cents": 44998,
+        "total": "$450"
+      }
+    ],
+    "qty": [
+      {
+        "name": "PC Gaming Accessories",
+        "percent": "48.0",
+        "total": "12"
+      },
+      {
+        "name": "Printers & Scanners",
+        "percent": "28.0",
+        "total": "7"
+      },
+      {
+        "name": "Monitors",
+        "percent": "12.0",
+        "total": "3"
+      },
+      {
+        "name": "Computer Accessories",
+        "percent": "8.0",
+        "total": "2"
+      },
+      {
+        "name": "Laptops",
+        "percent": "4.0",
+        "total": "1"
+      }
+    ]
+  },
+  "top_products": {
+    "msrp": [
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 339600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276651033",
+        "title": "32\" CURVED NEO GAMIN",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6937285508393",
+        "title": "P2S AMS COMBO 3D PRI",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "813682027599",
+        "title": "ARCTIS NOVA PRO WIRE",
+        "msrp_cents": 37999,
+        "extended_msrp_cents": 113997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064634058",
+        "title": "GSRF SURFACE PRO 7 P",
+        "msrp_cents": 102999,
+        "extended_msrp_cents": 102999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6977252425452",
+        "title": "BAMBU LAB A1 COMBO 3",
+        "msrp_cents": 48900,
+        "extended_msrp_cents": 97800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242933132",
+        "title": "INZONE H9 II WIRELES",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 65998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276583464",
+        "title": "27\"FLAT QHD GAMING M",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105723603",
+        "title": "TUF GAMING X870-PLUS",
+        "msrp_cents": 30999,
+        "extended_msrp_cents": 30999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242923522",
+        "title": "INZONE H9 WIRELESS N",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276722092",
+        "title": "27\" 1000R CURVED FHD",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "813682027650",
+        "title": "ARENA 3 GAMING SPEAK",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195553919845",
+        "title": "ROG RAIKIRI PRO",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197497651058",
+        "title": "QUADCAST 2 MICROPHON",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HyperX",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855202444",
+        "title": "G522 LIGHTSPEED - BL",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810074845281",
+        "title": "KRAKEN PLUS 240 BLAC",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NZXT",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840390377517",
+        "title": "GLASS+ DEFENSE ASUS",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ZAGG",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892123903",
+        "title": "LEGION GO S CARRY CA",
+        "msrp_cents": 2499,
+        "extended_msrp_cents": 2499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ],
+    "qty": [
+      {
+        "upc": "6975337033196",
+        "title": "BAMBU LAB P1S COMBO",
+        "msrp_cents": 84900,
+        "extended_msrp_cents": 339600,
+        "quantity": 4,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "813682027599",
+        "title": "ARCTIS NOVA PRO WIRE",
+        "msrp_cents": 37999,
+        "extended_msrp_cents": 113997,
+        "quantity": 3,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242933132",
+        "title": "INZONE H9 II WIRELES",
+        "msrp_cents": 32999,
+        "extended_msrp_cents": 65998,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6977252425452",
+        "title": "BAMBU LAB A1 COMBO 3",
+        "msrp_cents": 48900,
+        "extended_msrp_cents": 97800,
+        "quantity": 2,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "400064634058",
+        "title": "GSRF SURFACE PRO 7 P",
+        "msrp_cents": 102999,
+        "extended_msrp_cents": 102999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Microsoft",
+        "category": {
+          "name": "Laptops",
+          "bulq_id": 101,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276583464",
+        "title": "27\"FLAT QHD GAMING M",
+        "msrp_cents": 49999,
+        "extended_msrp_cents": 49999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "027242923522",
+        "title": "INZONE H9 WIRELESS N",
+        "msrp_cents": 29999,
+        "extended_msrp_cents": 29999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Sony",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276651033",
+        "title": "32\" CURVED NEO GAMIN",
+        "msrp_cents": 149999,
+        "extended_msrp_cents": 149999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "887276722092",
+        "title": "27\" 1000R CURVED FHD",
+        "msrp_cents": 26999,
+        "extended_msrp_cents": 26999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Samsung",
+        "category": {
+          "name": "Monitors",
+          "bulq_id": 112,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195553919845",
+        "title": "ROG RAIKIRI PRO",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "813682027650",
+        "title": "ARENA 3 GAMING SPEAK",
+        "msrp_cents": 16999,
+        "extended_msrp_cents": 16999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "SteelSeries",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197105723603",
+        "title": "TUF GAMING X870-PLUS",
+        "msrp_cents": 30999,
+        "extended_msrp_cents": 30999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ASUS",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "097855202444",
+        "title": "G522 LIGHTSPEED - BL",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Logitech",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "810074845281",
+        "title": "KRAKEN PLUS 240 BLAC",
+        "msrp_cents": 13999,
+        "extended_msrp_cents": 13999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "NZXT",
+        "category": {
+          "name": "Computer Accessories",
+          "bulq_id": 103,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "197497651058",
+        "title": "QUADCAST 2 MICROPHON",
+        "msrp_cents": 15999,
+        "extended_msrp_cents": 15999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "HyperX",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "195892123903",
+        "title": "LEGION GO S CARRY CA",
+        "msrp_cents": 2499,
+        "extended_msrp_cents": 2499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Lenovo",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "840390377517",
+        "title": "GLASS+ DEFENSE ASUS",
+        "msrp_cents": 3499,
+        "extended_msrp_cents": 3499,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "ZAGG",
+        "category": {
+          "name": "PC Gaming Accessories",
+          "bulq_id": 113,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      },
+      {
+        "upc": "6937285508393",
+        "title": "P2S AMS COMBO 3D PRI",
+        "msrp_cents": 119999,
+        "extended_msrp_cents": 119999,
+        "quantity": 1,
+        "asin": null,
+        "sized_stock_photos": [],
+        "brand": "Bambu Lab",
+        "category": {
+          "name": "Printers & Scanners",
+          "bulq_id": 107,
+          "parent": {
+            "name": "Computers & Office",
+            "bulq_id": 1
+          }
+        }
+      }
+    ]
+  },
+  "total_quantity": 25,
+  "updated_at": "2026-04-30T10:29:00.879Z",
+  "use_calculated_shipping": true,
+  "visibility": "public",
+  "warehouse": {
+    "id": 2,
+    "city": "Chino",
+    "name": "1373",
+    "state": "CA",
+    "zip": "91710",
+    "created_at": "2021-05-26T14:45:57.753Z",
+    "updated_at": "2022-05-10T21:40:39.102Z"
+  },
+  "weight": 384,
+  "in_cart": false,
+  "inventory_access_rules": []
+}
