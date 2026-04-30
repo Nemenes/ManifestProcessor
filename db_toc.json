@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-30T16:03:30.837009+00:00",
+  "generated_at": "2026-04-30T16:14:59.287226+00:00",
   "db_root": "TechLiquidators Listings\\History_All_JSON",
   "states": {
     "All": [
@@ -396,6 +396,9 @@
       "PTRF86122",
       "CSRA398951",
       "PTRF65293",
+      "PTRF64902",
+      "PTRF65424",
+      "PTRG16072",
       "PTRF66585",
       "PTRF65413",
       "PTRG07550",
@@ -1007,9 +1010,10 @@
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-30T15:50:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRF65424",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRF65424",
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRF65424"
       }
     },
@@ -1018,9 +1022,10 @@
       "category": "Printers & Scanners",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-30T15:50:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Printers & Scanners/Uninspected Returns/PTRG16072",
+        "Live": "Live/Printers & Scanners/Uninspected Returns/PTRG16072",
         "Sold": "Sold/Printers & Scanners/Uninspected Returns/PTRG16072"
       }
     },
@@ -1029,9 +1034,10 @@
       "category": "Computer Accessories",
       "condition": "Uninspected Returns",
       "auction_ends_at": "2026-04-30T15:45:00.000Z",
-      "active_auction": false,
+      "active_auction": true,
       "paths": {
         "All": "All/Computer Accessories/Uninspected Returns/PTRF64902",
+        "Live": "Live/Computer Accessories/Uninspected Returns/PTRF64902",
         "Sold": "Sold/Computer Accessories/Uninspected Returns/PTRF64902"
       }
     },
@@ -3668,7 +3674,7 @@
     "unique_ids": 271,
     "by_state_unique_ids": {
       "All": 271,
-      "Live": 155,
+      "Live": 158,
       "Sold": 181
     }
   },
